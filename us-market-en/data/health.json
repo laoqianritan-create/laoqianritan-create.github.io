@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28 11:13:07",
+  "generated_at": "2026-11-28 22:05:09",
   "today": "2026-11-28",
   "overall": "warn",
-  "stale_count": 2,
+  "stale_count": 4,
   "sources": [
     {
       "file": "sp500_price.json",
@@ -75,7 +75,7 @@
     {
       "file": "sp500_bull_markets.json",
       "label": "Bull markets since 1966",
-      "updated": "2026-11-28T10:12:11",
+      "updated": "2026-11-28T21:54:56",
       "days_old": 0,
       "status": "fresh"
     },
@@ -147,23 +147,28 @@
       "file": "ici_flows.json",
       "label": "ICI fund flows (weekly + monthly)",
       "updated": "2026-11-18",
-      "days_old": 9,
-      "status": "fresh",
+      "days_old": 10,
+      "status": "stale",
       "ici_details": {
-        "last_fetch_failure": null,
-        "as_of": "2026-11-27",
+        "last_fetch_failure": {
+          "failed_at": "2026-11-28T13:55:02+00:00",
+          "error": "Failed to perform, curl: (6) Could not resolve host: www.ici.org. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+          "source_url": "https://www.ici.org/research/stats/combined_flows",
+          "last_successful_fetch": "2026-11-28T02:12:24+00:00"
+        },
+        "as_of": "2026-11-28",
         "timezone": "America/Los_Angeles",
         "series": {
           "weekly": {
             "end": "2026-11-18",
-            "age_days": 9,
+            "age_days": 10,
             "max_age_days": 21,
             "last_successful_fetch": "2026-11-28T02:12:24+00:00",
             "status": "OK"
           },
           "monthly": {
             "end": "2026-09-30",
-            "age_days": 58,
+            "age_days": 59,
             "max_age_days": 90,
             "last_successful_fetch": "2026-11-28T02:12:24+00:00",
             "status": "OK"
@@ -171,9 +176,11 @@
         },
         "last_successful_fetch": "2026-11-28T02:12:24+00:00",
         "source_release_date": null,
-        "fetch_age_days": 0,
-        "status": "OK",
-        "problems": []
+        "fetch_age_days": 1,
+        "status": "STALE",
+        "problems": [
+          "last fetch failed at 2026-11-28T13:55:02+00:00: Failed to perform, curl: (6) Could not resolve host: www.ici.org. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+        ]
       },
       "series_end": {
         "weekly": "2026-11-18",
@@ -200,7 +207,7 @@
       "label": "US ownership structure (Fed Z.1)",
       "updated": "2026-06-30",
       "days_old": 151,
-      "status": "fresh",
+      "status": "stale",
       "ownership_details": {
         "as_of": "2026-11-28",
         "latest_quarter": "2026Q2",
@@ -211,9 +218,17 @@
         "next_release_date": "2026-12-10",
         "last_successful_fetch": "2026-11-28T02:12:37+00:00",
         "fetch_age_days": 0,
-        "last_fetch_failure": null,
-        "status": "OK",
-        "problems": []
+        "last_fetch_failure": {
+          "failed_at": "2026-11-28T13:55:02+00:00",
+          "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+          "source_url": "https://www.federalreserve.gov/releases/z1/",
+          "last_successful_fetch": "2026-11-28T02:12:37+00:00",
+          "data_latest_quarter": "2026Q2"
+        },
+        "status": "STALE",
+        "problems": [
+          "最近一次抓取失败 2026-11-28T13:55:02+00:00: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        ]
       },
       "series_end": {
         "ownership_pct": "2026-06-30"
@@ -243,7 +258,7 @@
     {
       "file": "naaim_exposure.json",
       "label": "NAAIM Exposure Index",
-      "updated": "2026-11-28T10:12:54+08:00",
+      "updated": "2026-11-28T21:55:31+08:00",
       "days_old": 0,
       "status": "upstream_frozen",
       "upstream_note": "NAAIM went subscription-only on 2026-08-01 and the public feed was retired; the series is frozen at 2026-07-29. Upstream froze, this is not a local fetch failure. Continuing the series would require a Professional Partner subscription (600 USD/year), not purchased.",

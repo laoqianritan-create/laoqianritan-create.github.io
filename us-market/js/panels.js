@@ -119,9 +119,9 @@ const FILES = {
   sectorRS:       'data/sp500_sector_rs.json?v=b6c6b481de',
   vix:            'data/sp500_vix.json?v=0a881c3041',
   vixeq:          'data/sp500_vixeq.json?v=dec6273f83',
-  pe:             'data/sp500_pe.json?v=1001ace78d',
+  pe:             'data/sp500_pe.json?v=cbc55f79d3',
   eps:            'data/sp500_eps.json?v=0ebfb1175b',
-  roe:            'data/sp500_roe.json?v=93361b6165',
+  roe:            'data/sp500_roe.json?v=cdc4b5a690',
   recession:      'data/us_recessions.json?v=194282684d',
   century:        'data/sp500_century.json?v=e3fd2f632d',
   annualReturns:  'data/sp500_annual_returns_long.json?v=447c99504e',
@@ -169,7 +169,7 @@ const FILES = {
   // 市场情绪四件套
   cnnFg:          'data/cnn_fear_greed.json?v=40a442fee3',
   aaii:           'data/aaii_sentiment.json?v=4c1050c893',
-  naaim:          'data/naaim_exposure.json?v=c04a95ca99',
+  naaim:          'data/naaim_exposure.json?v=f7c0e0c456',
   misery:         'data/us_misery_index.json?v=e6ca0a7564',
   // Chronicle
   chronicleYears: 'data/chronicle/years.json?v=37fa00aa3d',

@@ -1,4 +1,24 @@
 {
-  "eps": 8,
-  "sp500_cagr_paths": 1
+  "eps": 11,
+  "sp500_cagr_paths": 4,
+  "sp500_constituents": 3,
+  "dividend_yield": 3,
+  "sector_rs": 3,
+  "dow_daily": 3,
+  "aiae": 3,
+  "buffett": 3,
+  "sp500_sectors": 3,
+  "sp500_breadth": 3,
+  "sp500_hindenburg": 3,
+  "ndx_breadth": 3,
+  "style_etf": 3,
+  "fed_hikes": 3,
+  "us_asset_ladder": 3,
+  "ici_flows": 3,
+  "ici_mmf": 3,
+  "ici_active_index": 3,
+  "ownership": 3,
+  "cnn_fear_greed": 3,
+  "aaii_sentiment": 3,
+  "us_misery_index": 3
 }
