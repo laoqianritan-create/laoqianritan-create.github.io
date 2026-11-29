@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29 09:35:07",
+  "generated_at": "2026-11-29 21:52:18",
   "today": "2026-11-29",
   "overall": "warn",
-  "stale_count": 4,
+  "stale_count": 2,
   "sources": [
     {
       "file": "sp500_price.json",
@@ -45,18 +45,18 @@
     {
       "file": "sp500_vix.json",
       "label": "VIX",
-      "updated": "2026-11-26",
-      "days_old": 3,
-      "status": "recent",
+      "updated": "2026-11-27",
+      "days_old": 2,
+      "status": "fresh",
       "series_end": {
-        "series": "2026-11-26"
+        "series": "2026-11-27"
       }
     },
     {
       "file": "sp500_annual_returns_long.json",
       "label": "S&P 500 Annual Returns",
-      "updated": "2026-11-28",
-      "days_old": 1,
+      "updated": "2026-11-29",
+      "days_old": 0,
       "status": "fresh",
       "series_end": {
         "series": "2026-12-31"
@@ -75,8 +75,8 @@
     {
       "file": "sp500_bull_markets.json",
       "label": "Bull markets since 1966",
-      "updated": "2026-11-28T21:54:56",
-      "days_old": 1,
+      "updated": "2026-11-29T21:50:29",
+      "days_old": 0,
       "status": "fresh"
     },
     {
@@ -102,15 +102,15 @@
     {
       "file": "aiae.json",
       "label": "AIAE Allocation",
-      "updated": "2026-11-28",
-      "days_old": 1,
+      "updated": "2026-11-29",
+      "days_old": 0,
       "status": "fresh"
     },
     {
       "file": "ndx_daily.json",
       "label": "Nasdaq 100 Daily",
-      "updated": "2026-11-28",
-      "days_old": 1,
+      "updated": "2026-11-29",
+      "days_old": 0,
       "status": "fresh",
       "series_end": {
         "series": "2026-11-27"
@@ -126,8 +126,8 @@
     {
       "file": "nasdaq_composite.json",
       "label": "Nasdaq Composite Monthly",
-      "updated": "2026-11-28",
-      "days_old": 1,
+      "updated": "2026-11-29",
+      "days_old": 0,
       "status": "fresh",
       "series_end": {
         "series": "2026-11-27"
@@ -147,59 +147,52 @@
       "file": "ici_flows.json",
       "label": "ICI fund flows (weekly + monthly)",
       "updated": "2026-11-18",
-      "days_old": 10,
-      "status": "stale",
+      "days_old": 11,
+      "status": "fresh",
       "ici_details": {
-        "last_fetch_failure": {
-          "failed_at": "2026-11-28T13:55:02+00:00",
-          "error": "Failed to perform, curl: (6) Could not resolve host: www.ici.org. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-          "source_url": "https://www.ici.org/research/stats/combined_flows",
-          "last_successful_fetch": "2026-11-28T02:12:24+00:00"
-        },
-        "as_of": "2026-11-28",
+        "last_fetch_failure": null,
+        "as_of": "2026-11-29",
         "timezone": "America/Los_Angeles",
         "series": {
           "weekly": {
             "end": "2026-11-18",
-            "age_days": 10,
+            "age_days": 11,
             "max_age_days": 21,
-            "last_successful_fetch": "2026-11-28T02:12:24+00:00",
+            "last_successful_fetch": "2026-11-29T13:50:44+00:00",
             "status": "OK"
           },
           "monthly": {
             "end": "2026-09-30",
-            "age_days": 59,
+            "age_days": 60,
             "max_age_days": 90,
-            "last_successful_fetch": "2026-11-28T02:12:24+00:00",
+            "last_successful_fetch": "2026-11-29T13:50:44+00:00",
             "status": "OK"
           }
         },
-        "last_successful_fetch": "2026-11-28T02:12:24+00:00",
+        "last_successful_fetch": "2026-11-29T13:50:44+00:00",
         "source_release_date": null,
-        "fetch_age_days": 1,
-        "status": "STALE",
-        "problems": [
-          "last fetch failed at 2026-11-28T13:55:02+00:00: Failed to perform, curl: (6) Could not resolve host: www.ici.org. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-        ]
+        "fetch_age_days": 0,
+        "status": "OK",
+        "problems": []
       },
       "series_end": {
         "weekly": "2026-11-18",
         "monthly": "2026-09-30"
       },
-      "last_successful_fetch": "2026-11-28T02:12:24+00:00"
+      "last_successful_fetch": "2026-11-29T13:50:44+00:00"
     },
     {
       "file": "ici_mmf.json",
       "label": "ICI money market fund cash pool",
-      "updated": "2026-11-28",
-      "days_old": 1,
+      "updated": "2026-11-29",
+      "days_old": 0,
       "status": "fresh"
     },
     {
       "file": "ici_active_index.json",
       "label": "ICI active vs. index",
-      "updated": "2026-11-28",
-      "days_old": 1,
+      "updated": "2026-11-29",
+      "days_old": 0,
       "status": "fresh"
     },
     {
@@ -207,7 +200,7 @@
       "label": "US ownership structure (Fed Z.1)",
       "updated": "2026-06-30",
       "days_old": 152,
-      "status": "stale",
+      "status": "fresh",
       "ownership_details": {
         "as_of": "2026-11-29",
         "latest_quarter": "2026Q2",
@@ -216,30 +209,22 @@
         "max_quarter_end_age_days": 165,
         "source_release_date": "2026-09-11",
         "next_release_date": "2026-12-10",
-        "last_successful_fetch": "2026-11-28T02:12:37+00:00",
-        "fetch_age_days": 1,
-        "last_fetch_failure": {
-          "failed_at": "2026-11-28T13:55:02+00:00",
-          "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-          "source_url": "https://www.federalreserve.gov/releases/z1/",
-          "last_successful_fetch": "2026-11-28T02:12:37+00:00",
-          "data_latest_quarter": "2026Q2"
-        },
-        "status": "STALE",
-        "problems": [
-          "最近一次抓取失败 2026-11-28T13:55:02+00:00: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
-        ]
+        "last_successful_fetch": "2026-11-29T13:50:58+00:00",
+        "fetch_age_days": 0,
+        "last_fetch_failure": null,
+        "status": "OK",
+        "problems": []
       },
       "series_end": {
         "ownership_pct": "2026-06-30"
       },
-      "last_successful_fetch": "2026-11-28T02:12:37+00:00"
+      "last_successful_fetch": "2026-11-29T13:50:58+00:00"
     },
     {
       "file": "cnn_fear_greed.json",
       "label": "CNN Fear & Greed Index",
-      "updated": "2026-11-28T10:12:39+08:00",
-      "days_old": 1,
+      "updated": "2026-11-29T21:51:00+08:00",
+      "days_old": 0,
       "status": "fresh",
       "series_end": {
         "history": "2026-11-27"
@@ -248,8 +233,8 @@
     {
       "file": "aaii_sentiment.json",
       "label": "AAII Individual Investor Sentiment",
-      "updated": "2026-11-28T10:12:54+08:00",
-      "days_old": 1,
+      "updated": "2026-11-29T21:51:37+08:00",
+      "days_old": 0,
       "status": "fresh",
       "series_end": {
         "series": "2026-11-19"
@@ -258,8 +243,8 @@
     {
       "file": "naaim_exposure.json",
       "label": "NAAIM Exposure Index",
-      "updated": "2026-11-28T21:55:31+08:00",
-      "days_old": 1,
+      "updated": "2026-11-29T21:51:37+08:00",
+      "days_old": 0,
       "status": "upstream_frozen",
       "upstream_note": "NAAIM went subscription-only on 2026-08-01 and the public feed was retired; the series is frozen at 2026-07-29. Upstream froze, this is not a local fetch failure. Continuing the series would require a Professional Partner subscription (600 USD/year), not purchased.",
       "series_end": {

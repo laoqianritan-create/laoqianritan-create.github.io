@@ -274,6 +274,6 @@
   },
   "note": "Primary source Macrotrends，Fallback Damodaran/MSCI",
   "notes": [
-    "Macrotrends ROE 获取失败: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    "Macrotrends ROE fetch failed: Macrotrends iframe missing originalData payload"
   ]
 }
