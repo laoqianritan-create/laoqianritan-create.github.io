@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "source": "Investment Company Institute · combined_mf_etf_esg_data.xls (+release page fallback)",
   "source_url": "https://www.ici.org/monthly-active-and-index-data",
   "xls_url": "https://www.ici.org/files/combined_mf_etf_esg_data.xls",
-  "latest_month": "2026-09",
+  "latest_month": "2026-10",
   "unit_tna": "billions of USD",
   "unit_flows": "millions of USD",
   "months": [
@@ -11481,6 +11481,95 @@
         "Total": {
           "active": 8977.0,
           "index": 2622.0
+        },
+        "Commodities": {
+          "active": null,
+          "index": null
+        }
+      }
+    },
+    {
+      "month": "2026-10",
+      "url": "https://www.ici.org/research/stats/combined_active_index_1026",
+      "source": "ici_release_html",
+      "tna_billions": {
+        "Domestic equity": {
+          "active": 8194.2,
+          "index": 14859.4,
+          "index_pct": 64.5
+        },
+        "World equity": {
+          "active": 3273.1,
+          "index": 3387.2,
+          "index_pct": 50.9
+        },
+        "Hybrid": {
+          "active": 1782.2,
+          "index": 87.1,
+          "index_pct": 4.7
+        },
+        "Bond": {
+          "active": 5077.6,
+          "index": 3274.3,
+          "index_pct": 39.2
+        },
+        "Total": {
+          "active": 18327.2,
+          "index": 21608.0,
+          "index_pct": 54.1
+        },
+        "Commodities": {
+          "active": null,
+          "index": null,
+          "index_pct": null
+        }
+      },
+      "flows_millions": {
+        "Domestic equity": {
+          "active": -33425.0,
+          "index": -447359.0
+        },
+        "World equity": {
+          "active": -4087.0,
+          "index": 22308.0
+        },
+        "Hybrid": {
+          "active": -9642.0,
+          "index": -875.0
+        },
+        "Bond": {
+          "active": -23357.0,
+          "index": 55115.0
+        },
+        "Total": {
+          "active": -70510.0,
+          "index": -370811.0
+        },
+        "Commodities": {
+          "active": null,
+          "index": null
+        }
+      },
+      "fund_counts": {
+        "Domestic equity": {
+          "active": 4376.0,
+          "index": 1375.0
+        },
+        "World equity": {
+          "active": 1543.0,
+          "index": 700.0
+        },
+        "Hybrid": {
+          "active": 690.0,
+          "index": 34.0
+        },
+        "Bond": {
+          "active": 2372.0,
+          "index": 522.0
+        },
+        "Total": {
+          "active": 8981.0,
+          "index": 2631.0
         },
         "Commodities": {
           "active": null,
