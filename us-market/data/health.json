@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01 09:52:42",
+  "generated_at": "2026-12-01 11:20:48",
   "today": "2026-12-01",
   "overall": "warn",
-  "stale_count": 3,
+  "stale_count": 2,
   "sources": [
     {
       "file": "sp500_price.json",
@@ -45,11 +45,11 @@
     {
       "file": "sp500_vix.json",
       "label": "VIX",
-      "updated": "2026-11-27",
-      "days_old": 4,
-      "status": "dead",
+      "updated": "2026-11-30",
+      "days_old": 1,
+      "status": "fresh",
       "series_end": {
-        "series": "2026-11-27"
+        "series": "2026-11-30"
       }
     },
     {
