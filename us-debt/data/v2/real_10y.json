@@ -2,11 +2,11 @@
   "series_id": "DFII10",
   "friendly": "real_10y",
   "source": "FRED",
-  "fetched": "2026-12-01",
-  "count": 5980,
+  "fetched": "2026-12-02",
+  "count": 5981,
   "latest": {
-    "date": "2026-11-27",
-    "value": 2.79
+    "date": "2026-11-30",
+    "value": 2.78
   },
   "data": [
     {
@@ -23928,6 +23928,10 @@
     {
       "date": "2026-11-27",
       "value": 2.79
+    },
+    {
+      "date": "2026-11-30",
+      "value": 2.78
     }
   ]
 }
