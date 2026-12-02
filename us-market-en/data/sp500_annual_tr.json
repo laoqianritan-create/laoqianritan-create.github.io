@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "Damodaran 1928-1987 + yfinance ^SP500TR 1988+",
   "latestYear": 2026,
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "latestIsYtd": true,
-  "average": 11.87,
+  "average": 11.88,
   "positiveYears": 73,
   "totalYears": 99,
   "withinAvgPlusMinus2": 7,
@@ -592,7 +592,7 @@
     },
     {
       "year": 2026,
-      "value": 8.41
+      "value": 9.3
     }
   ]
 }
