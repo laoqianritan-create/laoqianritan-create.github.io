@@ -12,20 +12,7 @@
       "subsector": "Technology Hardware, Storage & Peripherals",
       "return1y": 0.2351,
       "ytdReturn": 0.295,
-      "weight": 7.1456
-    },
-    {
-      "ticker": "GOOG",
-      "name": "Alphabet Inc.",
-      "nameEn": "Alphabet Inc.",
-      "marketCap": 3670000000000.0,
-      "price": 288.49,
-      "sector": "Communication Services",
-      "sectorEn": "Communication Services",
-      "subsector": "Interactive Media & Services",
-      "return1y": -0.1002,
-      "ytdReturn": -0.0851,
-      "weight": 5.142
+      "weight": 7.1567
     },
     {
       "ticker": "NVDA",
@@ -38,7 +25,7 @@
       "subsector": "Semiconductors",
       "return1y": -0.1552,
       "ytdReturn": -0.1966,
-      "weight": 5.128
+      "weight": 5.136
     },
     {
       "ticker": "GOOGL",
@@ -51,7 +38,20 @@
       "subsector": "Interactive Media & Services",
       "return1y": -0.0876,
       "ytdReturn": -0.0746,
-      "weight": 5.0299
+      "weight": 5.0378
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "nameEn": "Alphabet Inc.",
+      "marketCap": 3570000000000.0,
+      "price": 288.49,
+      "sector": "Communication Services",
+      "sectorEn": "Communication Services",
+      "subsector": "Interactive Media & Services",
+      "return1y": -0.1002,
+      "ytdReturn": -0.0851,
+      "weight": 5.0097
     },
     {
       "ticker": "MSFT",
@@ -64,7 +64,7 @@
       "subsector": "Systems Software",
       "return1y": -0.0025,
       "ytdReturn": 0.0076,
-      "weight": 4.9599
+      "weight": 4.9676
     },
     {
       "ticker": "AMZN",
@@ -77,7 +77,7 @@
       "subsector": "Broadline Retail",
       "return1y": 0.1295,
       "ytdReturn": 0.1588,
-      "weight": 3.9791
+      "weight": 3.9853
     },
     {
       "ticker": "TSLA",
@@ -90,7 +90,7 @@
       "subsector": "Automobile Manufacturers",
       "return1y": -0.0496,
       "ytdReturn": -0.0308,
-      "weight": 2.3538
+      "weight": 2.3575
     },
     {
       "ticker": "META",
@@ -103,7 +103,7 @@
       "subsector": "Interactive Media & Services",
       "return1y": 0.0105,
       "ytdReturn": -0.0063,
-      "weight": 2.3118
+      "weight": 2.3154
     },
     {
       "ticker": "AVGO",
@@ -116,7 +116,7 @@
       "subsector": "Semiconductors",
       "return1y": -0.1058,
       "ytdReturn": -0.0209,
-      "weight": 2.2698
+      "weight": 2.2733
     },
     {
       "ticker": "LLY",
@@ -129,7 +129,7 @@
       "subsector": "Pharmaceuticals",
       "return1y": 0.3647,
       "ytdReturn": 0.3056,
-      "weight": 1.7654
+      "weight": 1.7681
     },
     {
       "ticker": "BRK.B",
@@ -142,7 +142,7 @@
       "subsector": "Multi-Sector Holdings",
       "return1y": 0.1437,
       "ytdReturn": 0.1592,
-      "weight": 1.7093
+      "weight": 1.712
     },
     {
       "ticker": "WMT",
@@ -155,7 +155,7 @@
       "subsector": "Consumer Staples Merchandise Retail",
       "return1y": 0.1069,
       "ytdReturn": 0.1231,
-      "weight": 1.4011
+      "weight": 1.4033
     },
     {
       "ticker": "JPM",
@@ -168,7 +168,7 @@
       "subsector": "Diversified Banks",
       "return1y": 0.0416,
       "ytdReturn": -0.0012,
-      "weight": 1.2096
+      "weight": 1.2115
     },
     {
       "ticker": "V",
@@ -181,7 +181,7 @@
       "subsector": "Transaction & Payment Processing Services",
       "return1y": 0.314,
       "ytdReturn": 0.25,
-      "weight": 1.1447
+      "weight": 1.1465
     },
     {
       "ticker": "MU",
@@ -194,7 +194,7 @@
       "subsector": "Semiconductors",
       "return1y": 2.0727,
       "ytdReturn": 1.2811,
-      "weight": 1.1441
+      "weight": 1.1459
     },
     {
       "ticker": "AMD",
@@ -207,7 +207,7 @@
       "subsector": "Semiconductors",
       "return1y": 1.1036,
       "ytdReturn": 1.0484,
-      "weight": 1.0623
+      "weight": 1.0639
     },
     {
       "ticker": "XOM",
@@ -220,7 +220,7 @@
       "subsector": "Integrated Oil & Gas",
       "return1y": 0.3842,
       "ytdReturn": 0.3295,
-      "weight": 0.932
+      "weight": 0.9334
     },
     {
       "ticker": "JNJ",
@@ -233,7 +233,7 @@
       "subsector": "Pharmaceuticals",
       "return1y": 0.3029,
       "ytdReturn": 0.2902,
-      "weight": 0.9023
+      "weight": 0.9038
     },
     {
       "ticker": "MA",
@@ -246,7 +246,7 @@
       "subsector": "Transaction & Payment Processing Services",
       "return1y": 0.2139,
       "ytdReturn": 0.1937,
-      "weight": 0.8205
+      "weight": 0.8218
     },
     {
       "ticker": "ABBV",
@@ -259,7 +259,7 @@
       "subsector": "Biotechnology",
       "return1y": 0.2431,
       "ytdReturn": 0.2481,
-      "weight": 0.7088
+      "weight": 0.7099
     },
     {
       "ticker": "COST",
@@ -272,7 +272,7 @@
       "subsector": "Consumer Staples Merchandise Retail",
       "return1y": 0.1822,
       "ytdReturn": 0.2759,
-      "weight": 0.6769
+      "weight": 0.678
     },
     {
       "ticker": "PLTR",
@@ -285,7 +285,7 @@
       "subsector": "Application Software",
       "return1y": 0.0441,
       "ytdReturn": 0.0952,
-      "weight": 0.6206
+      "weight": 0.6216
     },
     {
       "ticker": "CVX",
@@ -298,7 +298,7 @@
       "subsector": "Integrated Oil & Gas",
       "return1y": 0.4227,
       "ytdReturn": 0.3834,
-      "weight": 0.5896
+      "weight": 0.5905
     },
     {
       "ticker": "KO",
@@ -311,7 +311,7 @@
       "subsector": "Soft Drinks & Non-alcoholic Beverages",
       "return1y": 0.3357,
       "ytdReturn": 0.3683,
-      "weight": 0.5701
+      "weight": 0.571
     },
     {
       "ticker": "PG",
@@ -324,7 +324,7 @@
       "subsector": "Personal Care Products",
       "return1y": 0.1882,
       "ytdReturn": 0.2294,
-      "weight": 0.5661
+      "weight": 0.567
     },
     {
       "ticker": "CSCO",
@@ -337,7 +337,7 @@
       "subsector": "Communications Equipment",
       "return1y": 0.3047,
       "ytdReturn": 0.334,
-      "weight": 0.5603
+      "weight": 0.5612
     },
     {
       "ticker": "HD",
@@ -350,7 +350,7 @@
       "subsector": "Home Improvement Retail",
       "return1y": -0.0044,
       "ytdReturn": 0.0304,
-      "weight": 0.4982
+      "weight": 0.499
     },
     {
       "ticker": "MRK",
@@ -363,7 +363,7 @@
       "subsector": "Pharmaceuticals",
       "return1y": 0.3955,
       "ytdReturn": 0.3407,
-      "weight": 0.493
+      "weight": 0.4937
     },
     {
       "ticker": "GE",
@@ -376,7 +376,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": 0.1722,
       "ytdReturn": 0.0543,
-      "weight": 0.4896
+      "weight": 0.4904
     },
     {
       "ticker": "BAC",
@@ -389,7 +389,7 @@
       "subsector": "Diversified Banks",
       "return1y": -0.1033,
       "ytdReturn": -0.1332,
-      "weight": 0.4689
+      "weight": 0.4696
     },
     {
       "ticker": "ORCL",
@@ -402,7 +402,7 @@
       "subsector": "Application Software",
       "return1y": -0.484,
       "ytdReturn": -0.4523,
-      "weight": 0.4682
+      "weight": 0.469
     },
     {
       "ticker": "PANW",
@@ -415,7 +415,7 @@
       "subsector": "Systems Software",
       "return1y": 1.0894,
       "ytdReturn": 1.2556,
-      "weight": 0.4654
+      "weight": 0.4661
     },
     {
       "ticker": "UNH",
@@ -428,7 +428,7 @@
       "subsector": "Managed Health Care",
       "return1y": 0.0575,
       "ytdReturn": 0.0679,
-      "weight": 0.451
+      "weight": 0.4517
     },
     {
       "ticker": "INTC",
@@ -441,7 +441,7 @@
       "subsector": "Semiconductors",
       "return1y": 0.3825,
       "ytdReturn": 0.5363,
-      "weight": 0.4505
+      "weight": 0.4512
     },
     {
       "ticker": "PM",
@@ -454,7 +454,7 @@
       "subsector": "Tobacco",
       "return1y": 0.2231,
       "ytdReturn": 0.1575,
-      "weight": 0.4052
+      "weight": 0.4058
     },
     {
       "ticker": "RTX",
@@ -467,7 +467,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": 0.2096,
       "ytdReturn": 0.0882,
-      "weight": 0.3852
+      "weight": 0.3858
     },
     {
       "ticker": "MS",
@@ -480,7 +480,7 @@
       "subsector": "Investment Banking & Brokerage",
       "return1y": 0.0062,
       "ytdReturn": -0.0391,
-      "weight": 0.3828
+      "weight": 0.3834
     },
     {
       "ticker": "CAT",
@@ -493,7 +493,7 @@
       "subsector": "Construction Machinery & Heavy Transportation Equipment",
       "return1y": -0.009,
       "ytdReturn": -0.0205,
-      "weight": 0.3755
+      "weight": 0.3761
     },
     {
       "ticker": "AMAT",
@@ -506,7 +506,7 @@
       "subsector": "Semiconductor Materials & Equipment",
       "return1y": 0.233,
       "ytdReturn": 0.2319,
-      "weight": 0.3683
+      "weight": 0.3689
     },
     {
       "ticker": "AMGN",
@@ -519,7 +519,7 @@
       "subsector": "Biotechnology",
       "return1y": 0.3966,
       "ytdReturn": 0.4723,
-      "weight": 0.3656
+      "weight": 0.3662
     },
     {
       "ticker": "TXN",
@@ -532,7 +532,7 @@
       "subsector": "Semiconductors",
       "return1y": 0.56,
       "ytdReturn": 0.6046,
-      "weight": 0.3647
+      "weight": 0.3653
     },
     {
       "ticker": "TMO",
@@ -545,7 +545,7 @@
       "subsector": "Life Sciences Tools & Services",
       "return1y": 0.2103,
       "ytdReturn": 0.1856,
-      "weight": 0.3647
+      "weight": 0.3653
     },
     {
       "ticker": "GS",
@@ -558,7 +558,7 @@
       "subsector": "Investment Banking & Brokerage",
       "return1y": 0.0124,
       "ytdReturn": -0.0737,
-      "weight": 0.356
+      "weight": 0.3566
     },
     {
       "ticker": "ANET",
@@ -571,7 +571,7 @@
       "subsector": "Communications Equipment",
       "return1y": 0.5562,
       "ytdReturn": 0.4886,
-      "weight": 0.3521
+      "weight": 0.3526
     },
     {
       "ticker": "LRCX",
@@ -584,7 +584,7 @@
       "subsector": "Semiconductor Materials & Equipment",
       "return1y": 0.2464,
       "ytdReturn": 0.0759,
-      "weight": 0.3485
+      "weight": 0.349
     },
     {
       "ticker": "NFLX",
@@ -597,7 +597,7 @@
       "subsector": "Movies & Entertainment",
       "return1y": -0.4209,
       "ytdReturn": -0.3384,
-      "weight": 0.3464
+      "weight": 0.3469
     },
     {
       "ticker": "CRWD",
@@ -610,7 +610,7 @@
       "subsector": "Systems Software",
       "return1y": 0.8257,
       "ytdReturn": 1.1099,
-      "weight": 0.3455
+      "weight": 0.346
     },
     {
       "ticker": "WFC",
@@ -623,7 +623,7 @@
       "subsector": "Diversified Banks",
       "return1y": -0.0838,
       "ytdReturn": -0.1401,
-      "weight": 0.3443
+      "weight": 0.3448
     },
     {
       "ticker": "LIN",
@@ -636,7 +636,7 @@
       "subsector": "Industrial Gases",
       "return1y": 0.2787,
       "ytdReturn": 0.2192,
-      "weight": 0.3365
+      "weight": 0.337
     },
     {
       "ticker": "IBM",
@@ -649,7 +649,7 @@
       "subsector": "IT Consulting & Other Services",
       "return1y": -0.1651,
       "ytdReturn": -0.1332,
-      "weight": 0.3346
+      "weight": 0.3351
     },
     {
       "ticker": "DELL",
@@ -662,7 +662,7 @@
       "subsector": "Technology Hardware, Storage & Peripherals",
       "return1y": 1.6727,
       "ytdReturn": 1.7946,
-      "weight": 0.3182
+      "weight": 0.3187
     },
     {
       "ticker": "DIS",
@@ -675,7 +675,7 @@
       "subsector": "Movies & Entertainment",
       "return1y": 0.2422,
       "ytdReturn": 0.1743,
-      "weight": 0.3143
+      "weight": 0.3148
     },
     {
       "ticker": "GILD",
@@ -688,7 +688,7 @@
       "subsector": "Biotechnology",
       "return1y": 0.3937,
       "ytdReturn": 0.4326,
-      "weight": 0.3027
+      "weight": 0.3032
     },
     {
       "ticker": "GEV",
@@ -701,7 +701,7 @@
       "subsector": "Heavy Electrical Equipment",
       "return1y": 0.361,
       "ytdReturn": 0.2056,
-      "weight": 0.3022
+      "weight": 0.3027
     },
     {
       "ticker": "AXP",
@@ -714,7 +714,7 @@
       "subsector": "Consumer Finance",
       "return1y": -0.1296,
       "ytdReturn": -0.1403,
-      "weight": 0.301
+      "weight": 0.3015
     },
     {
       "ticker": "APH",
@@ -727,7 +727,7 @@
       "subsector": "Electronic Components",
       "return1y": 0.1808,
       "ytdReturn": 0.1719,
-      "weight": 0.2832
+      "weight": 0.2836
     },
     {
       "ticker": "VZ",
@@ -740,7 +740,7 @@
       "subsector": "Integrated Telecommunication Services",
       "return1y": 0.1758,
       "ytdReturn": 0.1802,
-      "weight": 0.2777
+      "weight": 0.2781
     },
     {
       "ticker": "C",
@@ -753,7 +753,7 @@
       "subsector": "Diversified Banks",
       "return1y": 0.1167,
       "ytdReturn": 0.004,
-      "weight": 0.2764
+      "weight": 0.2768
     },
     {
       "ticker": "MCD",
@@ -766,7 +766,7 @@
       "subsector": "Restaurants",
       "return1y": -0.0946,
       "ytdReturn": -0.0813,
-      "weight": 0.2755
+      "weight": 0.2759
     },
     {
       "ticker": "PEP",
@@ -779,7 +779,7 @@
       "subsector": "Soft Drinks & Non-alcoholic Beverages",
       "return1y": -0.0452,
       "ytdReturn": -0.006,
-      "weight": 0.273
+      "weight": 0.2735
     },
     {
       "ticker": "KLAC",
@@ -792,7 +792,7 @@
       "subsector": "Semiconductor Materials & Equipment",
       "return1y": 0.2128,
       "ytdReturn": 0.1531,
-      "weight": 0.2683
+      "weight": 0.2687
     },
     {
       "ticker": "BLK",
@@ -805,7 +805,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": 0.0813,
       "ytdReturn": 0.0761,
-      "weight": 0.2651
+      "weight": 0.2655
     },
     {
       "ticker": "TMUS",
@@ -818,7 +818,7 @@
       "subsector": "Wireless Telecommunication Services",
       "return1y": -0.1673,
       "ytdReturn": -0.1301,
-      "weight": 0.2577
+      "weight": 0.2581
     },
     {
       "ticker": "ABT",
@@ -831,7 +831,7 @@
       "subsector": "Health Care Equipment",
       "return1y": -0.1533,
       "ytdReturn": -0.1458,
-      "weight": 0.2574
+      "weight": 0.2578
     },
     {
       "ticker": "NEE",
@@ -844,7 +844,7 @@
       "subsector": "Multi-Utilities",
       "return1y": 0.0297,
       "ytdReturn": 0.0808,
-      "weight": 0.257
+      "weight": 0.2574
     },
     {
       "ticker": "UNP",
@@ -857,7 +857,7 @@
       "subsector": "Rail Transportation",
       "return1y": 0.2904,
       "ytdReturn": 0.3089,
-      "weight": 0.2527
+      "weight": 0.2531
     },
     {
       "ticker": "WELL",
@@ -870,7 +870,7 @@
       "subsector": "Health Care REITs",
       "return1y": 0.2145,
       "ytdReturn": 0.3119,
-      "weight": 0.2521
+      "weight": 0.2525
     },
     {
       "ticker": "QCOM",
@@ -883,7 +883,7 @@
       "subsector": "Semiconductors",
       "return1y": -0.0484,
       "ytdReturn": -0.0369,
-      "weight": 0.2498
+      "weight": 0.2501
     },
     {
       "ticker": "DE",
@@ -896,7 +896,7 @@
       "subsector": "Agricultural & Farm Machinery",
       "return1y": 0.3397,
       "ytdReturn": 0.3828,
-      "weight": 0.2439
+      "weight": 0.2442
     },
     {
       "ticker": "ADI",
@@ -909,7 +909,7 @@
       "subsector": "Semiconductors",
       "return1y": 0.2643,
       "ytdReturn": 0.2851,
-      "weight": 0.2379
+      "weight": 0.2383
     },
     {
       "ticker": "COP",
@@ -922,7 +922,7 @@
       "subsector": "Oil & Gas Exploration & Production",
       "return1y": 0.5323,
       "ytdReturn": 0.4548,
-      "weight": 0.233
+      "weight": 0.2334
     },
     {
       "ticker": "PFE",
@@ -935,7 +935,7 @@
       "subsector": "Pharmaceuticals",
       "return1y": 0.1189,
       "ytdReturn": 0.1362,
-      "weight": 0.2285
+      "weight": 0.2288
     },
     {
       "ticker": "DHR",
@@ -948,7 +948,7 @@
       "subsector": "Life Sciences Tools & Services",
       "return1y": 0.001,
       "ytdReturn": -0.0075,
-      "weight": 0.2254
+      "weight": 0.2258
     },
     {
       "ticker": "SCHW",
@@ -961,7 +961,7 @@
       "subsector": "Investment Banking & Brokerage",
       "return1y": -0.0173,
       "ytdReturn": -0.0907,
-      "weight": 0.2233
+      "weight": 0.2237
     },
     {
       "ticker": "CRM",
@@ -974,7 +974,7 @@
       "subsector": "Application Software",
       "return1y": -0.1942,
       "ytdReturn": -0.2415,
-      "weight": 0.2218
+      "weight": 0.2222
     },
     {
       "ticker": "T",
@@ -987,7 +987,7 @@
       "subsector": "Integrated Telecommunication Services",
       "return1y": -0.0897,
       "ytdReturn": -0.0615,
-      "weight": 0.2176
+      "weight": 0.2179
     },
     {
       "ticker": "BX",
@@ -1000,7 +1000,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": -0.1916,
       "ytdReturn": -0.2287,
-      "weight": 0.2134
+      "weight": 0.2137
     },
     {
       "ticker": "TJX",
@@ -1013,7 +1013,7 @@
       "subsector": "Apparel Retail",
       "return1y": -0.0896,
       "ytdReturn": -0.1145,
-      "weight": 0.2094
+      "weight": 0.2098
     },
     {
       "ticker": "ISRG",
@@ -1026,7 +1026,7 @@
       "subsector": "Health Care Equipment",
       "return1y": -0.2619,
       "ytdReturn": -0.2518,
-      "weight": 0.2042
+      "weight": 0.2045
     },
     {
       "ticker": "CB",
@@ -1039,7 +1039,7 @@
       "subsector": "Property & Casualty Insurance",
       "return1y": 0.2772,
       "ytdReturn": 0.2153,
-      "weight": 0.2017
+      "weight": 0.202
     },
     {
       "ticker": "LMT",
@@ -1052,7 +1052,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": 0.3578,
       "ytdReturn": 0.2205,
-      "weight": 0.1963
+      "weight": 0.1967
     },
     {
       "ticker": "APP",
@@ -1065,7 +1065,7 @@
       "subsector": "Advertising",
       "return1y": -0.3622,
       "ytdReturn": -0.3169,
-      "weight": 0.1961
+      "weight": 0.1964
     },
     {
       "ticker": "ACN",
@@ -1078,7 +1078,7 @@
       "subsector": "IT Consulting & Other Services",
       "return1y": -0.1371,
       "ytdReturn": -0.0943,
-      "weight": 0.1949
+      "weight": 0.1952
     },
     {
       "ticker": "BA",
@@ -1091,7 +1091,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": -0.1463,
       "ytdReturn": -0.2409,
-      "weight": 0.192
+      "weight": 0.1923
     },
     {
       "ticker": "VRTX",
@@ -1104,7 +1104,7 @@
       "subsector": "Biotechnology",
       "return1y": 0.1657,
       "ytdReturn": 0.1941,
-      "weight": 0.1918
+      "weight": 0.1921
     },
     {
       "ticker": "ETN",
@@ -1117,7 +1117,7 @@
       "subsector": "Electrical Components & Equipment",
       "return1y": 0.0493,
       "ytdReturn": 0.0758,
-      "weight": 0.1917
+      "weight": 0.192
     },
     {
       "ticker": "SPGI",
@@ -1130,7 +1130,7 @@
       "subsector": "Financial Exchanges & Data",
       "return1y": -0.0104,
       "ytdReturn": -0.0351,
-      "weight": 0.1901
+      "weight": 0.1904
     },
     {
       "ticker": "MRVL",
@@ -1143,7 +1143,7 @@
       "subsector": "Semiconductors",
       "return1y": 0.5361,
       "ytdReturn": 0.7219,
-      "weight": 0.1894
+      "weight": 0.1897
     },
     {
       "ticker": "UBER",
@@ -1156,7 +1156,7 @@
       "subsector": "Passenger Ground Transportation",
       "return1y": -0.2707,
       "ytdReturn": -0.2019,
-      "weight": 0.1892
+      "weight": 0.1895
     },
     {
       "ticker": "PGR",
@@ -1169,7 +1169,7 @@
       "subsector": "Property & Casualty Insurance",
       "return1y": 0.0096,
       "ytdReturn": 0.0813,
-      "weight": 0.1862
+      "weight": 0.1865
     },
     {
       "ticker": "LOW",
@@ -1182,7 +1182,7 @@
       "subsector": "Home Improvement Retail",
       "return1y": -0.0424,
       "ytdReturn": -0.0422,
-      "weight": 0.1859
+      "weight": 0.1862
     },
     {
       "ticker": "STX",
@@ -1195,7 +1195,7 @@
       "subsector": "Technology Hardware, Storage & Peripherals",
       "return1y": 1.2321,
       "ytdReturn": 1.008,
-      "weight": 0.1857
+      "weight": 0.186
     },
     {
       "ticker": "BMY",
@@ -1208,7 +1208,7 @@
       "subsector": "Pharmaceuticals",
       "return1y": 0.2378,
       "ytdReturn": 0.1799,
-      "weight": 0.1807
+      "weight": 0.1809
     },
     {
       "ticker": "MO",
@@ -1221,7 +1221,7 @@
       "subsector": "Tobacco",
       "return1y": 0.3241,
       "ytdReturn": 0.3495,
-      "weight": 0.1803
+      "weight": 0.1805
     },
     {
       "ticker": "SBUX",
@@ -1234,7 +1234,7 @@
       "subsector": "Restaurants",
       "return1y": 0.2629,
       "ytdReturn": 0.3101,
-      "weight": 0.1757
+      "weight": 0.176
     },
     {
       "ticker": "ADP",
@@ -1247,7 +1247,7 @@
       "subsector": "Human Resource & Employment Services",
       "return1y": 0.2188,
       "ytdReturn": 0.2542,
-      "weight": 0.1754
+      "weight": 0.1757
     },
     {
       "ticker": "PLD",
@@ -1260,7 +1260,7 @@
       "subsector": "Industrial REITs",
       "return1y": -0.0093,
       "ytdReturn": -0.0082,
-      "weight": 0.1739
+      "weight": 0.1742
     },
     {
       "ticker": "MCK",
@@ -1273,7 +1273,7 @@
       "subsector": "Health Care Distributors",
       "return1y": 0.3103,
       "ytdReturn": 0.2815,
-      "weight": 0.1707
+      "weight": 0.171
     },
     {
       "ticker": "WDC",
@@ -1286,7 +1286,7 @@
       "subsector": "Technology Hardware, Storage & Peripherals",
       "return1y": 1.0773,
       "ytdReturn": 0.7219,
-      "weight": 0.1695
+      "weight": 0.1698
     },
     {
       "ticker": "PH",
@@ -1299,7 +1299,7 @@
       "subsector": "Industrial Machinery & Supplies & Components",
       "return1y": 0.0989,
       "ytdReturn": 0.0684,
-      "weight": 0.1687
+      "weight": 0.169
     },
     {
       "ticker": "SYK",
@@ -1312,7 +1312,20 @@
       "subsector": "Health Care Equipment",
       "return1y": -0.1366,
       "ytdReturn": -0.0925,
-      "weight": 0.1685
+      "weight": 0.1688
+    },
+    {
+      "ticker": "MDT",
+      "name": "Medtronic plc",
+      "nameEn": "Medtronic plc",
+      "marketCap": 115970000000.0,
+      "price": 94.56,
+      "sector": "Health Care",
+      "sectorEn": "Health Care",
+      "subsector": "Health Care Equipment",
+      "return1y": -0.0727,
+      "ytdReturn": -0.0155,
+      "weight": 0.1627
     },
     {
       "ticker": "CME",
@@ -1325,20 +1338,7 @@
       "subsector": "Financial Exchanges & Data",
       "return1y": 0.1797,
       "ytdReturn": 0.2001,
-      "weight": 0.1623
-    },
-    {
-      "ticker": "MDT",
-      "name": "Medtronic plc",
-      "nameEn": "Medtronic plc",
-      "marketCap": 115750000000.0,
-      "price": 94.56,
-      "sector": "Health Care",
-      "sectorEn": "Health Care",
-      "subsector": "Health Care Equipment",
-      "return1y": -0.0727,
-      "ytdReturn": -0.0155,
-      "weight": 0.1622
+      "weight": 0.1626
     },
     {
       "ticker": "SO",
@@ -1351,7 +1351,7 @@
       "subsector": "Electric Utilities",
       "return1y": 0.0899,
       "ytdReturn": 0.0999,
-      "weight": 0.1618
+      "weight": 0.1621
     },
     {
       "ticker": "BKNG",
@@ -1364,7 +1364,7 @@
       "subsector": "Hotels, Resorts & Cruise Lines",
       "return1y": -0.2501,
       "ytdReturn": -0.289,
-      "weight": 0.1578
+      "weight": 0.158
     },
     {
       "ticker": "NEM",
@@ -1377,7 +1377,7 @@
       "subsector": "Gold",
       "return1y": 0.2076,
       "ytdReturn": 0.0696,
-      "weight": 0.1572
+      "weight": 0.1575
     },
     {
       "ticker": "COF",
@@ -1390,7 +1390,7 @@
       "subsector": "Consumer Finance",
       "return1y": -0.1952,
       "ytdReturn": -0.2624,
-      "weight": 0.1541
+      "weight": 0.1544
     },
     {
       "ticker": "MAR",
@@ -1403,7 +1403,7 @@
       "subsector": "Hotels, Resorts & Cruise Lines",
       "return1y": 0.393,
       "ytdReturn": 0.3629,
-      "weight": 0.1541
+      "weight": 0.1544
     },
     {
       "ticker": "FTNT",
@@ -1416,7 +1416,7 @@
       "subsector": "Systems Software",
       "return1y": 0.7864,
       "ytdReturn": 0.8983,
-      "weight": 0.1522
+      "weight": 0.1524
     },
     {
       "ticker": "ABNB",
@@ -1429,7 +1429,7 @@
       "subsector": "Hotels, Resorts & Cruise Lines",
       "return1y": 0.5343,
       "ytdReturn": 0.3858,
-      "weight": 0.1517
+      "weight": 0.152
     },
     {
       "ticker": "CVS",
@@ -1442,7 +1442,7 @@
       "subsector": "Health Care Services",
       "return1y": 0.1227,
       "ytdReturn": 0.0508,
-      "weight": 0.1509
+      "weight": 0.1512
     },
     {
       "ticker": "MPC",
@@ -1455,7 +1455,7 @@
       "subsector": "Oil & Gas Refining & Marketing",
       "return1y": 0.9994,
       "ytdReturn": 1.2934,
-      "weight": 0.1445
+      "weight": 0.1447
     },
     {
       "ticker": "SNDK",
@@ -1468,6 +1468,19 @@
       "subsector": "Technology Hardware, Storage & Peripherals",
       "return1y": 2.707,
       "ytdReturn": 1.6179,
+      "weight": 0.1439
+    },
+    {
+      "ticker": "DUK",
+      "name": "Duke Energy Corporation",
+      "nameEn": "Duke Energy Corporation",
+      "marketCap": 102380000000.0,
+      "price": 131.31,
+      "sector": "Utilities",
+      "sectorEn": "Utilities",
+      "subsector": "Electric Utilities",
+      "return1y": 0.107,
+      "ytdReturn": 0.1181,
       "weight": 0.1437
     },
     {
@@ -1481,20 +1494,7 @@
       "subsector": "Construction & Engineering",
       "return1y": 0.4906,
       "ytdReturn": 0.546,
-      "weight": 0.1435
-    },
-    {
-      "ticker": "DUK",
-      "name": "Duke Energy Corporation",
-      "nameEn": "Duke Energy Corporation",
-      "marketCap": 102380000000.0,
-      "price": 131.31,
-      "sector": "Utilities",
-      "sectorEn": "Utilities",
-      "subsector": "Electric Utilities",
-      "return1y": 0.107,
-      "ytdReturn": 0.1181,
-      "weight": 0.1434
+      "weight": 0.1437
     },
     {
       "ticker": "MRNA",
@@ -1507,7 +1507,7 @@
       "subsector": "Biotechnology",
       "return1y": 9.0346,
       "ytdReturn": 7.1876,
-      "weight": 0.1432
+      "weight": 0.1435
     },
     {
       "ticker": "MRSH",
@@ -1520,7 +1520,7 @@
       "subsector": "Insurance Brokers",
       "return1y": 0.1661,
       "ytdReturn": 0.175,
-      "weight": 0.1429
+      "weight": 0.1431
     },
     {
       "ticker": "BNY",
@@ -1533,7 +1533,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": 0.3296,
       "ytdReturn": 0.2848,
-      "weight": 0.1418
+      "weight": 0.142
     },
     {
       "ticker": "ICE",
@@ -1546,33 +1546,7 @@
       "subsector": "Financial Exchanges & Data",
       "return1y": 0.1467,
       "ytdReturn": 0.1242,
-      "weight": 0.1408
-    },
-    {
-      "ticker": "UPS",
-      "name": "United Parcel Service, Inc.",
-      "nameEn": "United Parcel Service, Inc.",
-      "marketCap": 100270000000.0,
-      "price": 117.76,
-      "sector": "Industrials",
-      "sectorEn": "Industrials",
-      "subsector": "Air Freight & Logistics",
-      "return1y": 0.1991,
-      "ytdReturn": 0.1657,
-      "weight": 0.1405
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals, Inc.",
-      "nameEn": "Regeneron Pharmaceuticals, Inc.",
-      "marketCap": 100210000000.0,
-      "price": 998.61,
-      "sector": "Health Care",
-      "sectorEn": "Health Care",
-      "subsector": "Biotechnology",
-      "return1y": 0.3799,
-      "ytdReturn": 0.2864,
-      "weight": 0.1404
+      "weight": 0.1411
     },
     {
       "ticker": "GD",
@@ -1585,7 +1559,33 @@
       "subsector": "Aerospace & Defense",
       "return1y": 0.0988,
       "ytdReturn": 0.0818,
-      "weight": 0.1404
+      "weight": 0.1407
+    },
+    {
+      "ticker": "UPS",
+      "name": "United Parcel Service, Inc.",
+      "nameEn": "United Parcel Service, Inc.",
+      "marketCap": 100270000000.0,
+      "price": 117.76,
+      "sector": "Industrials",
+      "sectorEn": "Industrials",
+      "subsector": "Air Freight & Logistics",
+      "return1y": 0.1991,
+      "ytdReturn": 0.1657,
+      "weight": 0.1407
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "nameEn": "Regeneron Pharmaceuticals, Inc.",
+      "marketCap": 100210000000.0,
+      "price": 998.61,
+      "sector": "Health Care",
+      "sectorEn": "Health Care",
+      "subsector": "Biotechnology",
+      "return1y": 0.3799,
+      "ytdReturn": 0.2864,
+      "weight": 0.1406
     },
     {
       "ticker": "EQIX",
@@ -1598,7 +1598,7 @@
       "subsector": "Data Center REITs",
       "return1y": 0.3786,
       "ytdReturn": 0.322,
-      "weight": 0.1401
+      "weight": 0.1403
     },
     {
       "ticker": "GLW",
@@ -1611,7 +1611,7 @@
       "subsector": "Electronic Components",
       "return1y": 0.3852,
       "ytdReturn": 0.2764,
-      "weight": 0.1397
+      "weight": 0.1399
     },
     {
       "ticker": "VLO",
@@ -1624,7 +1624,7 @@
       "subsector": "Oil & Gas Refining & Marketing",
       "return1y": 1.0148,
       "ytdReturn": 1.1579,
-      "weight": 0.1394
+      "weight": 0.1396
     },
     {
       "ticker": "MMM",
@@ -1637,7 +1637,7 @@
       "subsector": "Industrial Conglomerates",
       "return1y": 0.1088,
       "ytdReturn": 0.186,
-      "weight": 0.1389
+      "weight": 0.1392
     },
     {
       "ticker": "PSX",
@@ -1650,7 +1650,7 @@
       "subsector": "Oil & Gas Refining & Marketing",
       "return1y": 0.8076,
       "ytdReturn": 0.936,
-      "weight": 0.1382
+      "weight": 0.1384
     },
     {
       "ticker": "WM",
@@ -1663,7 +1663,7 @@
       "subsector": "Environmental & Facilities Services",
       "return1y": 0.1309,
       "ytdReturn": 0.1193,
-      "weight": 0.1362
+      "weight": 0.1364
     },
     {
       "ticker": "CSX",
@@ -1676,7 +1676,7 @@
       "subsector": "Rail Transportation",
       "return1y": 0.4626,
       "ytdReturn": 0.4497,
-      "weight": 0.1357
+      "weight": 0.1359
     },
     {
       "ticker": "HCA",
@@ -1689,7 +1689,7 @@
       "subsector": "Health Care Facilities",
       "return1y": -0.0613,
       "ytdReturn": -0.0286,
-      "weight": 0.1337
+      "weight": 0.1339
     },
     {
       "ticker": "TT",
@@ -1702,7 +1702,7 @@
       "subsector": "Building Products",
       "return1y": 0.047,
       "ytdReturn": 0.0762,
-      "weight": 0.1314
+      "weight": 0.1316
     },
     {
       "ticker": "NOW",
@@ -1715,7 +1715,7 @@
       "subsector": "Systems Software",
       "return1y": -0.4595,
       "ytdReturn": -0.3894,
-      "weight": 0.1309
+      "weight": 0.1311
     },
     {
       "ticker": "MSI",
@@ -1728,7 +1728,7 @@
       "subsector": "Communications Equipment",
       "return1y": 0.4909,
       "ytdReturn": 0.4701,
-      "weight": 0.1298
+      "weight": 0.13
     },
     {
       "ticker": "EMR",
@@ -1741,7 +1741,7 @@
       "subsector": "Electrical Components & Equipment",
       "return1y": 0.244,
       "ytdReturn": 0.2355,
-      "weight": 0.129
+      "weight": 0.1292
     },
     {
       "ticker": "CEG",
@@ -1754,7 +1754,7 @@
       "subsector": "Electric Utilities",
       "return1y": -0.2771,
       "ytdReturn": -0.287,
-      "weight": 0.1286
+      "weight": 0.1288
     },
     {
       "ticker": "USB",
@@ -1767,7 +1767,7 @@
       "subsector": "Diversified Banks",
       "return1y": 0.1484,
       "ytdReturn": 0.0846,
-      "weight": 0.1277
+      "weight": 0.1279
     },
     {
       "ticker": "HWM",
@@ -1780,7 +1780,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": 0.1731,
       "ytdReturn": 0.0766,
-      "weight": 0.127
+      "weight": 0.1272
     },
     {
       "ticker": "WMB",
@@ -1793,7 +1793,7 @@
       "subsector": "Oil & Gas Storage & Transportation",
       "return1y": 0.1745,
       "ytdReturn": 0.188,
-      "weight": 0.1266
+      "weight": 0.1268
     },
     {
       "ticker": "CMCSA",
@@ -1806,7 +1806,7 @@
       "subsector": "Cable & Satellite",
       "return1y": -0.0162,
       "ytdReturn": -0.0865,
-      "weight": 0.1258
+      "weight": 0.126
     },
     {
       "ticker": "CTAS",
@@ -1819,7 +1819,7 @@
       "subsector": "Diversified Support Services",
       "return1y": 0.2108,
       "ytdReturn": 0.2097,
-      "weight": 0.1244
+      "weight": 0.1246
     },
     {
       "ticker": "RCL",
@@ -1832,7 +1832,7 @@
       "subsector": "Hotels, Resorts & Cruise Lines",
       "return1y": 0.2441,
       "ytdReturn": 0.1673,
-      "weight": 0.1239
+      "weight": 0.1241
     },
     {
       "ticker": "SPG",
@@ -1845,7 +1845,7 @@
       "subsector": "Retail REITs",
       "return1y": 0.2654,
       "ytdReturn": 0.2539,
-      "weight": 0.1222
+      "weight": 0.1224
     },
     {
       "ticker": "PNC",
@@ -1858,7 +1858,7 @@
       "subsector": "Diversified Banks",
       "return1y": 0.1089,
       "ytdReturn": 0.0383,
-      "weight": 0.1221
+      "weight": 0.1223
     },
     {
       "ticker": "ECL",
@@ -1871,7 +1871,7 @@
       "subsector": "Specialty Chemicals",
       "return1y": 0.1744,
       "ytdReturn": 0.182,
-      "weight": 0.122
+      "weight": 0.1222
     },
     {
       "ticker": "ADBE",
@@ -1884,7 +1884,7 @@
       "subsector": "Application Software",
       "return1y": -0.3182,
       "ytdReturn": -0.3315,
-      "weight": 0.1215
+      "weight": 0.1217
     },
     {
       "ticker": "JCI",
@@ -1897,7 +1897,7 @@
       "subsector": "Building Products",
       "return1y": 0.2584,
       "ytdReturn": 0.1751,
-      "weight": 0.1209
+      "weight": 0.1211
     },
     {
       "ticker": "SHW",
@@ -1910,7 +1910,7 @@
       "subsector": "Specialty Chemicals",
       "return1y": 0.0566,
       "ytdReturn": 0.0933,
-      "weight": 0.1206
+      "weight": 0.1208
     },
     {
       "ticker": "KKR",
@@ -1923,7 +1923,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": -0.2397,
       "ytdReturn": -0.254,
-      "weight": 0.1202
+      "weight": 0.1204
     },
     {
       "ticker": "MNST",
@@ -1936,7 +1936,7 @@
       "subsector": "Soft Drinks & Non-alcoholic Beverages",
       "return1y": 0.1804,
       "ytdReturn": 0.1468,
-      "weight": 0.1198
+      "weight": 0.12
     },
     {
       "ticker": "AMT",
@@ -1949,7 +1949,7 @@
       "subsector": "Telecom Tower REITs",
       "return1y": 0.0381,
       "ytdReturn": 0.0463,
-      "weight": 0.1188
+      "weight": 0.119
     },
     {
       "ticker": "MDLZ",
@@ -1962,7 +1962,7 @@
       "subsector": "Packaged Foods & Meats",
       "return1y": 0.1951,
       "ytdReturn": 0.2481,
-      "weight": 0.1188
+      "weight": 0.1189
     },
     {
       "ticker": "CDNS",
@@ -1975,7 +1975,7 @@
       "subsector": "Application Software",
       "return1y": -0.0863,
       "ytdReturn": -0.0106,
-      "weight": 0.1181
+      "weight": 0.1182
     },
     {
       "ticker": "MCO",
@@ -1988,7 +1988,7 @@
       "subsector": "Financial Exchanges & Data",
       "return1y": -0.0083,
       "ytdReturn": -0.0222,
-      "weight": 0.1179
+      "weight": 0.1181
     },
     {
       "ticker": "TRV",
@@ -2001,7 +2001,7 @@
       "subsector": "Property & Casualty Insurance",
       "return1y": 0.4354,
       "ytdReturn": 0.4308,
-      "weight": 0.1172
+      "weight": 0.1174
     },
     {
       "ticker": "HLT",
@@ -2014,7 +2014,7 @@
       "subsector": "Hotels, Resorts & Cruise Lines",
       "return1y": 0.3331,
       "ytdReturn": 0.2751,
-      "weight": 0.1165
+      "weight": 0.1167
     },
     {
       "ticker": "ELV",
@@ -2027,7 +2027,7 @@
       "subsector": "Managed Health Care",
       "return1y": 0.1614,
       "ytdReturn": 0.0843,
-      "weight": 0.1163
+      "weight": 0.1165
     },
     {
       "ticker": "SNPS",
@@ -2040,7 +2040,7 @@
       "subsector": "Application Software",
       "return1y": -0.0838,
       "ytdReturn": -0.1105,
-      "weight": 0.1147
+      "weight": 0.1149
     },
     {
       "ticker": "CVNA",
@@ -2053,7 +2053,7 @@
       "subsector": "Automotive Retail",
       "return1y": -0.0804,
       "ytdReturn": -0.0924,
-      "weight": 0.1136
+      "weight": 0.1138
     },
     {
       "ticker": "ITW",
@@ -2066,7 +2066,7 @@
       "subsector": "Industrial Machinery & Supplies & Components",
       "return1y": 0.1379,
       "ytdReturn": 0.1404,
-      "weight": 0.1133
+      "weight": 0.1135
     },
     {
       "ticker": "NOC",
@@ -2079,7 +2079,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": 0.0222,
       "ytdReturn": -0.0342,
-      "weight": 0.1126
+      "weight": 0.1128
     },
     {
       "ticker": "TGT",
@@ -2092,7 +2092,7 @@
       "subsector": "Consumer Staples Merchandise Retail",
       "return1y": 0.9386,
       "ytdReturn": 0.7537,
-      "weight": 0.1118
+      "weight": 0.112
     },
     {
       "ticker": "EOG",
@@ -2105,7 +2105,7 @@
       "subsector": "Oil & Gas Exploration & Production",
       "return1y": 0.3758,
       "ytdReturn": 0.4302,
-      "weight": 0.1115
+      "weight": 0.1116
     },
     {
       "ticker": "CL",
@@ -2118,7 +2118,7 @@
       "subsector": "Household Products",
       "return1y": 0.2606,
       "ytdReturn": 0.2689,
-      "weight": 0.1098
+      "weight": 0.11
     },
     {
       "ticker": "VRT",
@@ -2131,7 +2131,7 @@
       "subsector": "Electrical Components & Equipment",
       "return1y": 0.1347,
       "ytdReturn": 0.1558,
-      "weight": 0.1095
+      "weight": 0.1097
     },
     {
       "ticker": "DASH",
@@ -2144,7 +2144,7 @@
       "subsector": "Specialized Consumer Services",
       "return1y": -0.2103,
       "ytdReturn": -0.2006,
-      "weight": 0.1073
+      "weight": 0.1075
     },
     {
       "ticker": "FCX",
@@ -2157,7 +2157,7 @@
       "subsector": "Copper",
       "return1y": 0.1922,
       "ytdReturn": 0.0223,
-      "weight": 0.1067
+      "weight": 0.1069
     },
     {
       "ticker": "NSC",
@@ -2170,7 +2170,7 @@
       "subsector": "Rail Transportation",
       "return1y": 0.1503,
       "ytdReturn": 0.1752,
-      "weight": 0.1065
+      "weight": 0.1066
     },
     {
       "ticker": "FDX",
@@ -2183,7 +2183,7 @@
       "subsector": "Air Freight & Logistics",
       "return1y": 0.4867,
       "ytdReturn": 0.3716,
-      "weight": 0.1063
+      "weight": 0.1065
     },
     {
       "ticker": "RSG",
@@ -2196,7 +2196,7 @@
       "subsector": "Environmental & Facilities Services",
       "return1y": 0.1551,
       "ytdReturn": 0.1835,
-      "weight": 0.1062
+      "weight": 0.1064
     },
     {
       "ticker": "HON",
@@ -2209,7 +2209,7 @@
       "subsector": "Industrial Conglomerates",
       "return1y": 0.1645,
       "ytdReturn": 0.1502,
-      "weight": 0.1051
+      "weight": 0.1052
     },
     {
       "ticker": "ORLY",
@@ -2222,7 +2222,7 @@
       "subsector": "Automotive Retail",
       "return1y": -0.0561,
       "ytdReturn": 0.0303,
-      "weight": 0.1046
+      "weight": 0.1048
     },
     {
       "ticker": "KMI",
@@ -2235,7 +2235,7 @@
       "subsector": "Oil & Gas Storage & Transportation",
       "return1y": 0.233,
       "ytdReturn": 0.2089,
-      "weight": 0.1046
+      "weight": 0.1047
     },
     {
       "ticker": "AJG",
@@ -2248,7 +2248,7 @@
       "subsector": "Insurance Brokers",
       "return1y": 0.1746,
       "ytdReturn": 0.1257,
-      "weight": 0.1035
+      "weight": 0.1037
     },
     {
       "ticker": "SLB",
@@ -2261,7 +2261,7 @@
       "subsector": "Oil & Gas Equipment & Services",
       "return1y": 0.3292,
       "ytdReturn": 0.2415,
-      "weight": 0.1032
+      "weight": 0.1034
     },
     {
       "ticker": "INTU",
@@ -2274,7 +2274,7 @@
       "subsector": "Application Software",
       "return1y": -0.573,
       "ytdReturn": -0.5607,
-      "weight": 0.1021
+      "weight": 0.1022
     },
     {
       "ticker": "APO",
@@ -2287,7 +2287,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": -0.0871,
       "ytdReturn": -0.1625,
-      "weight": 0.1016
+      "weight": 0.1017
     },
     {
       "ticker": "AON",
@@ -2300,7 +2300,7 @@
       "subsector": "Insurance Brokers",
       "return1y": -0.0128,
       "ytdReturn": -0.0123,
-      "weight": 0.1011
+      "weight": 0.1012
     },
     {
       "ticker": "APD",
@@ -2313,7 +2313,7 @@
       "subsector": "Industrial Gases",
       "return1y": 0.2329,
       "ytdReturn": 0.2816,
-      "weight": 0.1002
+      "weight": 0.1003
     },
     {
       "ticker": "CI",
@@ -2326,7 +2326,7 @@
       "subsector": "Health Care Services",
       "return1y": -0.0027,
       "ytdReturn": -0.0341,
-      "weight": 0.0995
+      "weight": 0.0997
     },
     {
       "ticker": "AEP",
@@ -2339,7 +2339,7 @@
       "subsector": "Electric Utilities",
       "return1y": 0.1036,
       "ytdReturn": 0.125,
-      "weight": 0.0994
+      "weight": 0.0996
     },
     {
       "ticker": "URI",
@@ -2352,7 +2352,7 @@
       "subsector": "Trading Companies & Distributors",
       "return1y": 0.3834,
       "ytdReturn": 0.332,
-      "weight": 0.0976
+      "weight": 0.0978
     },
     {
       "ticker": "GM",
@@ -2365,20 +2365,7 @@
       "subsector": "Automobile Manufacturers",
       "return1y": 0.096,
       "ytdReturn": 0.0109,
-      "weight": 0.0967
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Robinhood Markets, Inc.",
-      "nameEn": "Robinhood Markets, Inc.",
-      "marketCap": 67920000000.0,
-      "price": 75.42,
-      "sector": "Financials",
-      "sectorEn": "Financials",
-      "subsector": "Investment Banking & Brokerage",
-      "return1y": -0.4356,
-      "ytdReturn": -0.3454,
-      "weight": 0.0952
+      "weight": 0.0969
     },
     {
       "ticker": "DDOG",
@@ -2391,7 +2378,20 @@
       "subsector": "Application Software",
       "return1y": 0.2064,
       "ytdReturn": 0.4054,
-      "weight": 0.0951
+      "weight": 0.0953
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "nameEn": "Robinhood Markets, Inc.",
+      "marketCap": 67920000000.0,
+      "price": 75.42,
+      "sector": "Financials",
+      "sectorEn": "Financials",
+      "subsector": "Investment Banking & Brokerage",
+      "return1y": -0.4356,
+      "ytdReturn": -0.3454,
+      "weight": 0.0953
     },
     {
       "ticker": "GWW",
@@ -2404,7 +2404,7 @@
       "subsector": "Industrial Machinery & Supplies & Components",
       "return1y": 0.488,
       "ytdReturn": 0.4396,
-      "weight": 0.0948
+      "weight": 0.0949
     },
     {
       "ticker": "KMB",
@@ -2417,7 +2417,7 @@
       "subsector": "Household Products",
       "return1y": 0.0296,
       "ytdReturn": 0.0776,
-      "weight": 0.094
+      "weight": 0.0941
     },
     {
       "ticker": "MPWR",
@@ -2430,7 +2430,7 @@
       "subsector": "Semiconductors",
       "return1y": 0.4317,
       "ytdReturn": 0.4649,
-      "weight": 0.0937
+      "weight": 0.0939
     },
     {
       "ticker": "BE",
@@ -2443,20 +2443,7 @@
       "subsector": "Electrical Components & Equipment",
       "return1y": 1.2028,
       "ytdReturn": 1.2879,
-      "weight": 0.0935
-    },
-    {
-      "ticker": "NXPI",
-      "name": "NXP Semiconductors N.V.",
-      "nameEn": "NXP Semiconductors N.V.",
-      "marketCap": 66420000000.0,
-      "price": 263.51,
-      "sector": "Information Technology",
-      "sectorEn": "Information Technology",
-      "subsector": "Semiconductors",
-      "return1y": 0.158,
-      "ytdReturn": 0.1908,
-      "weight": 0.0931
+      "weight": 0.0937
     },
     {
       "ticker": "COR",
@@ -2469,7 +2456,20 @@
       "subsector": "Health Care Distributors",
       "return1y": 0.0405,
       "ytdReturn": 0.0296,
-      "weight": 0.0931
+      "weight": 0.0932
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXP Semiconductors N.V.",
+      "nameEn": "NXP Semiconductors N.V.",
+      "marketCap": 66420000000.0,
+      "price": 263.51,
+      "sector": "Information Technology",
+      "sectorEn": "Information Technology",
+      "subsector": "Semiconductors",
+      "return1y": 0.158,
+      "ytdReturn": 0.1908,
+      "weight": 0.0932
     },
     {
       "ticker": "ROST",
@@ -2482,7 +2482,7 @@
       "subsector": "Apparel Retail",
       "return1y": 0.1664,
       "ytdReturn": 0.1361,
-      "weight": 0.0929
+      "weight": 0.0931
     },
     {
       "ticker": "TRGP",
@@ -2495,7 +2495,7 @@
       "subsector": "Oil & Gas Storage & Transportation",
       "return1y": 0.7497,
       "ytdReturn": 0.6461,
-      "weight": 0.0924
+      "weight": 0.0926
     },
     {
       "ticker": "DLR",
@@ -2508,7 +2508,7 @@
       "subsector": "Data Center REITs",
       "return1y": 0.0725,
       "ytdReturn": 0.1047,
-      "weight": 0.0924
+      "weight": 0.0925
     },
     {
       "ticker": "ALL",
@@ -2521,7 +2521,7 @@
       "subsector": "Property & Casualty Insurance",
       "return1y": 0.2747,
       "ytdReturn": 0.3047,
-      "weight": 0.0922
+      "weight": 0.0923
     },
     {
       "ticker": "TDG",
@@ -2534,7 +2534,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": -0.1002,
       "ytdReturn": -0.1143,
-      "weight": 0.092
+      "weight": 0.0922
     },
     {
       "ticker": "PSA",
@@ -2547,7 +2547,7 @@
       "subsector": "Self-Storage REITs",
       "return1y": 0.2002,
       "ytdReturn": 0.2922,
-      "weight": 0.0909
+      "weight": 0.091
     },
     {
       "ticker": "BSX",
@@ -2560,7 +2560,7 @@
       "subsector": "Health Care Equipment",
       "return1y": -0.5527,
       "ytdReturn": -0.5345,
-      "weight": 0.0895
+      "weight": 0.0897
     },
     {
       "ticker": "MET",
@@ -2573,7 +2573,7 @@
       "subsector": "Life & Health Insurance",
       "return1y": 0.302,
       "ytdReturn": 0.2565,
-      "weight": 0.0889
+      "weight": 0.089
     },
     {
       "ticker": "NDAQ",
@@ -2586,7 +2586,7 @@
       "subsector": "Financial Exchanges & Data",
       "return1y": 0.2777,
       "ytdReturn": 0.1675,
-      "weight": 0.0878
+      "weight": 0.0879
     },
     {
       "ticker": "CRH",
@@ -2599,7 +2599,7 @@
       "subsector": "Construction Materials",
       "return1y": -0.2266,
       "ytdReturn": -0.2577,
-      "weight": 0.0875
+      "weight": 0.0876
     },
     {
       "ticker": "CAH",
@@ -2612,7 +2612,7 @@
       "subsector": "Health Care Distributors",
       "return1y": 0.3462,
       "ytdReturn": 0.3069,
-      "weight": 0.0871
+      "weight": 0.0872
     },
     {
       "ticker": "AFL",
@@ -2625,7 +2625,7 @@
       "subsector": "Life & Health Insurance",
       "return1y": 0.1459,
       "ytdReturn": 0.1334,
-      "weight": 0.0866
+      "weight": 0.0867
     },
     {
       "ticker": "CMI",
@@ -2638,7 +2638,7 @@
       "subsector": "Construction Machinery & Heavy Transportation Equipment",
       "return1y": -0.1154,
       "ytdReturn": -0.1395,
-      "weight": 0.0863
+      "weight": 0.0864
     },
     {
       "ticker": "D",
@@ -2651,20 +2651,7 @@
       "subsector": "Multi-Utilities",
       "return1y": 0.1651,
       "ytdReturn": 0.1806,
-      "weight": 0.0862
-    },
-    {
-      "ticker": "TEL",
-      "name": "TE Connectivity plc",
-      "nameEn": "TE Connectivity plc",
-      "marketCap": 61060000000.0,
-      "price": 212.98,
-      "sector": "Information Technology",
-      "sectorEn": "Information Technology",
-      "subsector": "Electronic Manufacturing Services",
-      "return1y": -0.0772,
-      "ytdReturn": -0.0868,
-      "weight": 0.0856
+      "weight": 0.0863
     },
     {
       "ticker": "FAST",
@@ -2677,7 +2664,20 @@
       "subsector": "Trading Companies & Distributors",
       "return1y": 0.2921,
       "ytdReturn": 0.317,
-      "weight": 0.0856
+      "weight": 0.0858
+    },
+    {
+      "ticker": "TEL",
+      "name": "TE Connectivity plc",
+      "nameEn": "TE Connectivity plc",
+      "marketCap": 61060000000.0,
+      "price": 212.98,
+      "sector": "Information Technology",
+      "sectorEn": "Information Technology",
+      "subsector": "Electronic Manufacturing Services",
+      "return1y": -0.0772,
+      "ytdReturn": -0.0868,
+      "weight": 0.0857
     },
     {
       "ticker": "HPE",
@@ -2690,7 +2690,7 @@
       "subsector": "Technology Hardware, Storage & Peripherals",
       "return1y": 1.0723,
       "ytdReturn": 0.9086,
-      "weight": 0.0851
+      "weight": 0.0852
     },
     {
       "ticker": "EW",
@@ -2703,7 +2703,7 @@
       "subsector": "Health Care Equipment",
       "return1y": 0.2492,
       "ytdReturn": 0.2295,
-      "weight": 0.0845
+      "weight": 0.0846
     },
     {
       "ticker": "BDX",
@@ -2716,7 +2716,7 @@
       "subsector": "Health Care Equipment",
       "return1y": 0.4184,
       "ytdReturn": 0.4084,
-      "weight": 0.082
+      "weight": 0.0821
     },
     {
       "ticker": "NUE",
@@ -2729,7 +2729,7 @@
       "subsector": "Steel",
       "return1y": 0.5708,
       "ytdReturn": 0.5273,
-      "weight": 0.0815
+      "weight": 0.0817
     },
     {
       "ticker": "OKE",
@@ -2742,7 +2742,7 @@
       "subsector": "Oil & Gas Storage & Transportation",
       "return1y": 0.2198,
       "ytdReturn": 0.2288,
-      "weight": 0.0807
+      "weight": 0.0808
     },
     {
       "ticker": "PCAR",
@@ -2755,7 +2755,7 @@
       "subsector": "Construction Machinery & Heavy Transportation Equipment",
       "return1y": 0.0059,
       "ytdReturn": -0.0213,
-      "weight": 0.0805
+      "weight": 0.0807
     },
     {
       "ticker": "IDXX",
@@ -2768,7 +2768,7 @@
       "subsector": "Health Care Equipment",
       "return1y": -0.0069,
       "ytdReturn": 0.076,
-      "weight": 0.0796
+      "weight": 0.0797
     },
     {
       "ticker": "TFC",
@@ -2781,7 +2781,7 @@
       "subsector": "Diversified Banks",
       "return1y": -0.003,
       "ytdReturn": -0.0495,
-      "weight": 0.0794
+      "weight": 0.0795
     },
     {
       "ticker": "O",
@@ -2794,7 +2794,7 @@
       "subsector": "Retail REITs",
       "return1y": 0.0215,
       "ytdReturn": 0.0354,
-      "weight": 0.0793
+      "weight": 0.0794
     },
     {
       "ticker": "OXY",
@@ -2807,7 +2807,7 @@
       "subsector": "Oil & Gas Exploration & Production",
       "return1y": 0.3211,
       "ytdReturn": 0.3233,
-      "weight": 0.0786
+      "weight": 0.0787
     },
     {
       "ticker": "AME",
@@ -2820,7 +2820,7 @@
       "subsector": "Electrical Components & Equipment",
       "return1y": 0.2155,
       "ytdReturn": 0.1578,
-      "weight": 0.0778
+      "weight": 0.0779
     },
     {
       "ticker": "GRMN",
@@ -2833,7 +2833,7 @@
       "subsector": "Consumer Electronics",
       "return1y": 0.4357,
       "ytdReturn": 0.4145,
-      "weight": 0.0773
+      "weight": 0.0774
     },
     {
       "ticker": "DAL",
@@ -2846,7 +2846,7 @@
       "subsector": "Passenger Airlines",
       "return1y": 0.2255,
       "ytdReturn": 0.1977,
-      "weight": 0.0758
+      "weight": 0.0759
     },
     {
       "ticker": "LITE",
@@ -2859,7 +2859,7 @@
       "subsector": "Communications Equipment",
       "return1y": 0.9385,
       "ytdReturn": 0.5211,
-      "weight": 0.0746
+      "weight": 0.0747
     },
     {
       "ticker": "HONA",
@@ -2872,7 +2872,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": -0.166,
       "ytdReturn": -0.166,
-      "weight": 0.0741
+      "weight": 0.0742
     },
     {
       "ticker": "SRE",
@@ -2885,7 +2885,7 @@
       "subsector": "Multi-Utilities",
       "return1y": -0.1121,
       "ytdReturn": -0.102,
-      "weight": 0.0738
+      "weight": 0.074
     },
     {
       "ticker": "XEL",
@@ -2898,7 +2898,7 @@
       "subsector": "Multi-Utilities",
       "return1y": 0.0463,
       "ytdReturn": 0.0983,
-      "weight": 0.0738
+      "weight": 0.0739
     },
     {
       "ticker": "NKE",
@@ -2911,20 +2911,7 @@
       "subsector": "Apparel, Accessories & Luxury Goods",
       "return1y": -0.4599,
       "ytdReturn": -0.4396,
-      "weight": 0.0738
-    },
-    {
-      "ticker": "ETR",
-      "name": "Entergy Corporation",
-      "nameEn": "Entergy Corporation",
-      "marketCap": 52400000000.0,
-      "price": 109.67,
-      "sector": "Utilities",
-      "sectorEn": "Utilities",
-      "subsector": "Electric Utilities",
-      "return1y": 0.1637,
-      "ytdReturn": 0.1684,
-      "weight": 0.0734
+      "weight": 0.0739
     },
     {
       "ticker": "FANG",
@@ -2937,7 +2924,20 @@
       "subsector": "Oil & Gas Exploration & Production",
       "return1y": 0.1856,
       "ytdReturn": 0.2326,
-      "weight": 0.0734
+      "weight": 0.0736
+    },
+    {
+      "ticker": "ETR",
+      "name": "Entergy Corporation",
+      "nameEn": "Entergy Corporation",
+      "marketCap": 52400000000.0,
+      "price": 109.67,
+      "sector": "Utilities",
+      "sectorEn": "Utilities",
+      "subsector": "Electric Utilities",
+      "return1y": 0.1637,
+      "ytdReturn": 0.1684,
+      "weight": 0.0735
     },
     {
       "ticker": "HUM",
@@ -2950,7 +2950,7 @@
       "subsector": "Managed Health Care",
       "return1y": 0.6823,
       "ytdReturn": 0.6342,
-      "weight": 0.0727
+      "weight": 0.0728
     },
     {
       "ticker": "A",
@@ -2963,7 +2963,7 @@
       "subsector": "Life Sciences Tools & Services",
       "return1y": 0.2322,
       "ytdReturn": 0.3332,
-      "weight": 0.0726
+      "weight": 0.0727
     },
     {
       "ticker": "ADSK",
@@ -2976,7 +2976,7 @@
       "subsector": "Application Software",
       "return1y": -0.1965,
       "ytdReturn": -0.139,
-      "weight": 0.0719
+      "weight": 0.0721
     },
     {
       "ticker": "COHR",
@@ -2989,7 +2989,7 @@
       "subsector": "Electronic Components",
       "return1y": 0.5246,
       "ytdReturn": 0.3412,
-      "weight": 0.0719
+      "weight": 0.072
     },
     {
       "ticker": "AZO",
@@ -3002,7 +3002,7 @@
       "subsector": "Automotive Retail",
       "return1y": -0.1694,
       "ytdReturn": -0.039,
-      "weight": 0.0716
+      "weight": 0.0717
     },
     {
       "ticker": "DVN",
@@ -3015,7 +3015,7 @@
       "subsector": "Oil & Gas Exploration & Production",
       "return1y": 0.1876,
       "ytdReturn": 0.1819,
-      "weight": 0.0715
+      "weight": 0.0716
     },
     {
       "ticker": "KEYS",
@@ -3028,7 +3028,7 @@
       "subsector": "Electronic Equipment & Instruments",
       "return1y": 0.4465,
       "ytdReturn": 0.4467,
-      "weight": 0.0711
+      "weight": 0.0713
     },
     {
       "ticker": "VMRK",
@@ -3041,7 +3041,7 @@
       "subsector": "Multi-Family Residential REITs",
       "return1y": 0.0501,
       "ytdReturn": 0.0501,
-      "weight": 0.0707
+      "weight": 0.0708
     },
     {
       "ticker": "FERG",
@@ -3054,7 +3054,7 @@
       "subsector": "Trading Companies & Distributors",
       "return1y": 0.0276,
       "ytdReturn": 0.1547,
-      "weight": 0.0705
+      "weight": 0.0706
     },
     {
       "ticker": "WAB",
@@ -3067,7 +3067,7 @@
       "subsector": "Construction Machinery & Heavy Transportation Equipment",
       "return1y": 0.4023,
       "ytdReturn": 0.384,
-      "weight": 0.0704
+      "weight": 0.0705
     },
     {
       "ticker": "KDP",
@@ -3080,7 +3080,7 @@
       "subsector": "Soft Drinks & Non-alcoholic Beverages",
       "return1y": 0.2397,
       "ytdReturn": 0.2665,
-      "weight": 0.0703
+      "weight": 0.0704
     },
     {
       "ticker": "LHX",
@@ -3093,7 +3093,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": -0.0406,
       "ytdReturn": -0.1249,
-      "weight": 0.0695
+      "weight": 0.0696
     },
     {
       "ticker": "PYPL",
@@ -3106,7 +3106,7 @@
       "subsector": "Transaction & Payment Processing Services",
       "return1y": -0.0367,
       "ytdReturn": 0.0146,
-      "weight": 0.0687
+      "weight": 0.0688
     },
     {
       "ticker": "BKR",
@@ -3119,7 +3119,7 @@
       "subsector": "Oil & Gas Equipment & Services",
       "return1y": -0.0255,
       "ytdReturn": 0.0437,
-      "weight": 0.0685
+      "weight": 0.0686
     },
     {
       "ticker": "ROP",
@@ -3132,7 +3132,7 @@
       "subsector": "Electronic Equipment & Instruments",
       "return1y": 0.0956,
       "ytdReturn": 0.1242,
-      "weight": 0.0678
+      "weight": 0.0679
     },
     {
       "ticker": "XYZ",
@@ -3145,7 +3145,7 @@
       "subsector": "Transaction & Payment Processing Services",
       "return1y": 0.306,
       "ytdReturn": 0.225,
-      "weight": 0.0676
+      "weight": 0.0677
     },
     {
       "ticker": "CMG",
@@ -3158,7 +3158,7 @@
       "subsector": "Restaurants",
       "return1y": 0.1202,
       "ytdReturn": 0.0139,
-      "weight": 0.0674
+      "weight": 0.0675
     },
     {
       "ticker": "EBAY",
@@ -3171,7 +3171,7 @@
       "subsector": "Broadline Retail",
       "return1y": 0.3299,
       "ytdReturn": 0.2526,
-      "weight": 0.0671
+      "weight": 0.0672
     },
     {
       "ticker": "MSCI",
@@ -3184,7 +3184,7 @@
       "subsector": "Financial Exchanges & Data",
       "return1y": 0.2242,
       "ytdReturn": 0.1816,
-      "weight": 0.0669
+      "weight": 0.067
     },
     {
       "ticker": "EXC",
@@ -3197,7 +3197,7 @@
       "subsector": "Electric Utilities",
       "return1y": 0.0355,
       "ytdReturn": 0.0501,
-      "weight": 0.0669
+      "weight": 0.067
     },
     {
       "ticker": "WAT",
@@ -3210,7 +3210,7 @@
       "subsector": "Life Sciences Tools & Services",
       "return1y": 0.2087,
       "ytdReturn": 0.2582,
-      "weight": 0.0662
+      "weight": 0.0663
     },
     {
       "ticker": "VTR",
@@ -3223,7 +3223,7 @@
       "subsector": "Health Care REITs",
       "return1y": 0.1036,
       "ytdReturn": 0.1417,
-      "weight": 0.0658
+      "weight": 0.0659
     },
     {
       "ticker": "VYLR",
@@ -3236,7 +3236,7 @@
       "subsector": "Agricultural Products & Services",
       "return1y": 0.029,
       "ytdReturn": 0.029,
-      "weight": 0.0657
+      "weight": 0.0658
     },
     {
       "ticker": "FITB",
@@ -3249,7 +3249,7 @@
       "subsector": "Regional Banks",
       "return1y": 0.1306,
       "ytdReturn": 0.0648,
-      "weight": 0.0643
+      "weight": 0.0644
     },
     {
       "ticker": "F",
@@ -3262,7 +3262,7 @@
       "subsector": "Automobile Manufacturers",
       "return1y": -0.1238,
       "ytdReturn": -0.1402,
-      "weight": 0.0642
+      "weight": 0.0643
     },
     {
       "ticker": "VST",
@@ -3275,7 +3275,7 @@
       "subsector": "Electric Utilities",
       "return1y": -0.2185,
       "ytdReturn": -0.1882,
-      "weight": 0.0638
+      "weight": 0.0639
     },
     {
       "ticker": "ARES",
@@ -3288,7 +3288,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": -0.153,
       "ytdReturn": -0.1748,
-      "weight": 0.0635
+      "weight": 0.0636
     },
     {
       "ticker": "STT",
@@ -3301,7 +3301,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": 0.3763,
       "ytdReturn": 0.2892,
-      "weight": 0.0634
+      "weight": 0.0635
     },
     {
       "ticker": "TTWO",
@@ -3314,7 +3314,7 @@
       "subsector": "Interactive Home Entertainment",
       "return1y": -0.019,
       "ytdReturn": -0.045,
-      "weight": 0.063
+      "weight": 0.0631
     },
     {
       "ticker": "CARR",
@@ -3327,7 +3327,7 @@
       "subsector": "Building Products",
       "return1y": 0.0002,
       "ytdReturn": 0.0207,
-      "weight": 0.0626
+      "weight": 0.0627
     },
     {
       "ticker": "LYV",
@@ -3340,7 +3340,7 @@
       "subsector": "Movies & Entertainment",
       "return1y": 0.4007,
       "ytdReturn": 0.3111,
-      "weight": 0.0623
+      "weight": 0.0624
     },
     {
       "ticker": "YUM",
@@ -3353,7 +3353,7 @@
       "subsector": "Restaurants",
       "return1y": 0.1121,
       "ytdReturn": 0.0975,
-      "weight": 0.0621
+      "weight": 0.0622
     },
     {
       "ticker": "ED",
@@ -3366,7 +3366,7 @@
       "subsector": "Multi-Utilities",
       "return1y": 0.2377,
       "ytdReturn": 0.1939,
-      "weight": 0.0621
+      "weight": 0.0622
     },
     {
       "ticker": "VEEV",
@@ -3379,7 +3379,7 @@
       "subsector": "Health Care Technology",
       "return1y": 0.1279,
       "ytdReturn": 0.2401,
-      "weight": 0.0617
+      "weight": 0.0618
     },
     {
       "ticker": "ROK",
@@ -3392,7 +3392,7 @@
       "subsector": "Electrical Components & Equipment",
       "return1y": 0.0005,
       "ytdReturn": 0.0051,
-      "weight": 0.0616
+      "weight": 0.0617
     },
     {
       "ticker": "AMP",
@@ -3405,7 +3405,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": 0.0644,
       "ytdReturn": 0.0134,
-      "weight": 0.0609
+      "weight": 0.061
     },
     {
       "ticker": "FIX",
@@ -3418,7 +3418,7 @@
       "subsector": "Construction & Engineering",
       "return1y": 0.3099,
       "ytdReturn": 0.239,
-      "weight": 0.0608
+      "weight": 0.0609
     },
     {
       "ticker": "IQV",
@@ -3431,7 +3431,7 @@
       "subsector": "Life Sciences Tools & Services",
       "return1y": 0.1492,
       "ytdReturn": 0.1588,
-      "weight": 0.0603
+      "weight": 0.0604
     },
     {
       "ticker": "EL",
@@ -3457,7 +3457,7 @@
       "subsector": "Multi-line Insurance",
       "return1y": 0.0572,
       "ytdReturn": -0.0331,
-      "weight": 0.0592
+      "weight": 0.0593
     },
     {
       "ticker": "WDAY",
@@ -3470,7 +3470,7 @@
       "subsector": "Application Software",
       "return1y": -0.1801,
       "ytdReturn": -0.144,
-      "weight": 0.0587
+      "weight": 0.0588
     },
     {
       "ticker": "PRU",
@@ -3483,7 +3483,7 @@
       "subsector": "Life & Health Insurance",
       "return1y": 0.1041,
       "ytdReturn": 0.0624,
-      "weight": 0.0581
+      "weight": 0.0582
     },
     {
       "ticker": "CIEN",
@@ -3496,7 +3496,7 @@
       "subsector": "Communications Equipment",
       "return1y": 0.5068,
       "ytdReturn": 0.184,
-      "weight": 0.0579
+      "weight": 0.058
     },
     {
       "ticker": "PAYX",
@@ -3509,7 +3509,7 @@
       "subsector": "Human Resource & Employment Services",
       "return1y": 0.0232,
       "ytdReturn": 0.0683,
-      "weight": 0.0579
+      "weight": 0.058
     },
     {
       "ticker": "SYY",
@@ -3522,7 +3522,7 @@
       "subsector": "Food Distributors",
       "return1y": 0.1142,
       "ytdReturn": 0.1256,
-      "weight": 0.0564
+      "weight": 0.0565
     },
     {
       "ticker": "KR",
@@ -3535,7 +3535,7 @@
       "subsector": "Food Retail",
       "return1y": 0.0112,
       "ytdReturn": 0.0632,
-      "weight": 0.0554
+      "weight": 0.0555
     },
     {
       "ticker": "DHI",
@@ -3548,7 +3548,7 @@
       "subsector": "Homebuilding",
       "return1y": -0.1047,
       "ytdReturn": 0.0138,
-      "weight": 0.0554
+      "weight": 0.0555
     },
     {
       "ticker": "CCL",
@@ -3561,7 +3561,7 @@
       "subsector": "Hotels, Resorts & Cruise Lines",
       "return1y": 0.1214,
       "ytdReturn": -0.0556,
-      "weight": 0.055
+      "weight": 0.0551
     },
     {
       "ticker": "CBRE",
@@ -3574,7 +3574,7 @@
       "subsector": "Real Estate Services",
       "return1y": -0.1616,
       "ytdReturn": -0.1506,
-      "weight": 0.0549
+      "weight": 0.055
     },
     {
       "ticker": "WEC",
@@ -3587,7 +3587,7 @@
       "subsector": "Electric Utilities",
       "return1y": 0.1068,
       "ytdReturn": 0.1153,
-      "weight": 0.0547
+      "weight": 0.0548
     },
     {
       "ticker": "MLM",
@@ -3600,7 +3600,7 @@
       "subsector": "Construction Materials",
       "return1y": -0.1206,
       "ytdReturn": -0.1463,
-      "weight": 0.054
+      "weight": 0.0541
     },
     {
       "ticker": "CBOE",
@@ -3613,7 +3613,7 @@
       "subsector": "Financial Exchanges & Data",
       "return1y": 0.4527,
       "ytdReturn": 0.4866,
-      "weight": 0.0539
+      "weight": 0.054
     },
     {
       "ticker": "FOXA",
@@ -3626,7 +3626,7 @@
       "subsector": "Broadcasting",
       "return1y": 0.0232,
       "ytdReturn": -0.0782,
-      "weight": 0.0539
+      "weight": 0.054
     },
     {
       "ticker": "BIIB",
@@ -3639,7 +3639,7 @@
       "subsector": "Biotechnology",
       "return1y": 0.4366,
       "ytdReturn": 0.4603,
-      "weight": 0.0538
+      "weight": 0.0539
     },
     {
       "ticker": "TKO",
@@ -3652,7 +3652,7 @@
       "subsector": "Movies & Entertainment",
       "return1y": 0.0456,
       "ytdReturn": -0.0153,
-      "weight": 0.0538
+      "weight": 0.0539
     },
     {
       "ticker": "PEG",
@@ -3665,7 +3665,7 @@
       "subsector": "Electric Utilities",
       "return1y": -0.0494,
       "ytdReturn": -0.0547,
-      "weight": 0.0535
+      "weight": 0.0536
     },
     {
       "ticker": "ODFL",
@@ -3678,7 +3678,7 @@
       "subsector": "Cargo Ground Transportation",
       "return1y": 0.2194,
       "ytdReturn": 0.1563,
-      "weight": 0.0531
+      "weight": 0.0532
     },
     {
       "ticker": "GEHC",
@@ -3691,7 +3691,7 @@
       "subsector": "Health Care Equipment",
       "return1y": -0.0032,
       "ytdReturn": 0.006,
-      "weight": 0.0528
+      "weight": 0.0529
     },
     {
       "ticker": "TER",
@@ -3704,7 +3704,7 @@
       "subsector": "Semiconductor Materials & Equipment",
       "return1y": 0.2354,
       "ytdReturn": 0.1611,
-      "weight": 0.0527
+      "weight": 0.0528
     },
     {
       "ticker": "P",
@@ -3717,20 +3717,20 @@
       "subsector": "Technology Hardware, Storage & Peripherals",
       "return1y": 0.6212,
       "ytdReturn": 0.6174,
-      "weight": 0.0521
+      "weight": 0.0522
     },
     {
       "ticker": "FOX",
       "name": "Fox Corporation",
       "nameEn": "Fox Corporation",
-      "marketCap": 36920000000.0,
+      "marketCap": 36940000000.0,
       "price": 60.91,
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Broadcasting",
       "return1y": 0.0266,
       "ytdReturn": -0.0766,
-      "weight": 0.0517
+      "weight": 0.0518
     },
     {
       "ticker": "VMC",
@@ -3743,7 +3743,7 @@
       "subsector": "Construction Materials",
       "return1y": -0.0206,
       "ytdReturn": -0.0208,
-      "weight": 0.0515
+      "weight": 0.0516
     },
     {
       "ticker": "OKTA",
@@ -3756,7 +3756,7 @@
       "subsector": "Application Software",
       "return1y": 1.4362,
       "ytdReturn": 1.5148,
-      "weight": 0.0515
+      "weight": 0.0516
     },
     {
       "ticker": "HIG",
@@ -3769,7 +3769,7 @@
       "subsector": "Property & Casualty Insurance",
       "return1y": 0.0269,
       "ytdReturn": -0.0036,
-      "weight": 0.0512
+      "weight": 0.0513
     },
     {
       "ticker": "SN",
@@ -3792,7 +3792,7 @@
       "subsector": "Packaged Foods & Meats",
       "return1y": -0.0148,
       "ytdReturn": -0.0244,
-      "weight": 0.0501
+      "weight": 0.0502
     },
     {
       "ticker": "CCI",
@@ -3805,7 +3805,7 @@
       "subsector": "Telecom Tower REITs",
       "return1y": -0.0526,
       "ytdReturn": -0.0566,
-      "weight": 0.0499
+      "weight": 0.05
     },
     {
       "ticker": "UAL",
@@ -3818,7 +3818,7 @@
       "subsector": "Passenger Airlines",
       "return1y": -0.0137,
       "ytdReturn": -0.0533,
-      "weight": 0.0487
+      "weight": 0.0488
     },
     {
       "ticker": "EXR",
@@ -3831,7 +3831,7 @@
       "subsector": "Self-Storage REITs",
       "return1y": 0.2048,
       "ytdReturn": 0.2165,
-      "weight": 0.0487
+      "weight": 0.0488
     },
     {
       "ticker": "IBKR",
@@ -3844,7 +3844,7 @@
       "subsector": "Investment Banking & Brokerage",
       "return1y": 0.1793,
       "ytdReturn": 0.1395,
-      "weight": 0.0486
+      "weight": 0.0487
     },
     {
       "ticker": "ACGL",
@@ -3857,7 +3857,7 @@
       "subsector": "Property & Casualty Insurance",
       "return1y": 0.1457,
       "ytdReturn": 0.1318,
-      "weight": 0.0482
+      "weight": 0.0483
     },
     {
       "ticker": "IR",
@@ -3870,7 +3870,7 @@
       "subsector": "Industrial Machinery & Supplies & Components",
       "return1y": 0.1045,
       "ytdReturn": 0.1043,
-      "weight": 0.0474
+      "weight": 0.0475
     },
     {
       "ticker": "MTD",
@@ -3896,7 +3896,7 @@
       "subsector": "Semiconductors",
       "return1y": -0.028,
       "ytdReturn": -0.0492,
-      "weight": 0.0471
+      "weight": 0.0472
     },
     {
       "ticker": "RMD",
@@ -3909,7 +3909,7 @@
       "subsector": "Health Care Equipment",
       "return1y": -0.0598,
       "ytdReturn": -0.0343,
-      "weight": 0.0466
+      "weight": 0.0467
     },
     {
       "ticker": "EQT",
@@ -3922,7 +3922,7 @@
       "subsector": "Oil & Gas Exploration & Production",
       "return1y": -0.1367,
       "ytdReturn": -0.0122,
-      "weight": 0.0463
+      "weight": 0.0464
     },
     {
       "ticker": "NTAP",
@@ -3935,7 +3935,7 @@
       "subsector": "Technology Hardware, Storage & Peripherals",
       "return1y": 0.4613,
       "ytdReturn": 0.5737,
-      "weight": 0.0459
+      "weight": 0.046
     },
     {
       "ticker": "WTW",
@@ -3948,7 +3948,7 @@
       "subsector": "Insurance Brokers",
       "return1y": 0.1183,
       "ytdReturn": 0.0849,
-      "weight": 0.0457
+      "weight": 0.0458
     },
     {
       "ticker": "ILMN",
@@ -3974,7 +3974,7 @@
       "subsector": "Movies & Entertainment",
       "return1y": -0.5617,
       "ytdReturn": -0.5121,
-      "weight": 0.0454
+      "weight": 0.0455
     },
     {
       "ticker": "PCG",
@@ -4013,7 +4013,7 @@
       "subsector": "Managed Health Care",
       "return1y": 0.6658,
       "ytdReturn": 0.5474,
-      "weight": 0.0448
+      "weight": 0.0449
     },
     {
       "ticker": "IRM",
@@ -4029,6 +4029,32 @@
       "weight": 0.0448
     },
     {
+      "ticker": "AEE",
+      "name": "Ameren Corporation",
+      "nameEn": "Ameren Corporation",
+      "marketCap": 31750000000.0,
+      "price": 114.66,
+      "sector": "Utilities",
+      "sectorEn": "Utilities",
+      "subsector": "Multi-Utilities",
+      "return1y": 0.13,
+      "ytdReturn": 0.1368,
+      "weight": 0.0446
+    },
+    {
+      "ticker": "ZTS",
+      "name": "Zoetis Inc.",
+      "nameEn": "Zoetis Inc.",
+      "marketCap": 31690000000.0,
+      "price": 78.0,
+      "sector": "Health Care",
+      "sectorEn": "Health Care",
+      "subsector": "Pharmaceuticals",
+      "return1y": -0.3636,
+      "ytdReturn": -0.3806,
+      "weight": 0.0445
+    },
+    {
       "ticker": "DXCM",
       "name": "DexCom, Inc.",
       "nameEn": "DexCom, Inc.",
@@ -4042,32 +4068,6 @@
       "weight": 0.0445
     },
     {
-      "ticker": "AEE",
-      "name": "Ameren Corporation",
-      "nameEn": "Ameren Corporation",
-      "marketCap": 31750000000.0,
-      "price": 114.66,
-      "sector": "Utilities",
-      "sectorEn": "Utilities",
-      "subsector": "Multi-Utilities",
-      "return1y": 0.13,
-      "ytdReturn": 0.1368,
-      "weight": 0.0445
-    },
-    {
-      "ticker": "ZTS",
-      "name": "Zoetis Inc.",
-      "nameEn": "Zoetis Inc.",
-      "marketCap": 31690000000.0,
-      "price": 78.0,
-      "sector": "Health Care",
-      "sectorEn": "Health Care",
-      "subsector": "Pharmaceuticals",
-      "return1y": -0.3636,
-      "ytdReturn": -0.3806,
-      "weight": 0.0444
-    },
-    {
       "ticker": "STLD",
       "name": "Steel Dynamics, Inc.",
       "nameEn": "Steel Dynamics, Inc.",
@@ -4078,7 +4078,7 @@
       "subsector": "Steel",
       "return1y": 0.2916,
       "ytdReturn": 0.2582,
-      "weight": 0.0441
+      "weight": 0.0442
     },
     {
       "ticker": "NTRS",
@@ -4091,7 +4091,7 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": 0.3058,
       "ytdReturn": 0.2391,
-      "weight": 0.0438
+      "weight": 0.0439
     },
     {
       "ticker": "LH",
@@ -4104,7 +4104,20 @@
       "subsector": "Health Care Services",
       "return1y": 0.4337,
       "ytdReturn": 0.514,
-      "weight": 0.0433
+      "weight": 0.0434
+    },
+    {
+      "ticker": "TDY",
+      "name": "Teledyne Technologies Incorporated",
+      "nameEn": "Teledyne Technologies Incorporated",
+      "marketCap": 30790000000.0,
+      "price": 668.75,
+      "sector": "Information Technology",
+      "sectorEn": "Information Technology",
+      "subsector": "Electronic Equipment & Instruments",
+      "return1y": 0.327,
+      "ytdReturn": 0.2891,
+      "weight": 0.0432
     },
     {
       "ticker": "RJF",
@@ -4120,19 +4133,6 @@
       "weight": 0.0432
     },
     {
-      "ticker": "TDY",
-      "name": "Teledyne Technologies Incorporated",
-      "nameEn": "Teledyne Technologies Incorporated",
-      "marketCap": 30790000000.0,
-      "price": 668.75,
-      "sector": "Information Technology",
-      "sectorEn": "Information Technology",
-      "subsector": "Electronic Equipment & Instruments",
-      "return1y": 0.327,
-      "ytdReturn": 0.2891,
-      "weight": 0.0431
-    },
-    {
       "ticker": "AWK",
       "name": "American Water Works Company, Inc.",
       "nameEn": "American Water Works Company, Inc.",
@@ -4143,20 +4143,7 @@
       "subsector": "Water Utilities",
       "return1y": 0.1711,
       "ytdReturn": 0.1769,
-      "weight": 0.0428
-    },
-    {
-      "ticker": "MTB",
-      "name": "M&T Bank Corporation",
-      "nameEn": "M&T Bank Corporation",
-      "marketCap": 30370000000.0,
-      "price": 211.74,
-      "sector": "Financials",
-      "sectorEn": "Financials",
-      "subsector": "Regional Banks",
-      "return1y": 0.0823,
-      "ytdReturn": 0.0377,
-      "weight": 0.0426
+      "weight": 0.0429
     },
     {
       "ticker": "FISV",
@@ -4169,6 +4156,19 @@
       "subsector": "Transaction & Payment Processing Services",
       "return1y": -0.1456,
       "ytdReturn": -0.1279,
+      "weight": 0.0427
+    },
+    {
+      "ticker": "MTB",
+      "name": "M&T Bank Corporation",
+      "nameEn": "M&T Bank Corporation",
+      "marketCap": 30370000000.0,
+      "price": 211.74,
+      "sector": "Financials",
+      "sectorEn": "Financials",
+      "subsector": "Regional Banks",
+      "return1y": 0.0823,
+      "ytdReturn": 0.0377,
       "weight": 0.0426
     },
     {
@@ -4208,7 +4208,20 @@
       "subsector": "Construction & Engineering",
       "return1y": 0.1225,
       "ytdReturn": 0.0757,
-      "weight": 0.0421
+      "weight": 0.0422
+    },
+    {
+      "ticker": "WRB",
+      "name": "W. R. Berkley Corporation",
+      "nameEn": "W. R. Berkley Corporation",
+      "marketCap": 30080000000.0,
+      "price": 77.34,
+      "sector": "Financials",
+      "sectorEn": "Financials",
+      "subsector": "Property & Casualty Insurance",
+      "return1y": 0.0794,
+      "ytdReturn": 0.1151,
+      "weight": 0.0422
     },
     {
       "ticker": "OTIS",
@@ -4237,19 +4250,6 @@
       "weight": 0.0421
     },
     {
-      "ticker": "WRB",
-      "name": "W. R. Berkley Corporation",
-      "nameEn": "W. R. Berkley Corporation",
-      "marketCap": 30080000000.0,
-      "price": 77.34,
-      "sector": "Financials",
-      "sectorEn": "Financials",
-      "subsector": "Property & Casualty Insurance",
-      "return1y": 0.0794,
-      "ytdReturn": 0.1151,
-      "weight": 0.0421
-    },
-    {
       "ticker": "VRSN",
       "name": "VeriSign, Inc.",
       "nameEn": "VeriSign, Inc.",
@@ -4260,7 +4260,7 @@
       "subsector": "Internet Services & Infrastructure",
       "return1y": 0.3366,
       "ytdReturn": 0.3889,
-      "weight": 0.042
+      "weight": 0.0421
     },
     {
       "ticker": "CPAY",
@@ -4273,7 +4273,7 @@
       "subsector": "Transaction & Payment Processing Services",
       "return1y": 0.5438,
       "ytdReturn": 0.5402,
-      "weight": 0.0415
+      "weight": 0.0416
     },
     {
       "ticker": "DGX",
@@ -4286,7 +4286,7 @@
       "subsector": "Health Care Services",
       "return1y": 0.4754,
       "ytdReturn": 0.5503,
-      "weight": 0.0415
+      "weight": 0.0416
     },
     {
       "ticker": "HBAN",
@@ -4299,7 +4299,7 @@
       "subsector": "Regional Banks",
       "return1y": -0.1391,
       "ytdReturn": -0.1608,
-      "weight": 0.0414
+      "weight": 0.0415
     },
     {
       "ticker": "DG",
@@ -4312,7 +4312,7 @@
       "subsector": "Consumer Staples Merchandise Retail",
       "return1y": 0.2132,
       "ytdReturn": -0.0256,
-      "weight": 0.0412
+      "weight": 0.0413
     },
     {
       "ticker": "ATO",
@@ -4325,6 +4325,19 @@
       "subsector": "Gas Utilities",
       "return1y": 0.0056,
       "ytdReturn": 0.0162,
+      "weight": 0.0411
+    },
+    {
+      "ticker": "VLTO",
+      "name": "Veralto Corporation",
+      "nameEn": "Veralto Corporation",
+      "marketCap": 29190000000.0,
+      "price": 120.05,
+      "sector": "Industrials",
+      "sectorEn": "Industrials",
+      "subsector": "Environmental & Facilities Services",
+      "return1y": 0.1749,
+      "ytdReturn": 0.2188,
       "weight": 0.041
     },
     {
@@ -4338,20 +4351,7 @@
       "subsector": "Electronic Manufacturing Services",
       "return1y": 0.3451,
       "ytdReturn": 0.2414,
-      "weight": 0.0409
-    },
-    {
-      "ticker": "VLTO",
-      "name": "Veralto Corporation",
-      "nameEn": "Veralto Corporation",
-      "marketCap": 29190000000.0,
-      "price": 120.05,
-      "sector": "Industrials",
-      "sectorEn": "Industrials",
-      "subsector": "Environmental & Facilities Services",
-      "return1y": 0.1749,
-      "ytdReturn": 0.2188,
-      "weight": 0.0409
+      "weight": 0.041
     },
     {
       "ticker": "CINF",
@@ -4364,7 +4364,7 @@
       "subsector": "Property & Casualty Insurance",
       "return1y": 0.1632,
       "ytdReturn": 0.1728,
-      "weight": 0.0407
+      "weight": 0.0408
     },
     {
       "ticker": "DTE",
@@ -4377,7 +4377,7 @@
       "subsector": "Multi-Utilities",
       "return1y": 0.046,
       "ytdReturn": 0.0687,
-      "weight": 0.0406
+      "weight": 0.0407
     },
     {
       "ticker": "AXON",
@@ -4390,7 +4390,7 @@
       "subsector": "Aerospace & Defense",
       "return1y": -0.347,
       "ytdReturn": -0.37,
-      "weight": 0.0405
+      "weight": 0.0406
     },
     {
       "ticker": "HPQ",
@@ -4416,7 +4416,7 @@
       "subsector": "Financial Exchanges & Data",
       "return1y": -0.6096,
       "ytdReturn": -0.543,
-      "weight": 0.0401
+      "weight": 0.0402
     },
     {
       "ticker": "CTSH",
@@ -4429,7 +4429,7 @@
       "subsector": "IT Consulting & Other Services",
       "return1y": -0.1938,
       "ytdReturn": -0.2141,
-      "weight": 0.04
+      "weight": 0.0401
     },
     {
       "ticker": "DOV",
@@ -4442,7 +4442,7 @@
       "subsector": "Industrial Machinery & Supplies & Components",
       "return1y": 0.115,
       "ytdReturn": 0.0838,
-      "weight": 0.0395
+      "weight": 0.0396
     },
     {
       "ticker": "ULTA",
@@ -4455,7 +4455,7 @@
       "subsector": "Other Specialty Retail",
       "return1y": 0.1922,
       "ytdReturn": 0.047,
-      "weight": 0.0389
+      "weight": 0.039
     },
     {
       "ticker": "DRI",
@@ -4468,7 +4468,7 @@
       "subsector": "Restaurants",
       "return1y": 0.3805,
       "ytdReturn": 0.3076,
-      "weight": 0.0388
+      "weight": 0.0389
     },
     {
       "ticker": "ECHO",
@@ -4482,6 +4482,19 @@
       "return1y": 0.2815,
       "ytdReturn": -0.1543,
       "weight": 0.0387
+    },
+    {
+      "ticker": "CPRT",
+      "name": "Copart, Inc.",
+      "nameEn": "Copart, Inc.",
+      "marketCap": 27480000000.0,
+      "price": 29.66,
+      "sector": "Industrials",
+      "sectorEn": "Industrials",
+      "subsector": "Diversified Support Services",
+      "return1y": -0.2366,
+      "ytdReturn": -0.2147,
+      "weight": 0.0386
     },
     {
       "ticker": "DLTR",
@@ -4510,19 +4523,6 @@
       "weight": 0.0385
     },
     {
-      "ticker": "CPRT",
-      "name": "Copart, Inc.",
-      "nameEn": "Copart, Inc.",
-      "marketCap": 27480000000.0,
-      "price": 29.66,
-      "sector": "Industrials",
-      "sectorEn": "Industrials",
-      "subsector": "Diversified Support Services",
-      "return1y": -0.2366,
-      "ytdReturn": -0.2147,
-      "weight": 0.0385
-    },
-    {
       "ticker": "PPG",
       "name": "PPG Industries, Inc.",
       "nameEn": "PPG Industries, Inc.",
@@ -4533,7 +4533,7 @@
       "subsector": "Specialty Chemicals",
       "return1y": 0.2206,
       "ytdReturn": 0.1854,
-      "weight": 0.0383
+      "weight": 0.0384
     },
     {
       "ticker": "ES",
@@ -4559,7 +4559,7 @@
       "subsector": "Electric Utilities",
       "return1y": 0.0418,
       "ytdReturn": 0.0411,
-      "weight": 0.0382
+      "weight": 0.0383
     },
     {
       "ticker": "ON",
@@ -4585,7 +4585,7 @@
       "subsector": "Hotel & Resort REITs",
       "return1y": -0.1339,
       "ytdReturn": -0.1293,
-      "weight": 0.0378
+      "weight": 0.0379
     },
     {
       "ticker": "PPL",
@@ -4611,7 +4611,20 @@
       "subsector": "Air Freight & Logistics",
       "return1y": 0.4005,
       "ytdReturn": 0.3657,
-      "weight": 0.0375
+      "weight": 0.0376
+    },
+    {
+      "ticker": "CHD",
+      "name": "Church & Dwight Co., Inc.",
+      "nameEn": "Church & Dwight Co., Inc.",
+      "marketCap": 26640000000.0,
+      "price": 112.87,
+      "sector": "Consumer Staples",
+      "sectorEn": "Consumer Staples",
+      "subsector": "Household Products",
+      "return1y": 0.3451,
+      "ytdReturn": 0.3658,
+      "weight": 0.0374
     },
     {
       "ticker": "HAL",
@@ -4627,19 +4640,6 @@
       "weight": 0.0374
     },
     {
-      "ticker": "CHD",
-      "name": "Church & Dwight Co., Inc.",
-      "nameEn": "Church & Dwight Co., Inc.",
-      "marketCap": 26640000000.0,
-      "price": 112.87,
-      "sector": "Consumer Staples",
-      "sectorEn": "Consumer Staples",
-      "subsector": "Household Products",
-      "return1y": 0.3451,
-      "ytdReturn": 0.3658,
-      "weight": 0.0373
-    },
-    {
       "ticker": "JBL",
       "name": "Jabil Inc.",
       "nameEn": "Jabil Inc.",
@@ -4650,7 +4650,7 @@
       "subsector": "Electronic Manufacturing Services",
       "return1y": 0.1963,
       "ytdReturn": 0.0652,
-      "weight": 0.0369
+      "weight": 0.037
     },
     {
       "ticker": "VRSK",
@@ -4676,7 +4676,7 @@
       "subsector": "Food Retail",
       "return1y": 0.2639,
       "ytdReturn": 0.2617,
-      "weight": 0.0363
+      "weight": 0.0364
     },
     {
       "ticker": "TPR",
@@ -4689,7 +4689,7 @@
       "subsector": "Apparel, Accessories & Luxury Goods",
       "return1y": 0.1761,
       "ytdReturn": 0.0198,
-      "weight": 0.0362
+      "weight": 0.0363
     },
     {
       "ticker": "CFG",
@@ -4705,17 +4705,17 @@
       "weight": 0.0361
     },
     {
-      "ticker": "WST",
-      "name": "West Pharmaceutical Services, Inc.",
-      "nameEn": "West Pharmaceutical Services, Inc.",
-      "marketCap": 25390000000.0,
-      "price": 364.53,
-      "sector": "Health Care",
-      "sectorEn": "Health Care",
-      "subsector": "Health Care Supplies",
-      "return1y": 0.2822,
-      "ytdReturn": 0.3188,
-      "weight": 0.0356
+      "ticker": "BRO",
+      "name": "Brown & Brown, Inc.",
+      "nameEn": "Brown & Brown, Inc.",
+      "marketCap": 25410000000.0,
+      "price": 76.61,
+      "sector": "Financials",
+      "sectorEn": "Financials",
+      "subsector": "Insurance Brokers",
+      "return1y": -0.0382,
+      "ytdReturn": -0.013,
+      "weight": 0.0357
     },
     {
       "ticker": "OMC",
@@ -4731,16 +4731,16 @@
       "weight": 0.0356
     },
     {
-      "ticker": "BRO",
-      "name": "Brown & Brown, Inc.",
-      "nameEn": "Brown & Brown, Inc.",
-      "marketCap": 25410000000.0,
-      "price": 76.61,
-      "sector": "Financials",
-      "sectorEn": "Financials",
-      "subsector": "Insurance Brokers",
-      "return1y": -0.0382,
-      "ytdReturn": -0.013,
+      "ticker": "WST",
+      "name": "West Pharmaceutical Services, Inc.",
+      "nameEn": "West Pharmaceutical Services, Inc.",
+      "marketCap": 25390000000.0,
+      "price": 364.53,
+      "sector": "Health Care",
+      "sectorEn": "Health Care",
+      "subsector": "Health Care Supplies",
+      "return1y": 0.2822,
+      "ytdReturn": 0.3188,
       "weight": 0.0356
     },
     {
@@ -4754,7 +4754,7 @@
       "subsector": "Transaction & Payment Processing Services",
       "return1y": 0.1923,
       "ytdReturn": 0.2623,
-      "weight": 0.0353
+      "weight": 0.0354
     },
     {
       "ticker": "STE",
@@ -4780,7 +4780,7 @@
       "subsector": "Cable & Satellite",
       "return1y": -0.2383,
       "ytdReturn": -0.2723,
-      "weight": 0.0349
+      "weight": 0.035
     },
     {
       "ticker": "Q",
@@ -4793,7 +4793,7 @@
       "subsector": "Semiconductor Materials & Equipment",
       "return1y": 0.4593,
       "ytdReturn": 0.3786,
-      "weight": 0.0343
+      "weight": 0.0344
     },
     {
       "ticker": "EIX",
@@ -4819,7 +4819,7 @@
       "subsector": "Distillers & Vintners",
       "return1y": 0.0421,
       "ytdReturn": 0.0193,
-      "weight": 0.0341
+      "weight": 0.0342
     },
     {
       "ticker": "RL",
@@ -4845,7 +4845,7 @@
       "subsector": "Industrial Machinery & Supplies & Components",
       "return1y": 0.0452,
       "ytdReturn": -0.0309,
-      "weight": 0.0332
+      "weight": 0.0333
     },
     {
       "ticker": "INCY",
@@ -4858,7 +4858,7 @@
       "subsector": "Biotechnology",
       "return1y": 0.1469,
       "ytdReturn": 0.1478,
-      "weight": 0.0332
+      "weight": 0.0333
     },
     {
       "ticker": "PHM",
@@ -4884,7 +4884,7 @@
       "subsector": "Life & Health Insurance",
       "return1y": 0.2687,
       "ytdReturn": 0.2193,
-      "weight": 0.0324
+      "weight": 0.0325
     },
     {
       "ticker": "RF",
@@ -4897,7 +4897,7 @@
       "subsector": "Regional Banks",
       "return1y": 0.034,
       "ytdReturn": -0.0171,
-      "weight": 0.0322
+      "weight": 0.0323
     },
     {
       "ticker": "LVS",
@@ -4923,7 +4923,7 @@
       "subsector": "Pharmaceuticals",
       "return1y": 0.8229,
       "ytdReturn": 0.5859,
-      "weight": 0.0317
+      "weight": 0.0318
     },
     {
       "ticker": "LUV",
@@ -4936,7 +4936,7 @@
       "subsector": "Passenger Airlines",
       "return1y": 0.2965,
       "ytdReturn": 0.1201,
-      "weight": 0.0317
+      "weight": 0.0318
     },
     {
       "ticker": "XYL",
@@ -4949,7 +4949,7 @@
       "subsector": "Industrial Machinery & Supplies & Components",
       "return1y": -0.3034,
       "ytdReturn": -0.2842,
-      "weight": 0.0315
+      "weight": 0.0316
     },
     {
       "ticker": "WSM",
@@ -4975,7 +4975,7 @@
       "subsector": "Multi-Utilities",
       "return1y": -0.0157,
       "ytdReturn": 0.0091,
-      "weight": 0.0312
+      "weight": 0.0313
     },
     {
       "ticker": "TROW",
@@ -4988,6 +4988,19 @@
       "subsector": "Asset Management & Custody Banks",
       "return1y": -0.0099,
       "ytdReturn": -0.0059,
+      "weight": 0.0311
+    },
+    {
+      "ticker": "JBHT",
+      "name": "J.B. Hunt Transport Services, Inc.",
+      "nameEn": "J.B. Hunt Transport Services, Inc.",
+      "marketCap": 22140000000.0,
+      "price": 237.5,
+      "sector": "Industrials",
+      "sectorEn": "Industrials",
+      "subsector": "Cargo Ground Transportation",
+      "return1y": 0.2638,
+      "ytdReturn": 0.2069,
       "weight": 0.0311
     },
     {
@@ -5004,32 +5017,6 @@
       "weight": 0.031
     },
     {
-      "ticker": "JBHT",
-      "name": "J.B. Hunt Transport Services, Inc.",
-      "nameEn": "J.B. Hunt Transport Services, Inc.",
-      "marketCap": 22140000000.0,
-      "price": 237.5,
-      "sector": "Industrials",
-      "sectorEn": "Industrials",
-      "subsector": "Cargo Ground Transportation",
-      "return1y": 0.2638,
-      "ytdReturn": 0.2069,
-      "weight": 0.031
-    },
-    {
-      "ticker": "BBY",
-      "name": "Best Buy Co., Inc.",
-      "nameEn": "Best Buy Co., Inc.",
-      "marketCap": 21770000000.0,
-      "price": 103.82,
-      "sector": "Consumer Discretionary",
-      "sectorEn": "Consumer Discretionary",
-      "subsector": "Computer & Electronics Retail",
-      "return1y": 0.3958,
-      "ytdReturn": 0.5007,
-      "weight": 0.0305
-    },
-    {
       "ticker": "CDW",
       "name": "CDW Corporation",
       "nameEn": "CDW Corporation",
@@ -5040,6 +5027,45 @@
       "subsector": "Technology Distributors",
       "return1y": 0.2062,
       "ytdReturn": 0.3014,
+      "weight": 0.0304
+    },
+    {
+      "ticker": "BBY",
+      "name": "Best Buy Co., Inc.",
+      "nameEn": "Best Buy Co., Inc.",
+      "marketCap": 21660000000.0,
+      "price": 103.82,
+      "sector": "Consumer Discretionary",
+      "sectorEn": "Consumer Discretionary",
+      "subsector": "Computer & Electronics Retail",
+      "return1y": 0.3958,
+      "ytdReturn": 0.5007,
+      "weight": 0.0304
+    },
+    {
+      "ticker": "TSN",
+      "name": "Tyson Foods, Inc.",
+      "nameEn": "Tyson Foods, Inc.",
+      "marketCap": 21660000000.0,
+      "price": 62.87,
+      "sector": "Consumer Staples",
+      "sectorEn": "Consumer Staples",
+      "subsector": "Packaged Foods & Meats",
+      "return1y": 0.1073,
+      "ytdReturn": 0.0832,
+      "weight": 0.0304
+    },
+    {
+      "ticker": "SW",
+      "name": "Smurfit Westrock Plc",
+      "nameEn": "Smurfit Westrock Plc",
+      "marketCap": 21580000000.0,
+      "price": 41.2,
+      "sector": "Materials",
+      "sectorEn": "Materials",
+      "subsector": "Paper & Plastic Packaging Products & Materials",
+      "return1y": 0.1406,
+      "ytdReturn": 0.0404,
       "weight": 0.0303
     },
     {
@@ -5054,32 +5080,6 @@
       "return1y": 0.0764,
       "ytdReturn": 0.0693,
       "weight": 0.0303
-    },
-    {
-      "ticker": "TSN",
-      "name": "Tyson Foods, Inc.",
-      "nameEn": "Tyson Foods, Inc.",
-      "marketCap": 21660000000.0,
-      "price": 62.87,
-      "sector": "Consumer Staples",
-      "sectorEn": "Consumer Staples",
-      "subsector": "Packaged Foods & Meats",
-      "return1y": 0.1073,
-      "ytdReturn": 0.0832,
-      "weight": 0.0303
-    },
-    {
-      "ticker": "SW",
-      "name": "Smurfit Westrock Plc",
-      "nameEn": "Smurfit Westrock Plc",
-      "marketCap": 21580000000.0,
-      "price": 41.2,
-      "sector": "Materials",
-      "sectorEn": "Materials",
-      "subsector": "Paper & Plastic Packaging Products & Materials",
-      "return1y": 0.1406,
-      "ytdReturn": 0.0404,
-      "weight": 0.0302
     },
     {
       "ticker": "PKG",
@@ -5157,7 +5157,7 @@
       "subsector": "Specialty Chemicals",
       "return1y": 0.253,
       "ytdReturn": 0.2362,
-      "weight": 0.0295
+      "weight": 0.0296
     },
     {
       "ticker": "KEY",
@@ -5170,7 +5170,7 @@
       "subsector": "Regional Banks",
       "return1y": 0.0645,
       "ytdReturn": -0.0486,
-      "weight": 0.0295
+      "weight": 0.0296
     },
     {
       "ticker": "SYF",
@@ -5196,7 +5196,7 @@
       "subsector": "Industrial Conglomerates",
       "return1y": 0.318,
       "ytdReturn": 0.2789,
-      "weight": 0.0291
+      "weight": 0.0292
     },
     {
       "ticker": "EVRG",
@@ -5235,7 +5235,20 @@
       "subsector": "Paper & Plastic Packaging Products & Materials",
       "return1y": 0.053,
       "ytdReturn": 0.0592,
-      "weight": 0.0288
+      "weight": 0.0289
+    },
+    {
+      "ticker": "FTV",
+      "name": "Fortive Corporation",
+      "nameEn": "Fortive Corporation",
+      "marketCap": 20220000000.0,
+      "price": 67.93,
+      "sector": "Industrials",
+      "sectorEn": "Industrials",
+      "subsector": "Industrial Machinery & Supplies & Components",
+      "return1y": 0.2709,
+      "ytdReturn": 0.2264,
+      "weight": 0.0284
     },
     {
       "ticker": "EXE",
@@ -5251,19 +5264,6 @@
       "weight": 0.0284
     },
     {
-      "ticker": "FTV",
-      "name": "Fortive Corporation",
-      "nameEn": "Fortive Corporation",
-      "marketCap": 20220000000.0,
-      "price": 67.93,
-      "sector": "Industrials",
-      "sectorEn": "Industrials",
-      "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.2709,
-      "ytdReturn": 0.2264,
-      "weight": 0.0283
-    },
-    {
       "ticker": "ZBH",
       "name": "Zimmer Biomet Holdings, Inc.",
       "nameEn": "Zimmer Biomet Holdings, Inc.",
@@ -5274,7 +5274,20 @@
       "subsector": "Health Care Equipment",
       "return1y": 0.1356,
       "ytdReturn": 0.1744,
-      "weight": 0.0281
+      "weight": 0.0282
+    },
+    {
+      "ticker": "TSCO",
+      "name": "Tractor Supply Company",
+      "nameEn": "Tractor Supply Company",
+      "marketCap": 19570000000.0,
+      "price": 37.73,
+      "sector": "Consumer Discretionary",
+      "sectorEn": "Consumer Discretionary",
+      "subsector": "Other Specialty Retail",
+      "return1y": -0.3022,
+      "ytdReturn": -0.2577,
+      "weight": 0.0275
     },
     {
       "ticker": "FDXF",
@@ -5290,19 +5303,6 @@
       "weight": 0.0275
     },
     {
-      "ticker": "TSCO",
-      "name": "Tractor Supply Company",
-      "nameEn": "Tractor Supply Company",
-      "marketCap": 19570000000.0,
-      "price": 37.73,
-      "sector": "Consumer Discretionary",
-      "sectorEn": "Consumer Discretionary",
-      "subsector": "Other Specialty Retail",
-      "return1y": -0.3022,
-      "ytdReturn": -0.2577,
-      "weight": 0.0274
-    },
-    {
       "ticker": "LNT",
       "name": "Alliant Energy Corporation",
       "nameEn": "Alliant Energy Corporation",
@@ -5314,6 +5314,19 @@
       "return1y": 0.1052,
       "ytdReturn": 0.1185,
       "weight": 0.0267
+    },
+    {
+      "ticker": "LEN",
+      "name": "Lennar Corporation",
+      "nameEn": "Lennar Corporation",
+      "marketCap": 18920000000.0,
+      "price": 79.51,
+      "sector": "Consumer Discretionary",
+      "sectorEn": "Consumer Discretionary",
+      "subsector": "Homebuilding",
+      "return1y": -0.4028,
+      "ytdReturn": -0.2371,
+      "weight": 0.0266
     },
     {
       "ticker": "FFIV",
@@ -5342,19 +5355,6 @@
       "weight": 0.0265
     },
     {
-      "ticker": "LEN",
-      "name": "Lennar Corporation",
-      "nameEn": "Lennar Corporation",
-      "marketCap": 18920000000.0,
-      "price": 79.51,
-      "sector": "Consumer Discretionary",
-      "sectorEn": "Consumer Discretionary",
-      "subsector": "Homebuilding",
-      "return1y": -0.4028,
-      "ytdReturn": -0.2371,
-      "weight": 0.0265
-    },
-    {
       "ticker": "RDDT",
       "name": "Reddit, Inc.",
       "nameEn": "Reddit, Inc.",
@@ -5378,7 +5378,7 @@
       "subsector": "Systems Software",
       "return1y": 0.1567,
       "ytdReturn": 0.2064,
-      "weight": 0.0261
+      "weight": 0.0262
     },
     {
       "ticker": "NDSN",
@@ -5391,7 +5391,7 @@
       "subsector": "Industrial Machinery & Supplies & Components",
       "return1y": 0.3985,
       "ytdReturn": 0.3844,
-      "weight": 0.026
+      "weight": 0.0261
     },
     {
       "ticker": "SBAC",
@@ -5404,7 +5404,7 @@
       "subsector": "Telecom Tower REITs",
       "return1y": -0.0536,
       "ytdReturn": -0.0789,
-      "weight": 0.0259
+      "weight": 0.026
     },
     {
       "ticker": "SNA",
@@ -5430,7 +5430,7 @@
       "subsector": "Semiconductors",
       "return1y": 0.1143,
       "ytdReturn": 0.2003,
-      "weight": 0.0254
+      "weight": 0.0255
     },
     {
       "ticker": "ESS",
@@ -5443,7 +5443,7 @@
       "subsector": "Multi-Family Residential REITs",
       "return1y": 0.05,
       "ytdReturn": 0.0618,
-      "weight": 0.0254
+      "weight": 0.0255
     },
     {
       "ticker": "ROL",
@@ -5482,7 +5482,7 @@
       "subsector": "Specialty Chemicals",
       "return1y": 0.2101,
       "ytdReturn": 0.2548,
-      "weight": 0.0252
+      "weight": 0.0253
     },
     {
       "ticker": "BG",
@@ -5547,7 +5547,7 @@
       "subsector": "Construction & Engineering",
       "return1y": 0.095,
       "ytdReturn": 0.1223,
-      "weight": 0.0247
+      "weight": 0.0248
     },
     {
       "ticker": "IEX",
@@ -5586,7 +5586,7 @@
       "subsector": "Life Sciences Tools & Services",
       "return1y": 0.9632,
       "ytdReturn": 0.7911,
-      "weight": 0.0243
+      "weight": 0.0244
     },
     {
       "ticker": "BALL",
@@ -5615,6 +5615,19 @@
       "weight": 0.0237
     },
     {
+      "ticker": "SMCI",
+      "name": "Super Micro Computer, Inc.",
+      "nameEn": "Super Micro Computer, Inc.",
+      "marketCap": 16860000000.0,
+      "price": 25.58,
+      "sector": "Information Technology",
+      "sectorEn": "Information Technology",
+      "subsector": "Technology Hardware, Storage & Peripherals",
+      "return1y": -0.2405,
+      "ytdReturn": -0.1738,
+      "weight": 0.0237
+    },
+    {
       "ticker": "GPC",
       "name": "Genuine Parts Company",
       "nameEn": "Genuine Parts Company",
@@ -5628,19 +5641,6 @@
       "weight": 0.0236
     },
     {
-      "ticker": "SMCI",
-      "name": "Super Micro Computer, Inc.",
-      "nameEn": "Super Micro Computer, Inc.",
-      "marketCap": 16860000000.0,
-      "price": 25.58,
-      "sector": "Information Technology",
-      "sectorEn": "Information Technology",
-      "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": -0.2405,
-      "ytdReturn": -0.1738,
-      "weight": 0.0236
-    },
-    {
       "ticker": "CHRW",
       "name": "C.H. Robinson Worldwide, Inc.",
       "nameEn": "C.H. Robinson Worldwide, Inc.",
@@ -5651,7 +5651,7 @@
       "subsector": "Air Freight & Logistics",
       "return1y": -0.0959,
       "ytdReturn": -0.119,
-      "weight": 0.0234
+      "weight": 0.0235
     },
     {
       "ticker": "TYL",
@@ -5664,7 +5664,7 @@
       "subsector": "Application Software",
       "return1y": -0.0888,
       "ytdReturn": -0.0344,
-      "weight": 0.0234
+      "weight": 0.0235
     },
     {
       "ticker": "MAS",
@@ -5677,7 +5677,7 @@
       "subsector": "Building Products",
       "return1y": 0.3366,
       "ytdReturn": 0.3397,
-      "weight": 0.0233
+      "weight": 0.0234
     },
     {
       "ticker": "SWK",
@@ -5703,7 +5703,7 @@
       "subsector": "Paper & Plastic Packaging Products & Materials",
       "return1y": -0.2019,
       "ytdReturn": -0.2224,
-      "weight": 0.0232
+      "weight": 0.0233
     },
     {
       "ticker": "FSLR",
@@ -5771,6 +5771,19 @@
       "weight": 0.0226
     },
     {
+      "ticker": "HAS",
+      "name": "Hasbro, Inc.",
+      "nameEn": "Hasbro, Inc.",
+      "marketCap": 15800000000.0,
+      "price": 113.0,
+      "sector": "Consumer Discretionary",
+      "sectorEn": "Consumer Discretionary",
+      "subsector": "Leisure Products",
+      "return1y": 0.3702,
+      "ytdReturn": 0.3619,
+      "weight": 0.0222
+    },
+    {
       "ticker": "EG",
       "name": "Everest Group, Ltd.",
       "nameEn": "Everest Group, Ltd.",
@@ -5784,17 +5797,17 @@
       "weight": 0.0222
     },
     {
-      "ticker": "HAS",
-      "name": "Hasbro, Inc.",
-      "nameEn": "Hasbro, Inc.",
-      "marketCap": 15800000000.0,
-      "price": 113.0,
-      "sector": "Consumer Discretionary",
-      "sectorEn": "Consumer Discretionary",
-      "subsector": "Leisure Products",
-      "return1y": 0.3702,
-      "ytdReturn": 0.3619,
-      "weight": 0.0221
+      "ticker": "ZBRA",
+      "name": "Zebra Technologies Corporation",
+      "nameEn": "Zebra Technologies Corporation",
+      "marketCap": 15510000000.0,
+      "price": 329.44,
+      "sector": "Information Technology",
+      "sectorEn": "Information Technology",
+      "subsector": "Electronic Equipment & Instruments",
+      "return1y": 0.2703,
+      "ytdReturn": 0.3268,
+      "weight": 0.0218
     },
     {
       "ticker": "AIZ",
@@ -5807,19 +5820,6 @@
       "subsector": "Multi-line Insurance",
       "return1y": 0.4203,
       "ytdReturn": 0.3283,
-      "weight": 0.0217
-    },
-    {
-      "ticker": "ZBRA",
-      "name": "Zebra Technologies Corporation",
-      "nameEn": "Zebra Technologies Corporation",
-      "marketCap": 15510000000.0,
-      "price": 329.44,
-      "sector": "Information Technology",
-      "sectorEn": "Information Technology",
-      "subsector": "Electronic Equipment & Instruments",
-      "return1y": 0.2703,
-      "ytdReturn": 0.3268,
       "weight": 0.0217
     },
     {
@@ -5953,19 +5953,6 @@
       "weight": 0.0196
     },
     {
-      "ticker": "MAA",
-      "name": "Mid-America Apartment Communities, Inc.",
-      "nameEn": "Mid-America Apartment Communities, Inc.",
-      "marketCap": 13910000000.0,
-      "price": 117.01,
-      "sector": "Real Estate",
-      "sectorEn": "Real Estate",
-      "subsector": "Multi-Family Residential REITs",
-      "return1y": -0.1302,
-      "ytdReturn": -0.159,
-      "weight": 0.0195
-    },
-    {
       "ticker": "REG",
       "name": "Regency Centers Corporation",
       "nameEn": "Regency Centers Corporation",
@@ -5976,6 +5963,32 @@
       "subsector": "Retail REITs",
       "return1y": 0.0688,
       "ytdReturn": 0.0999,
+      "weight": 0.0196
+    },
+    {
+      "ticker": "FIS",
+      "name": "Fidelity National Information Services, Inc.",
+      "nameEn": "Fidelity National Information Services, Inc.",
+      "marketCap": 13870000000.0,
+      "price": 26.91,
+      "sector": "Financials",
+      "sectorEn": "Financials",
+      "subsector": "Transaction & Payment Processing Services",
+      "return1y": -0.5902,
+      "ytdReturn": -0.5899,
+      "weight": 0.0195
+    },
+    {
+      "ticker": "MAA",
+      "name": "Mid-America Apartment Communities, Inc.",
+      "nameEn": "Mid-America Apartment Communities, Inc.",
+      "marketCap": 13910000000.0,
+      "price": 117.01,
+      "sector": "Real Estate",
+      "sectorEn": "Real Estate",
+      "subsector": "Multi-Family Residential REITs",
+      "return1y": -0.1302,
+      "ytdReturn": -0.159,
       "weight": 0.0195
     },
     {
@@ -5990,19 +6003,6 @@
       "return1y": 0.0156,
       "ytdReturn": -0.0088,
       "weight": 0.0195
-    },
-    {
-      "ticker": "FIS",
-      "name": "Fidelity National Information Services, Inc.",
-      "nameEn": "Fidelity National Information Services, Inc.",
-      "marketCap": 13870000000.0,
-      "price": 26.91,
-      "sector": "Financials",
-      "sectorEn": "Financials",
-      "subsector": "Transaction & Payment Processing Services",
-      "return1y": -0.5902,
-      "ytdReturn": -0.5899,
-      "weight": 0.0194
     },
     {
       "ticker": "AKAM",
@@ -6122,6 +6122,19 @@
       "weight": 0.0178
     },
     {
+      "ticker": "JKHY",
+      "name": "Jack Henry & Associates, Inc.",
+      "nameEn": "Jack Henry & Associates, Inc.",
+      "marketCap": 12580000000.0,
+      "price": 180.72,
+      "sector": "Financials",
+      "sectorEn": "Financials",
+      "subsector": "Transaction & Payment Processing Services",
+      "return1y": 0.0261,
+      "ytdReturn": 0.0133,
+      "weight": 0.0177
+    },
+    {
       "ticker": "PNW",
       "name": "Pinnacle West Capital Corporation",
       "nameEn": "Pinnacle West Capital Corporation",
@@ -6148,19 +6161,6 @@
       "weight": 0.0176
     },
     {
-      "ticker": "JKHY",
-      "name": "Jack Henry & Associates, Inc.",
-      "nameEn": "Jack Henry & Associates, Inc.",
-      "marketCap": 12580000000.0,
-      "price": 180.72,
-      "sector": "Financials",
-      "sectorEn": "Financials",
-      "subsector": "Transaction & Payment Processing Services",
-      "return1y": 0.0261,
-      "ytdReturn": 0.0133,
-      "weight": 0.0176
-    },
-    {
       "ticker": "UDR",
       "name": "UDR, Inc.",
       "nameEn": "UDR, Inc.",
@@ -6172,6 +6172,19 @@
       "return1y": 0.026,
       "ytdReturn": -0.0003,
       "weight": 0.0174
+    },
+    {
+      "ticker": "HII",
+      "name": "Huntington Ingalls Industries, Inc.",
+      "nameEn": "Huntington Ingalls Industries, Inc.",
+      "marketCap": 12080000000.0,
+      "price": 306.52,
+      "sector": "Industrials",
+      "sectorEn": "Industrials",
+      "subsector": "Aerospace & Defense",
+      "return1y": -0.0088,
+      "ytdReturn": -0.1236,
+      "weight": 0.017
     },
     {
       "ticker": "LII",
@@ -6198,19 +6211,6 @@
       "return1y": -0.0516,
       "ytdReturn": -0.0564,
       "weight": 0.017
-    },
-    {
-      "ticker": "HII",
-      "name": "Huntington Ingalls Industries, Inc.",
-      "nameEn": "Huntington Ingalls Industries, Inc.",
-      "marketCap": 12080000000.0,
-      "price": 306.52,
-      "sector": "Industrials",
-      "sectorEn": "Industrials",
-      "subsector": "Aerospace & Defense",
-      "return1y": -0.0088,
-      "ytdReturn": -0.1236,
-      "weight": 0.0169
     },
     {
       "ticker": "FDS",
@@ -6265,19 +6265,6 @@
       "weight": 0.0162
     },
     {
-      "ticker": "TECH",
-      "name": "Bio-Techne Corporation",
-      "nameEn": "Bio-Techne Corporation",
-      "marketCap": 11470000000.0,
-      "price": 72.99,
-      "sector": "Health Care",
-      "sectorEn": "Health Care",
-      "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.1437,
-      "ytdReturn": 0.2236,
-      "weight": 0.0161
-    },
-    {
       "ticker": "LULU",
       "name": "lululemon athletica inc.",
       "nameEn": "lululemon athletica inc.",
@@ -6314,7 +6301,7 @@
       "subsector": "Office REITs",
       "return1y": -0.1051,
       "ytdReturn": -0.0612,
-      "weight": 0.0158
+      "weight": 0.0159
     },
     {
       "ticker": "PNR",
@@ -6353,7 +6340,7 @@
       "subsector": "Footwear",
       "return1y": -0.1424,
       "ytdReturn": -0.2373,
-      "weight": 0.0152
+      "weight": 0.0153
     },
     {
       "ticker": "DVA",
@@ -6405,7 +6392,7 @@
       "subsector": "Specialty Chemicals",
       "return1y": -0.3382,
       "ytdReturn": -0.4184,
-      "weight": 0.0138
+      "weight": 0.0139
     },
     {
       "ticker": "FRT",
@@ -6470,7 +6457,7 @@
       "subsector": "Building Products",
       "return1y": -0.034,
       "ytdReturn": -0.0482,
-      "weight": 0.0122
+      "weight": 0.0123
     },
     {
       "ticker": "MGM",
@@ -6496,7 +6483,7 @@
       "subsector": "Casinos & Gaming",
       "return1y": -0.3745,
       "ytdReturn": -0.3288,
-      "weight": 0.0116
+      "weight": 0.0117
     },
     {
       "ticker": "APTV",
