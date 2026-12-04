@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": {
     "name": "State Street SPDR S&P 500 ETF Trust",
     "url": "https://finance.yahoo.com/quote/SPY/holdings",
-    "note": "Index Sector Breakdown as of 2026-12-03"
+    "note": "Index Sector Breakdown as of 2026-12-04"
   },
   "sectors": [
     {
       "id": "information-technology",
       "name": "Information Technology",
       "english": "Information Technology",
-      "weight": 38.23,
+      "weight": 35.79,
       "color": "#2563eb",
       "examples": [
         "NVIDIA",
@@ -23,7 +23,7 @@
       "id": "financials",
       "name": "Financials",
       "english": "Financials",
-      "weight": 12.03,
+      "weight": 12.45,
       "color": "#0f766e",
       "examples": [
         "Berkshire Hathaway",
@@ -36,7 +36,7 @@
       "id": "health-care",
       "name": "Health Care",
       "english": "Health Care",
-      "weight": 10.25,
+      "weight": 10.47,
       "color": "#dc2626",
       "examples": [
         "Eli Lilly",
@@ -49,7 +49,7 @@
       "id": "consumer-discretionary",
       "name": "Consumer Discretionary",
       "english": "Consumer Discretionary",
-      "weight": 9.19,
+      "weight": 9.95,
       "color": "#f97316",
       "examples": [
         "Amazon",
@@ -62,7 +62,7 @@
       "id": "communication-services",
       "name": "Communication Services",
       "english": "Communication Services",
-      "weight": 8.42,
+      "weight": 9.21,
       "color": "#7c3aed",
       "examples": [
         "Alphabet",
@@ -75,7 +75,7 @@
       "id": "industrials",
       "name": "Industrials",
       "english": "Industrials",
-      "weight": 7.61,
+      "weight": 7.79,
       "color": "#475569",
       "examples": [
         "GE Aerospace",
@@ -88,7 +88,7 @@
       "id": "consumer-staples",
       "name": "Consumer Staples",
       "english": "Consumer Staples",
-      "weight": 4.88,
+      "weight": 5.13,
       "color": "#65a30d",
       "examples": [
         "Walmart",
@@ -101,7 +101,7 @@
       "id": "energy",
       "name": "Energy",
       "english": "Energy",
-      "weight": 3.91,
+      "weight": 3.56,
       "color": "#b45309",
       "examples": [
         "Exxon Mobil",
@@ -114,7 +114,7 @@
       "id": "utilities",
       "name": "Utilities",
       "english": "Utilities",
-      "weight": 2.09,
+      "weight": 2.15,
       "color": "#0891b2",
       "examples": [
         "NextEra Energy",
@@ -127,7 +127,7 @@
       "id": "real-estate",
       "name": "Materials",
       "english": "Real Estate",
-      "weight": 1.8,
+      "weight": 1.87,
       "color": "#ec4899",
       "examples": [
         "Prologis",
@@ -140,7 +140,7 @@
       "id": "materials",
       "name": "Real Estate",
       "english": "Materials",
-      "weight": 1.58,
+      "weight": 1.62,
       "color": "#9333ea",
       "examples": [
         "Linde",
