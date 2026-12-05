@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "label": "AIAE - Aggregate Investor Allocation to Equities",
   "source": "FRED Z.1 Financial Accounts of US (5 borrower classes + Nonfin Corp Equity Liability)",
   "formula": "Equity MV / (Equity MV + Sum of 5 Borrower Liabilities)",
   "summary": {
     "latest_date": "2026-04-01",
     "latest_aiae": 0.49588,
-    "latest_implied_10y_forecast": -0.042382,
+    "latest_implied_10y_forecast": -0.042381,
     "historical_mean": 0.318066,
     "historical_min": 0.200493,
     "historical_max": 0.49588,
     "historical_percentile": 0.9967,
-    "current_10y_yield": 0.0507,
-    "implied_equity_risk_premium": -0.093082,
+    "current_10y_yield": 0.0508,
+    "implied_equity_risk_premium": -0.093181,
     "regression": {
-      "alpha": 0.264166,
-      "beta": -0.61819,
+      "alpha": 0.264165,
+      "beta": -0.618186,
       "n_obs": 268,
       "note": "subsequent_10y_ann = alpha + beta * AIAE (full-sample OLS)"
     },
@@ -39,7 +39,7 @@
       "date": "1947-10-01",
       "aiae": 0.212348,
       "subsequent_10y_ann": 0.102822,
-      "implied_10y_forecast": 0.132895
+      "implied_10y_forecast": 0.132894
     },
     {
       "date": "1948-10-01",
@@ -153,7 +153,7 @@
       "date": "1955-07-01",
       "aiae": 0.310585,
       "subsequent_10y_ann": 0.069549,
-      "implied_10y_forecast": 0.072165
+      "implied_10y_forecast": 0.072166
     },
     {
       "date": "1955-10-01",
@@ -171,7 +171,7 @@
       "date": "1956-04-01",
       "aiae": 0.31246,
       "subsequent_10y_ann": 0.065286,
-      "implied_10y_forecast": 0.071006
+      "implied_10y_forecast": 0.071007
     },
     {
       "date": "1956-07-01",
@@ -183,7 +183,7 @@
       "date": "1956-10-01",
       "aiae": 0.320312,
       "subsequent_10y_ann": 0.058132,
-      "implied_10y_forecast": 0.066152
+      "implied_10y_forecast": 0.066153
     },
     {
       "date": "1957-01-01",
@@ -219,7 +219,7 @@
       "date": "1958-04-01",
       "aiae": 0.312722,
       "subsequent_10y_ann": 0.084161,
-      "implied_10y_forecast": 0.070844
+      "implied_10y_forecast": 0.070845
     },
     {
       "date": "1958-07-01",
@@ -231,7 +231,7 @@
       "date": "1958-10-01",
       "aiae": 0.339295,
       "subsequent_10y_ann": 0.072554,
-      "implied_10y_forecast": 0.054417
+      "implied_10y_forecast": 0.054418
     },
     {
       "date": "1959-01-01",
@@ -243,19 +243,19 @@
       "date": "1959-04-01",
       "aiae": 0.345961,
       "subsequent_10y_ann": 0.060569,
-      "implied_10y_forecast": 0.050296
+      "implied_10y_forecast": 0.050297
     },
     {
       "date": "1959-07-01",
       "aiae": 0.337517,
       "subsequent_10y_ann": 0.042595,
-      "implied_10y_forecast": 0.055516
+      "implied_10y_forecast": 0.055517
     },
     {
       "date": "1959-10-01",
       "aiae": 0.348336,
       "subsequent_10y_ann": 0.053778,
-      "implied_10y_forecast": 0.048828
+      "implied_10y_forecast": 0.048829
     },
     {
       "date": "1960-01-01",
@@ -267,7 +267,7 @@
       "date": "1960-04-01",
       "aiae": 0.33378,
       "subsequent_10y_ann": 0.041335,
-      "implied_10y_forecast": 0.057826
+      "implied_10y_forecast": 0.057827
     },
     {
       "date": "1960-07-01",
@@ -285,25 +285,25 @@
       "date": "1961-01-01",
       "aiae": 0.36413,
       "subsequent_10y_ann": 0.044932,
-      "implied_10y_forecast": 0.039064
+      "implied_10y_forecast": 0.039065
     },
     {
       "date": "1961-04-01",
       "aiae": 0.361718,
       "subsequent_10y_ann": 0.047573,
-      "implied_10y_forecast": 0.040555
+      "implied_10y_forecast": 0.040556
     },
     {
       "date": "1961-07-01",
       "aiae": 0.364672,
       "subsequent_10y_ann": 0.036538,
-      "implied_10y_forecast": 0.038729
+      "implied_10y_forecast": 0.03873
     },
     {
       "date": "1961-10-01",
       "aiae": 0.368077,
       "subsequent_10y_ann": 0.032224,
-      "implied_10y_forecast": 0.036624
+      "implied_10y_forecast": 0.036625
     },
     {
       "date": "1962-01-01",
@@ -321,7 +321,7 @@
       "date": "1962-07-01",
       "aiae": 0.305834,
       "subsequent_10y_ann": 0.063119,
-      "implied_10y_forecast": 0.075102
+      "implied_10y_forecast": 0.075103
     },
     {
       "date": "1962-10-01",
@@ -333,19 +333,19 @@
       "date": "1963-01-01",
       "aiae": 0.355699,
       "subsequent_10y_ann": 0.057721,
-      "implied_10y_forecast": 0.044276
+      "implied_10y_forecast": 0.044277
     },
     {
       "date": "1963-04-01",
       "aiae": 0.362008,
       "subsequent_10y_ann": 0.043616,
-      "implied_10y_forecast": 0.040376
+      "implied_10y_forecast": 0.040377
     },
     {
       "date": "1963-07-01",
       "aiae": 0.368263,
       "subsequent_10y_ann": 0.045837,
-      "implied_10y_forecast": 0.036509
+      "implied_10y_forecast": 0.03651
     },
     {
       "date": "1963-10-01",
@@ -363,25 +363,25 @@
       "date": "1964-04-01",
       "aiae": 0.367482,
       "subsequent_10y_ann": 0.012882,
-      "implied_10y_forecast": 0.036992
+      "implied_10y_forecast": 0.036993
     },
     {
       "date": "1964-07-01",
       "aiae": 0.371626,
       "subsequent_10y_ann": -0.004753,
-      "implied_10y_forecast": 0.03443
+      "implied_10y_forecast": 0.034431
     },
     {
       "date": "1964-10-01",
       "aiae": 0.374375,
       "subsequent_10y_ann": -0.013734,
-      "implied_10y_forecast": 0.032731
+      "implied_10y_forecast": 0.032732
     },
     {
       "date": "1965-01-01",
       "aiae": 0.376211,
       "subsequent_10y_ann": -0.012795,
-      "implied_10y_forecast": 0.031596
+      "implied_10y_forecast": 0.031597
     },
     {
       "date": "1965-04-01",
@@ -399,7 +399,7 @@
       "date": "1965-10-01",
       "aiae": 0.390278,
       "subsequent_10y_ann": -0.003719,
-      "implied_10y_forecast": 0.0229
+      "implied_10y_forecast": 0.022901
     },
     {
       "date": "1966-01-01",
@@ -411,19 +411,19 @@
       "date": "1966-04-01",
       "aiae": 0.365465,
       "subsequent_10y_ann": 0.011052,
-      "implied_10y_forecast": 0.038239
+      "implied_10y_forecast": 0.03824
     },
     {
       "date": "1966-07-01",
       "aiae": 0.338934,
       "subsequent_10y_ann": 0.021523,
-      "implied_10y_forecast": 0.05464
+      "implied_10y_forecast": 0.054641
     },
     {
       "date": "1966-10-01",
       "aiae": 0.345903,
       "subsequent_10y_ann": 0.025237,
-      "implied_10y_forecast": 0.050332
+      "implied_10y_forecast": 0.050333
     },
     {
       "date": "1967-01-01",
@@ -435,7 +435,7 @@
       "date": "1967-04-01",
       "aiae": 0.376426,
       "subsequent_10y_ann": 0.004615,
-      "implied_10y_forecast": 0.031463
+      "implied_10y_forecast": 0.031464
     },
     {
       "date": "1967-07-01",
@@ -447,7 +447,7 @@
       "date": "1967-10-01",
       "aiae": 0.388912,
       "subsequent_10y_ann": -0.001034,
-      "implied_10y_forecast": 0.023744
+      "implied_10y_forecast": 0.023745
     },
     {
       "date": "1968-01-01",
@@ -459,7 +459,7 @@
       "date": "1968-04-01",
       "aiae": 0.388099,
       "subsequent_10y_ann": -0.000648,
-      "implied_10y_forecast": 0.024247
+      "implied_10y_forecast": 0.024248
     },
     {
       "date": "1968-07-01",
@@ -471,13 +471,13 @@
       "date": "1968-10-01",
       "aiae": 0.412371,
       "subsequent_10y_ann": -0.010395,
-      "implied_10y_forecast": 0.009242
+      "implied_10y_forecast": 0.009243
     },
     {
       "date": "1969-01-01",
       "aiae": 0.397301,
       "subsequent_10y_ann": -0.003031,
-      "implied_10y_forecast": 0.018558
+      "implied_10y_forecast": 0.018559
     },
     {
       "date": "1969-04-01",
@@ -489,7 +489,7 @@
       "date": "1969-07-01",
       "aiae": 0.372508,
       "subsequent_10y_ann": 0.012338,
-      "implied_10y_forecast": 0.033885
+      "implied_10y_forecast": 0.033886
     },
     {
       "date": "1969-10-01",
@@ -501,7 +501,7 @@
       "date": "1970-01-01",
       "aiae": 0.343363,
       "subsequent_10y_ann": 0.02991,
-      "implied_10y_forecast": 0.051902
+      "implied_10y_forecast": 0.051903
     },
     {
       "date": "1970-04-01",
@@ -519,7 +519,7 @@
       "date": "1970-10-01",
       "aiae": 0.340519,
       "subsequent_10y_ann": 0.043524,
-      "implied_10y_forecast": 0.05366
+      "implied_10y_forecast": 0.053661
     },
     {
       "date": "1971-01-01",
@@ -543,19 +543,19 @@
       "date": "1971-10-01",
       "aiae": 0.357262,
       "subsequent_10y_ann": 0.026072,
-      "implied_10y_forecast": 0.04331
+      "implied_10y_forecast": 0.043311
     },
     {
       "date": "1972-01-01",
       "aiae": 0.365405,
       "subsequent_10y_ann": 0.014809,
-      "implied_10y_forecast": 0.038276
+      "implied_10y_forecast": 0.038277
     },
     {
       "date": "1972-04-01",
       "aiae": 0.361741,
       "subsequent_10y_ann": 0.007861,
-      "implied_10y_forecast": 0.040541
+      "implied_10y_forecast": 0.040542
     },
     {
       "date": "1972-07-01",
@@ -585,7 +585,7 @@
       "date": "1973-07-01",
       "aiae": 0.354072,
       "subsequent_10y_ann": 0.041527,
-      "implied_10y_forecast": 0.045282
+      "implied_10y_forecast": 0.045283
     },
     {
       "date": "1973-10-01",
@@ -603,7 +603,7 @@
       "date": "1974-04-01",
       "aiae": 0.280007,
       "subsequent_10y_ann": 0.058893,
-      "implied_10y_forecast": 0.091068
+      "implied_10y_forecast": 0.091069
     },
     {
       "date": "1974-07-01",
@@ -627,7 +627,7 @@
       "date": "1975-04-01",
       "aiae": 0.282291,
       "subsequent_10y_ann": 0.074941,
-      "implied_10y_forecast": 0.089656
+      "implied_10y_forecast": 0.089657
     },
     {
       "date": "1975-07-01",
@@ -741,7 +741,7 @@
       "date": "1980-01-01",
       "aiae": 0.217285,
       "subsequent_10y_ann": 0.111677,
-      "implied_10y_forecast": 0.129843
+      "implied_10y_forecast": 0.129842
     },
     {
       "date": "1980-04-01",
@@ -783,7 +783,7 @@
       "date": "1981-10-01",
       "aiae": 0.230996,
       "subsequent_10y_ann": 0.12404,
-      "implied_10y_forecast": 0.121367
+      "implied_10y_forecast": 0.121366
     },
     {
       "date": "1982-01-01",
@@ -819,7 +819,7 @@
       "date": "1983-04-01",
       "aiae": 0.266736,
       "subsequent_10y_ann": 0.103484,
-      "implied_10y_forecast": 0.099272
+      "implied_10y_forecast": 0.099273
     },
     {
       "date": "1983-07-01",
@@ -843,7 +843,7 @@
       "date": "1984-04-01",
       "aiae": 0.211523,
       "subsequent_10y_ann": 0.109132,
-      "implied_10y_forecast": 0.133405
+      "implied_10y_forecast": 0.133404
     },
     {
       "date": "1984-07-01",
@@ -873,7 +873,7 @@
       "date": "1985-07-01",
       "aiae": 0.203904,
       "subsequent_10y_ann": 0.11402,
-      "implied_10y_forecast": 0.138115
+      "implied_10y_forecast": 0.138114
     },
     {
       "date": "1985-10-01",
@@ -939,13 +939,13 @@
       "date": "1988-04-01",
       "aiae": 0.22542,
       "subsequent_10y_ann": 0.155798,
-      "implied_10y_forecast": 0.124814
+      "implied_10y_forecast": 0.124813
     },
     {
       "date": "1988-07-01",
       "aiae": 0.218089,
       "subsequent_10y_ann": 0.152093,
-      "implied_10y_forecast": 0.129346
+      "implied_10y_forecast": 0.129345
     },
     {
       "date": "1988-10-01",
@@ -957,7 +957,7 @@
       "date": "1989-01-01",
       "aiae": 0.224333,
       "subsequent_10y_ann": 0.157083,
-      "implied_10y_forecast": 0.125486
+      "implied_10y_forecast": 0.125485
     },
     {
       "date": "1989-04-01",
@@ -993,7 +993,7 @@
       "date": "1990-07-01",
       "aiae": 0.204001,
       "subsequent_10y_ann": 0.1492,
-      "implied_10y_forecast": 0.138055
+      "implied_10y_forecast": 0.138054
     },
     {
       "date": "1990-10-01",
@@ -1047,7 +1047,7 @@
       "date": "1992-10-01",
       "aiae": 0.272417,
       "subsequent_10y_ann": 0.077813,
-      "implied_10y_forecast": 0.09576
+      "implied_10y_forecast": 0.095761
     },
     {
       "date": "1993-01-01",
@@ -1107,7 +1107,7 @@
       "date": "1995-04-01",
       "aiae": 0.29277,
       "subsequent_10y_ann": 0.084355,
-      "implied_10y_forecast": 0.083178
+      "implied_10y_forecast": 0.083179
     },
     {
       "date": "1995-07-01",
@@ -1161,31 +1161,31 @@
       "date": "1997-07-01",
       "aiae": 0.376832,
       "subsequent_10y_ann": 0.043099,
-      "implied_10y_forecast": 0.031212
+      "implied_10y_forecast": 0.031213
     },
     {
       "date": "1997-10-01",
       "aiae": 0.377188,
       "subsequent_10y_ann": 0.054124,
-      "implied_10y_forecast": 0.030992
+      "implied_10y_forecast": 0.030993
     },
     {
       "date": "1998-01-01",
       "aiae": 0.40515,
       "subsequent_10y_ann": 0.034683,
-      "implied_10y_forecast": 0.013706
+      "implied_10y_forecast": 0.013707
     },
     {
       "date": "1998-04-01",
       "aiae": 0.404629,
       "subsequent_10y_ann": 0.022263,
-      "implied_10y_forecast": 0.014028
+      "implied_10y_forecast": 0.014029
     },
     {
       "date": "1998-07-01",
       "aiae": 0.377633,
       "subsequent_10y_ann": 0.012378,
-      "implied_10y_forecast": 0.030717
+      "implied_10y_forecast": 0.030718
     },
     {
       "date": "1998-10-01",
@@ -1197,13 +1197,13 @@
       "date": "1999-01-01",
       "aiae": 0.419313,
       "subsequent_10y_ann": -0.042844,
-      "implied_10y_forecast": 0.004951
+      "implied_10y_forecast": 0.004952
     },
     {
       "date": "1999-04-01",
       "aiae": 0.436594,
       "subsequent_10y_ann": -0.041619,
-      "implied_10y_forecast": -0.005732
+      "implied_10y_forecast": -0.005731
     },
     {
       "date": "1999-07-01",
@@ -1215,25 +1215,25 @@
       "date": "1999-10-01",
       "aiae": 0.467466,
       "subsequent_10y_ann": -0.027036,
-      "implied_10y_forecast": -0.024817
+      "implied_10y_forecast": -0.024816
     },
     {
       "date": "2000-01-01",
       "aiae": 0.477616,
       "subsequent_10y_ann": -0.025786,
-      "implied_10y_forecast": -0.031092
+      "implied_10y_forecast": -0.031091
     },
     {
       "date": "2000-04-01",
       "aiae": 0.465836,
       "subsequent_10y_ann": -0.020004,
-      "implied_10y_forecast": -0.023809
+      "implied_10y_forecast": -0.023808
     },
     {
       "date": "2000-07-01",
       "aiae": 0.457476,
       "subsequent_10y_ann": -0.02581,
-      "implied_10y_forecast": -0.018641
+      "implied_10y_forecast": -0.01864
     },
     {
       "date": "2000-10-01",
@@ -1251,13 +1251,13 @@
       "date": "2001-04-01",
       "aiae": 0.402872,
       "subsequent_10y_ann": 0.008781,
-      "implied_10y_forecast": 0.015114
+      "implied_10y_forecast": 0.015115
     },
     {
       "date": "2001-07-01",
       "aiae": 0.357299,
       "subsequent_10y_ann": 0.006498,
-      "implied_10y_forecast": 0.043287
+      "implied_10y_forecast": 0.043288
     },
     {
       "date": "2001-10-01",
@@ -1275,7 +1275,7 @@
       "date": "2002-04-01",
       "aiae": 0.343405,
       "subsequent_10y_ann": 0.026431,
-      "implied_10y_forecast": 0.051876
+      "implied_10y_forecast": 0.051877
     },
     {
       "date": "2002-07-01",
@@ -1329,7 +1329,7 @@
       "date": "2004-07-01",
       "aiae": 0.331302,
       "subsequent_10y_ann": 0.057703,
-      "implied_10y_forecast": 0.059358
+      "implied_10y_forecast": 0.059359
     },
     {
       "date": "2004-10-01",
@@ -1341,7 +1341,7 @@
       "date": "2005-01-01",
       "aiae": 0.340854,
       "subsequent_10y_ann": 0.053802,
-      "implied_10y_forecast": 0.053453
+      "implied_10y_forecast": 0.053454
     },
     {
       "date": "2005-04-01",
@@ -1359,7 +1359,7 @@
       "date": "2005-10-01",
       "aiae": 0.340191,
       "subsequent_10y_ann": 0.055898,
-      "implied_10y_forecast": 0.053863
+      "implied_10y_forecast": 0.053864
     },
     {
       "date": "2006-01-01",
@@ -1383,19 +1383,19 @@
       "date": "2006-10-01",
       "aiae": 0.347284,
       "subsequent_10y_ann": 0.044327,
-      "implied_10y_forecast": 0.049478
+      "implied_10y_forecast": 0.049479
     },
     {
       "date": "2007-01-01",
       "aiae": 0.351306,
       "subsequent_10y_ann": 0.047102,
-      "implied_10y_forecast": 0.046992
+      "implied_10y_forecast": 0.046993
     },
     {
       "date": "2007-04-01",
       "aiae": 0.355801,
       "subsequent_10y_ann": 0.048669,
-      "implied_10y_forecast": 0.044213
+      "implied_10y_forecast": 0.044214
     },
     {
       "date": "2007-07-01",
@@ -1425,7 +1425,7 @@
       "date": "2008-07-01",
       "aiae": 0.290981,
       "subsequent_10y_ann": 0.083121,
-      "implied_10y_forecast": 0.084284
+      "implied_10y_forecast": 0.084285
     },
     {
       "date": "2008-10-01",
@@ -1437,7 +1437,7 @@
       "date": "2009-01-01",
       "aiae": 0.226795,
       "subsequent_10y_ann": 0.125928,
-      "implied_10y_forecast": 0.123964
+      "implied_10y_forecast": 0.123963
     },
     {
       "date": "2009-04-01",
@@ -1509,7 +1509,7 @@
       "date": "2012-01-01",
       "aiae": 0.304239,
       "subsequent_10y_ann": 0.131525,
-      "implied_10y_forecast": 0.076088
+      "implied_10y_forecast": 0.076089
     },
     {
       "date": "2012-04-01",
@@ -1521,7 +1521,7 @@
       "date": "2012-07-01",
       "aiae": 0.306379,
       "subsequent_10y_ann": 0.115916,
-      "implied_10y_forecast": 0.074765
+      "implied_10y_forecast": 0.074766
     },
     {
       "date": "2012-10-01",
@@ -1545,13 +1545,13 @@
       "date": "2013-07-01",
       "aiae": 0.337166,
       "subsequent_10y_ann": 0.105332,
-      "implied_10y_forecast": 0.055733
+      "implied_10y_forecast": 0.055734
     },
     {
       "date": "2013-10-01",
       "aiae": 0.350827,
       "subsequent_10y_ann": 0.090925,
-      "implied_10y_forecast": 0.047288
+      "implied_10y_forecast": 0.047289
     },
     {
       "date": "2014-01-01",
@@ -1581,7 +1581,7 @@
       "date": "2015-01-01",
       "aiae": 0.366765,
       "subsequent_10y_ann": 0.117155,
-      "implied_10y_forecast": 0.037435
+      "implied_10y_forecast": 0.037436
     },
     {
       "date": "2015-04-01",
@@ -1593,7 +1593,7 @@
       "date": "2015-07-01",
       "aiae": 0.341857,
       "subsequent_10y_ann": 0.116615,
-      "implied_10y_forecast": 0.052833
+      "implied_10y_forecast": 0.052834
     },
     {
       "date": "2015-10-01",
@@ -1605,7 +1605,7 @@
       "date": "2016-01-01",
       "aiae": 0.350558,
       "subsequent_10y_ann": 0.135911,
-      "implied_10y_forecast": 0.047454
+      "implied_10y_forecast": 0.047455
     },
     {
       "date": "2016-04-01",
@@ -1617,7 +1617,7 @@
       "date": "2016-07-01",
       "aiae": 0.355099,
       "subsequent_10y_ann": 0.131693,
-      "implied_10y_forecast": 0.044647
+      "implied_10y_forecast": 0.044648
     },
     {
       "date": "2016-10-01",
@@ -1628,8 +1628,8 @@
     {
       "date": "2017-01-01",
       "aiae": 0.364978,
-      "subsequent_10y_ann": 0.125016,
-      "implied_10y_forecast": 0.03854
+      "subsequent_10y_ann": 0.125087,
+      "implied_10y_forecast": 0.038541
     },
     {
       "date": "2017-04-01",
@@ -1647,7 +1647,7 @@
       "date": "2017-10-01",
       "aiae": 0.378621,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.030106
+      "implied_10y_forecast": 0.030107
     },
     {
       "date": "2018-01-01",
@@ -1665,13 +1665,13 @@
       "date": "2018-07-01",
       "aiae": 0.388199,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.024185
+      "implied_10y_forecast": 0.024186
     },
     {
       "date": "2018-10-01",
       "aiae": 0.349489,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.048115
+      "implied_10y_forecast": 0.048116
     },
     {
       "date": "2019-01-01",
@@ -1683,13 +1683,13 @@
       "date": "2019-04-01",
       "aiae": 0.379388,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.029632
+      "implied_10y_forecast": 0.029633
     },
     {
       "date": "2019-07-01",
       "aiae": 0.375874,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.031804
+      "implied_10y_forecast": 0.031805
     },
     {
       "date": "2019-10-01",
@@ -1701,7 +1701,7 @@
       "date": "2020-01-01",
       "aiae": 0.332614,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.058547
+      "implied_10y_forecast": 0.058548
     },
     {
       "date": "2020-04-01",
@@ -1719,7 +1719,7 @@
       "date": "2020-10-01",
       "aiae": 0.415463,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.007331
+      "implied_10y_forecast": 0.007332
     },
     {
       "date": "2021-01-01",
@@ -1731,25 +1731,25 @@
       "date": "2021-04-01",
       "aiae": 0.441569,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.008808
+      "implied_10y_forecast": -0.008807
     },
     {
       "date": "2021-07-01",
       "aiae": 0.438467,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.00689
+      "implied_10y_forecast": -0.006889
     },
     {
       "date": "2021-10-01",
       "aiae": 0.450594,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.014387
+      "implied_10y_forecast": -0.014386
     },
     {
       "date": "2022-01-01",
       "aiae": 0.43235,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.003109
+      "implied_10y_forecast": -0.003108
     },
     {
       "date": "2022-04-01",
@@ -1761,7 +1761,7 @@
       "date": "2022-07-01",
       "aiae": 0.370282,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.035261
+      "implied_10y_forecast": 0.035262
     },
     {
       "date": "2022-10-01",
@@ -1773,43 +1773,43 @@
       "date": "2023-01-01",
       "aiae": 0.393802,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.020721
+      "implied_10y_forecast": 0.020722
     },
     {
       "date": "2023-04-01",
       "aiae": 0.40801,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.011938
+      "implied_10y_forecast": 0.011939
     },
     {
       "date": "2023-07-01",
       "aiae": 0.394322,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.0204
+      "implied_10y_forecast": 0.020401
     },
     {
       "date": "2023-10-01",
       "aiae": 0.4144,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": 0.007988
+      "implied_10y_forecast": 0.007989
     },
     {
       "date": "2024-01-01",
       "aiae": 0.433651,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.003913
+      "implied_10y_forecast": -0.003912
     },
     {
       "date": "2024-04-01",
       "aiae": 0.437548,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.006322
+      "implied_10y_forecast": -0.006321
     },
     {
       "date": "2024-07-01",
       "aiae": 0.446503,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.011858
+      "implied_10y_forecast": -0.011857
     },
     {
       "date": "2024-10-01",
@@ -1821,7 +1821,7 @@
       "date": "2025-01-01",
       "aiae": 0.433112,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.00358
+      "implied_10y_forecast": -0.003579
     },
     {
       "date": "2025-04-01",
@@ -1833,25 +1833,25 @@
       "date": "2025-07-01",
       "aiae": 0.466388,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.024151
+      "implied_10y_forecast": -0.02415
     },
     {
       "date": "2025-10-01",
       "aiae": 0.468636,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.02554
+      "implied_10y_forecast": -0.025539
     },
     {
       "date": "2026-01-01",
       "aiae": 0.457674,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.018764
+      "implied_10y_forecast": -0.018763
     },
     {
       "date": "2026-04-01",
       "aiae": 0.49588,
       "subsequent_10y_ann": null,
-      "implied_10y_forecast": -0.042382
+      "implied_10y_forecast": -0.042381
     }
   ]
 }
