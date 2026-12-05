@@ -132,9 +132,9 @@ const FILES = {
   rules:          'data/sp500_rules.json?v=793f9d99d8',
   quotes:         'data/bofa_longest_pictures_quotes.json?v=ed54a89f69',
   aiae:           'data/aiae.json?v=b3a4bffc40',
-  breadth:        'data/sp500_breadth.json?v=85fd840dd1',
+  breadth:        'data/sp500_breadth.json?v=068bf8f233',
   buffett:        'data/buffett.json?v=d6c8e89765',
-  hindenburg:     'data/sp500_hindenburg.json?v=d77b8f506b',
+  hindenburg:     'data/sp500_hindenburg.json?v=d7692e30b7',
   intrayearDd:    'data/sp500_intrayear_dd.json?v=9cc70718f2',
   annualTr:       'data/sp500_annual_tr.json?v=202cbc3f40',
   cagrPaths:      'data/sp500_cagr_paths.json?v=4f5209121a',
@@ -154,23 +154,23 @@ const FILES = {
   ndxVxn:         'data/ndx_vxn.json?v=fa3304f57d',
   qqqDetails:     'data/qqq_return_details.json?v=15fcb3ef42',
   equalWeight:    'data/sp500_equal_weight.json?v=d39bc2fcb0',
-  ndxBreadth:     'data/ndx_breadth.json?v=b4a9ed19e9',
+  ndxBreadth:     'data/ndx_breadth.json?v=dcbff33d38',
   // Style ETF
-  styleEtf:       'data/style_etf.json?v=b3350e3ad3',
+  styleEtf:       'data/style_etf.json?v=306d4cc852',
   // ICI Flows（资金流）
-  iciFlows:       'data/ici_flows.json?v=c56158e9e5',
+  iciFlows:       'data/ici_flows.json?v=63785f2f2b',
   iciMmf:         'data/ici_mmf.json?v=cb97209a1e',
   iciActiveIndex: 'data/ici_active_index.json?v=21b5bb5d03',
-  ownership:      'data/ownership.json?v=cd6d132f11',
+  ownership:      'data/ownership.json?v=e483098716',
   // Fed hikes（加息×股指）
   fedHikes:       'data/fed_hikes.json?v=4b04fdfab9',
   // 大类资产长期涨幅
-  assetLadder:    'data/us_asset_ladder.json?v=6ac86db10c',
+  assetLadder:    'data/us_asset_ladder.json?v=71a2ed77a6',
   // 市场情绪四件套
-  cnnFg:          'data/cnn_fear_greed.json?v=dcc2f9c635',
-  aaii:           'data/aaii_sentiment.json?v=5c64201ffc',
-  naaim:          'data/naaim_exposure.json?v=054ab6de4a',
-  misery:         'data/us_misery_index.json?v=10c103b8cd',
+  cnnFg:          'data/cnn_fear_greed.json?v=1b7645ae90',
+  aaii:           'data/aaii_sentiment.json?v=6ca7672a6d',
+  naaim:          'data/naaim_exposure.json?v=6de7bc389e',
+  misery:         'data/us_misery_index.json?v=547415bf5e',
   // Chronicle
   chronicleYears: 'data/chronicle/years.json?v=37fa00aa3d',
 };
