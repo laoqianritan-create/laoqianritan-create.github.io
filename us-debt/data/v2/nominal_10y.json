@@ -2,11 +2,11 @@
   "series_id": "DGS10",
   "friendly": "nominal_10y",
   "source": "FRED",
-  "fetched": "2026-12-04",
-  "count": 16214,
+  "fetched": "2026-12-05",
+  "count": 16215,
   "latest": {
-    "date": "2026-12-02",
-    "value": 5.07
+    "date": "2026-12-03",
+    "value": 5.08
   },
   "data": [
     {
@@ -64864,6 +64864,10 @@
     {
       "date": "2026-12-02",
       "value": 5.07
+    },
+    {
+      "date": "2026-12-03",
+      "value": 5.08
     }
   ]
 }
