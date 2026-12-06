@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 09:38:24",
+  "generated_at": "2026-12-06 22:08:22",
   "today": "2026-12-06",
   "overall": "warn",
   "stale_count": 2,
@@ -147,23 +147,23 @@
       "file": "ici_flows.json",
       "label": "ICI fund flows (weekly + monthly)",
       "updated": "2026-11-24",
-      "days_old": 11,
+      "days_old": 12,
       "status": "fresh",
       "ici_details": {
         "last_fetch_failure": null,
-        "as_of": "2026-12-05",
+        "as_of": "2026-12-06",
         "timezone": "America/Los_Angeles",
         "series": {
           "weekly": {
             "end": "2026-11-24",
-            "age_days": 11,
+            "age_days": 12,
             "max_age_days": 21,
             "last_successful_fetch": "2026-12-05T02:11:56+00:00",
             "status": "OK"
           },
           "monthly": {
             "end": "2026-10-31",
-            "age_days": 35,
+            "age_days": 36,
             "max_age_days": 90,
             "last_successful_fetch": "2026-12-05T02:11:56+00:00",
             "status": "OK"
@@ -171,7 +171,7 @@
         },
         "last_successful_fetch": "2026-12-05T02:11:56+00:00",
         "source_release_date": null,
-        "fetch_age_days": 1,
+        "fetch_age_days": 2,
         "status": "OK",
         "problems": []
       },

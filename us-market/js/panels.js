@@ -140,7 +140,7 @@ const FILES = {
   cagrPaths:      'data/sp500_cagr_paths.json?v=4f5209121a',
   // Cross / NDX
   nasdaqComp:     'data/nasdaq_composite.json?v=9201481066',
-  nasdaq100:      'data/nasdaq100_panels.json?v=9057c796d0',
+  nasdaq100:      'data/nasdaq100_panels.json?v=514998ae60',
   dowCentury:     'data/dow_jones_century.json?v=84b0108f34',
   ndxAnnualLong:  'data/ndx_annual_returns_long.json?v=cb4132fe84',
   ndxAnnualTr:    'data/ndx_annual_tr.json?v=ba0d71cd15',
