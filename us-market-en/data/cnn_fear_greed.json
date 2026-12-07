@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T09:45:36+08:00",
-  "latest_date": "2026-12-04",
+  "updated": "2026-12-07T21:50:46+08:00",
+  "latest_date": "2026-12-07",
   "caliber": "CNN Fear & Greed Index, official methodology: seven equal-weighted z-scored components mapped linearly to 0—100. 0—24 Extreme Fear / 25—44 Fear / 45—55 Neutral / 56—75 Greed / 76—100 Extreme Greed. Daily; the data date is updated after the US close. History starts 2011-01-03; before 2021-02-01 CNN used the legacy methodology (integer scores, old weights), so comparisons across that date should note the regime change — after it, the current seven-component equal-weighted method applies.",
   "source": {
     "name": "CNN Business · Fear and Greed Index",
@@ -10,29 +10,29 @@
   },
   "coverage": {
     "start": "2011-01-03",
-    "end": "2026-12-04",
-    "days": 4005,
+    "end": "2026-12-07",
+    "days": 4006,
     "caliber_break": "2021-02-01",
     "pre_break_days": 2536,
-    "post_break_days": 1469,
+    "post_break_days": 1470,
     "archive_rows": 3983,
     "prior_local_rows": 4005,
-    "official_window": 250,
+    "official_window": 251,
     "gapfilled": 0
   },
   "current": {
-    "score": 39.83,
+    "score": 39.51,
     "rating": "Fear",
-    "timestamp": "2026-12-04T23:59:54+00:00"
+    "timestamp": "2026-12-07T13:34:16+00:00"
   },
   "compare": {
-    "previous_close": 47.11,
-    "previous_1_week": 29.46,
-    "previous_1_month": 34.17,
-    "previous_1_year": 36.03
+    "previous_close": 39.83,
+    "previous_1_week": 30.03,
+    "previous_1_month": 24.35,
+    "previous_1_year": 38.14
   },
-  "percentile": 33.8,
-  "percentile_scope": "4005 trading days since 2011-01-03",
+  "percentile": 33.5,
+  "percentile_scope": "4006 trading days since 2011-01-03",
   "history": [
     {
       "date": "2011-01-03",
@@ -20078,7 +20078,12 @@
     },
     {
       "date": "2026-12-04",
-      "score": 39.83,
+      "score": 39.51,
+      "rating": "Fear"
+    },
+    {
+      "date": "2026-12-07",
+      "score": 39.51,
       "rating": "Fear"
     }
   ],
@@ -23110,7 +23115,7 @@
       "key": "put_call_options",
       "short": "Put/call ratio",
       "name": "Put/call volume ratio",
-      "score": 50.2,
+      "score": 48.2,
       "rating": "Neutral",
       "history": [
         {
@@ -24108,6 +24113,10 @@
         {
           "date": "2026-12-04",
           "raw": 0.77
+        },
+        {
+          "date": "2026-12-07",
+          "raw": 0.78
         }
       ]
     },
@@ -25113,6 +25122,10 @@
         {
           "date": "2026-12-04",
           "raw": 21.67
+        },
+        {
+          "date": "2026-12-07",
+          "raw": 22.78
         }
       ]
     },
