@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "ticker": "QQQ",
   "note": "QQQ price / total return from yfinance; buyback yield aggregated from the top-25 constituents' annual yfinance cash-flow data, value-weighted.",
   "buybackCoverage": "6 years of buyback data (yfinance annual cashflow only goes back 4 years)",
@@ -155,7 +155,7 @@
       "year": 2021,
       "priceReturn": 26.81,
       "dividendReturn": 0.61,
-      "buybackYield": 0.18,
+      "buybackYield": 0.19,
       "totalReturn": 27.42
     },
     {
@@ -190,7 +190,7 @@
       "year": 2026,
       "priceReturn": 6.53,
       "dividendReturn": 0.36,
-      "buybackYield": 1.01,
+      "buybackYield": 1.02,
       "totalReturn": 6.89
     }
   ],
@@ -200,7 +200,7 @@
     "years": 27,
     "avgPriceReturn": 11.51,
     "avgDividendReturn": 0.75,
-    "avgBuybackYield": 0.78,
+    "avgBuybackYield": 0.79,
     "avgTotalReturn": 12.26,
     "positiveTotalYears": 21,
     "bestYear": {
