@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "ticker": "^IXIC",
   "start": {
     "date": "1971-02-05",
     "value": 100.0
   },
   "latest": {
-    "date": "2026-12-04",
-    "value": 24186.78
+    "date": "2026-12-07",
+    "value": 23826.04
   },
-  "cagr": 10.33,
+  "cagr": 10.3,
   "scale": "logarithmic",
   "source": "yfinance ^IXIC daily (replaces the earlier Macrotrends monthly series)",
   "series": [
@@ -56316,6 +56316,10 @@
     {
       "date": "2026-12-04",
       "value": 24186.78
+    },
+    {
+      "date": "2026-12-07",
+      "value": 23826.04
     }
   ]
 }
