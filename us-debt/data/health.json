@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:27:04Z",
+  "updated": "2026-12-08T02:31:10Z",
   "sources": [
     {
       "name": "debt-total",
@@ -8,9 +8,9 @@
       "panels": [
         "panel-debt-total"
       ],
-      "latest_data": "2026-12-03",
-      "elapsed_sec": 3.7,
-      "started_at": "2026-12-07T02:03:29Z",
+      "latest_data": "2026-12-04",
+      "elapsed_sec": 3.4,
+      "started_at": "2026-12-08T02:14:06Z",
       "error": null
     },
     {
@@ -20,9 +20,9 @@
       "panels": [
         "panel-global-debt"
       ],
-      "latest_data": "2026-12-03",
-      "elapsed_sec": 6.4,
-      "started_at": "2026-12-07T02:03:33Z",
+      "latest_data": "2026-12-04",
+      "elapsed_sec": 6.5,
+      "started_at": "2026-12-08T02:14:10Z",
       "error": null
     },
     {
@@ -32,9 +32,9 @@
       "panels": [
         "panel-auction"
       ],
-      "latest_data": "2026-11-30",
-      "elapsed_sec": 20.8,
-      "started_at": "2026-12-07T02:03:40Z",
+      "latest_data": "2026-12-07",
+      "elapsed_sec": 22.6,
+      "started_at": "2026-12-08T02:14:16Z",
       "error": null
     },
     {
@@ -45,8 +45,8 @@
         "panel-rate-by-type"
       ],
       "latest_data": "2026-11-01",
-      "elapsed_sec": 2.9,
-      "started_at": "2026-12-07T02:04:00Z",
+      "elapsed_sec": 3.0,
+      "started_at": "2026-12-08T02:14:39Z",
       "error": null
     },
     {
@@ -56,9 +56,9 @@
       "panels": [
         "panel-yield-curve"
       ],
-      "latest_data": "2026-12-03",
-      "elapsed_sec": 24.9,
-      "started_at": "2026-12-07T02:04:03Z",
+      "latest_data": "2026-12-04",
+      "elapsed_sec": 29.0,
+      "started_at": "2026-12-08T02:14:42Z",
       "error": null
     },
     {
@@ -73,8 +73,8 @@
         "panel-debt-gdp"
       ],
       "latest_data": "2026-09-30",
-      "elapsed_sec": 8.3,
-      "started_at": "2026-12-07T02:04:28Z",
+      "elapsed_sec": 8.0,
+      "started_at": "2026-12-08T02:15:11Z",
       "error": null
     },
     {
@@ -85,8 +85,8 @@
         "panel-holders-foreign"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 22.9,
-      "started_at": "2026-12-07T02:04:36Z",
+      "elapsed_sec": 24.2,
+      "started_at": "2026-12-08T02:15:19Z",
       "error": null
     },
     {
@@ -97,8 +97,8 @@
         "panel-mandatory"
       ],
       "latest_data": "2026-01-01",
-      "elapsed_sec": 3.1,
-      "started_at": "2026-12-07T02:04:59Z",
+      "elapsed_sec": 3.0,
+      "started_at": "2026-12-08T02:15:43Z",
       "error": null
     },
     {
@@ -109,8 +109,8 @@
         "panel-reserve-currency"
       ],
       "latest_data": "2026-06-01",
-      "elapsed_sec": 12.1,
-      "started_at": "2026-12-07T02:05:03Z",
+      "elapsed_sec": 53.7,
+      "started_at": "2026-12-08T02:15:46Z",
       "error": null
     },
     {
@@ -123,8 +123,8 @@
         "panel-sankey"
       ],
       "latest_data": "2026-01-01",
-      "elapsed_sec": 65.1,
-      "started_at": "2026-12-07T02:05:15Z",
+      "elapsed_sec": 78.5,
+      "started_at": "2026-12-08T02:16:40Z",
       "error": null
     },
     {
@@ -135,8 +135,8 @@
         "panel-gold-reserves"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 9.1,
-      "started_at": "2026-12-07T02:06:20Z",
+      "elapsed_sec": 8.1,
+      "started_at": "2026-12-08T02:17:58Z",
       "error": null
     },
     {
@@ -149,8 +149,8 @@
         "panel-maturity-schedule"
       ],
       "latest_data": "2026-11-30",
-      "elapsed_sec": 8.9,
-      "started_at": "2026-12-07T02:06:29Z",
+      "elapsed_sec": 10.3,
+      "started_at": "2026-12-08T02:18:06Z",
       "error": null
     },
     {
@@ -162,7 +162,7 @@
       ],
       "latest_data": "2026-06-01",
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-07T02:06:38Z",
+      "started_at": "2026-12-08T02:18:17Z",
       "error": null
     },
     {
@@ -174,8 +174,8 @@
         "P29-P37"
       ],
       "latest_data": null,
-      "elapsed_sec": 22.6,
-      "started_at": "2026-12-07T02:06:38Z",
+      "elapsed_sec": 22.3,
+      "started_at": "2026-12-08T02:18:17Z",
       "error": null
     },
     {
@@ -186,8 +186,8 @@
         "lab-bills-coupons"
       ],
       "latest_data": "2026-09-30",
-      "elapsed_sec": 392.7,
-      "started_at": "2026-12-07T02:07:00Z",
+      "elapsed_sec": 422.2,
+      "started_at": "2026-12-08T02:18:39Z",
       "error": null
     },
     {
@@ -197,9 +197,9 @@
       "panels": [
         "lab-g7-yields"
       ],
-      "latest_data": "2026-12-03",
-      "elapsed_sec": 293.5,
-      "started_at": "2026-12-07T02:13:33Z",
+      "latest_data": "2026-12-04",
+      "elapsed_sec": 280.6,
+      "started_at": "2026-12-08T02:25:41Z",
       "error": null
     },
     {
@@ -210,8 +210,8 @@
         "panel-treasury-issuance"
       ],
       "latest_data": "2026-10-01",
-      "elapsed_sec": 28.6,
-      "started_at": "2026-12-07T02:18:27Z",
+      "elapsed_sec": 32.7,
+      "started_at": "2026-12-08T02:30:22Z",
       "error": null
     },
     {
@@ -222,9 +222,9 @@
         "panel-us10y-price-return",
         "panel-us30y-price-return"
       ],
-      "latest_data": "2026-12-03",
-      "elapsed_sec": 3.7,
-      "started_at": "2026-12-07T02:18:55Z",
+      "latest_data": "2026-12-04",
+      "elapsed_sec": 4.1,
+      "started_at": "2026-12-08T02:30:55Z",
       "error": null
     },
     {
@@ -234,9 +234,9 @@
       "panels": [
         "fed-*"
       ],
-      "latest_data": "2026-12-07",
-      "elapsed_sec": 9.6,
-      "started_at": "2026-12-07T02:18:59Z",
+      "latest_data": "2026-12-08",
+      "elapsed_sec": 11.1,
+      "started_at": "2026-12-08T02:30:59Z",
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-07T02:19:09Z",
+      "started_at": "2026-12-08T02:31:10Z",
       "error": null
     },
     {
@@ -256,7 +256,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-07T02:19:09Z",
+      "started_at": "2026-12-08T02:31:10Z",
       "error": null
     },
     {
@@ -271,18 +271,18 @@
     },
     {
       "name": "duckdb-archive",
-      "ok": true,
+      "ok": false,
       "critical": false,
       "panels": [],
       "latest_data": null,
-      "elapsed_sec": 475.4,
-      "started_at": "2026-12-07T02:19:09Z",
-      "error": null
+      "elapsed_sec": 0.1,
+      "started_at": "2026-12-08T02:31:10Z",
+      "error": "exit 1"
     }
   ],
   "summary": {
-    "ok": 23,
-    "fail": 0,
+    "ok": 22,
+    "fail": 1,
     "total": 23
   }
 }
