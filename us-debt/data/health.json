@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:31:10Z",
+  "updated": "2026-12-08T02:36:02Z",
   "sources": [
     {
       "name": "debt-total",
@@ -9,8 +9,8 @@
         "panel-debt-total"
       ],
       "latest_data": "2026-12-04",
-      "elapsed_sec": 3.4,
-      "started_at": "2026-12-08T02:14:06Z",
+      "elapsed_sec": 220.2,
+      "started_at": "2026-12-08T02:07:01Z",
       "error": null
     },
     {
@@ -21,8 +21,8 @@
         "panel-global-debt"
       ],
       "latest_data": "2026-12-04",
-      "elapsed_sec": 6.5,
-      "started_at": "2026-12-08T02:14:10Z",
+      "elapsed_sec": 6.6,
+      "started_at": "2026-12-08T02:10:41Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
         "panel-auction"
       ],
       "latest_data": "2026-12-07",
-      "elapsed_sec": 22.6,
-      "started_at": "2026-12-08T02:14:16Z",
+      "elapsed_sec": 21.5,
+      "started_at": "2026-12-08T02:10:47Z",
       "error": null
     },
     {
@@ -45,8 +45,8 @@
         "panel-rate-by-type"
       ],
       "latest_data": "2026-11-01",
-      "elapsed_sec": 3.0,
-      "started_at": "2026-12-08T02:14:39Z",
+      "elapsed_sec": 3.4,
+      "started_at": "2026-12-08T02:11:09Z",
       "error": null
     },
     {
@@ -57,8 +57,8 @@
         "panel-yield-curve"
       ],
       "latest_data": "2026-12-04",
-      "elapsed_sec": 29.0,
-      "started_at": "2026-12-08T02:14:42Z",
+      "elapsed_sec": 26.0,
+      "started_at": "2026-12-08T02:11:12Z",
       "error": null
     },
     {
@@ -73,8 +73,8 @@
         "panel-debt-gdp"
       ],
       "latest_data": "2026-09-30",
-      "elapsed_sec": 8.0,
-      "started_at": "2026-12-08T02:15:11Z",
+      "elapsed_sec": 8.6,
+      "started_at": "2026-12-08T02:11:38Z",
       "error": null
     },
     {
@@ -85,8 +85,8 @@
         "panel-holders-foreign"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 24.2,
-      "started_at": "2026-12-08T02:15:19Z",
+      "elapsed_sec": 23.9,
+      "started_at": "2026-12-08T02:11:47Z",
       "error": null
     },
     {
@@ -97,8 +97,8 @@
         "panel-mandatory"
       ],
       "latest_data": "2026-01-01",
-      "elapsed_sec": 3.0,
-      "started_at": "2026-12-08T02:15:43Z",
+      "elapsed_sec": 3.2,
+      "started_at": "2026-12-08T02:12:11Z",
       "error": null
     },
     {
@@ -109,8 +109,8 @@
         "panel-reserve-currency"
       ],
       "latest_data": "2026-06-01",
-      "elapsed_sec": 53.7,
-      "started_at": "2026-12-08T02:15:46Z",
+      "elapsed_sec": 7.2,
+      "started_at": "2026-12-08T02:12:14Z",
       "error": null
     },
     {
@@ -123,8 +123,8 @@
         "panel-sankey"
       ],
       "latest_data": "2026-01-01",
-      "elapsed_sec": 78.5,
-      "started_at": "2026-12-08T02:16:40Z",
+      "elapsed_sec": 69.2,
+      "started_at": "2026-12-08T02:12:21Z",
       "error": null
     },
     {
@@ -135,8 +135,8 @@
         "panel-gold-reserves"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 8.1,
-      "started_at": "2026-12-08T02:17:58Z",
+      "elapsed_sec": 33.3,
+      "started_at": "2026-12-08T02:13:30Z",
       "error": null
     },
     {
@@ -149,8 +149,8 @@
         "panel-maturity-schedule"
       ],
       "latest_data": "2026-11-30",
-      "elapsed_sec": 10.3,
-      "started_at": "2026-12-08T02:18:06Z",
+      "elapsed_sec": 10.0,
+      "started_at": "2026-12-08T02:14:04Z",
       "error": null
     },
     {
@@ -162,7 +162,7 @@
       ],
       "latest_data": "2026-06-01",
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-08T02:18:17Z",
+      "started_at": "2026-12-08T02:14:14Z",
       "error": null
     },
     {
@@ -174,8 +174,8 @@
         "P29-P37"
       ],
       "latest_data": null,
-      "elapsed_sec": 22.3,
-      "started_at": "2026-12-08T02:18:17Z",
+      "elapsed_sec": 22.4,
+      "started_at": "2026-12-08T02:14:14Z",
       "error": null
     },
     {
@@ -186,8 +186,8 @@
         "lab-bills-coupons"
       ],
       "latest_data": "2026-09-30",
-      "elapsed_sec": 422.2,
-      "started_at": "2026-12-08T02:18:39Z",
+      "elapsed_sec": 437.7,
+      "started_at": "2026-12-08T02:14:36Z",
       "error": null
     },
     {
@@ -198,8 +198,8 @@
         "lab-g7-yields"
       ],
       "latest_data": "2026-12-04",
-      "elapsed_sec": 280.6,
-      "started_at": "2026-12-08T02:25:41Z",
+      "elapsed_sec": 277.8,
+      "started_at": "2026-12-08T02:21:54Z",
       "error": null
     },
     {
@@ -210,8 +210,8 @@
         "panel-treasury-issuance"
       ],
       "latest_data": "2026-10-01",
-      "elapsed_sec": 32.7,
-      "started_at": "2026-12-08T02:30:22Z",
+      "elapsed_sec": 29.7,
+      "started_at": "2026-12-08T02:26:32Z",
       "error": null
     },
     {
@@ -223,8 +223,8 @@
         "panel-us30y-price-return"
       ],
       "latest_data": "2026-12-04",
-      "elapsed_sec": 4.1,
-      "started_at": "2026-12-08T02:30:55Z",
+      "elapsed_sec": 3.4,
+      "started_at": "2026-12-08T02:27:01Z",
       "error": null
     },
     {
@@ -235,8 +235,8 @@
         "fed-*"
       ],
       "latest_data": "2026-12-08",
-      "elapsed_sec": 11.1,
-      "started_at": "2026-12-08T02:30:59Z",
+      "elapsed_sec": 9.8,
+      "started_at": "2026-12-08T02:27:05Z",
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-08T02:31:10Z",
+      "started_at": "2026-12-08T02:27:15Z",
       "error": null
     },
     {
@@ -256,7 +256,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-08T02:31:10Z",
+      "started_at": "2026-12-08T02:27:15Z",
       "error": null
     },
     {
@@ -271,18 +271,18 @@
     },
     {
       "name": "duckdb-archive",
-      "ok": false,
+      "ok": true,
       "critical": false,
       "panels": [],
       "latest_data": null,
-      "elapsed_sec": 0.1,
-      "started_at": "2026-12-08T02:31:10Z",
-      "error": "exit 1"
+      "elapsed_sec": 527.3,
+      "started_at": "2026-12-08T02:27:15Z",
+      "error": null
     }
   ],
   "summary": {
-    "ok": 22,
-    "fail": 1,
+    "ok": 23,
+    "fail": 0,
     "total": 23
   }
 }
