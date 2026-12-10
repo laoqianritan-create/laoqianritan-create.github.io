@@ -27,7 +27,7 @@ import { fetchJSON } from './utils.js?v=5db286216f';
   const PAD_Y = 12;
 
   Promise.all([
-    fetchJSON('data/sp500_century.json?v=c2dab38b31').catch(() => null),
+    fetchJSON('data/sp500_century.json?v=4100aae8e7').catch(() => null),
     fetchJSON('data/sp500_pe.json?v=1001ace78d').catch(() => null),
   ])
     .then(([centuryPayload, pePayload]) => {

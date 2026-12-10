@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:45:50",
+  "updated": "2026-12-10T01:49:04",
   "base_date": "1995-01-28",
   "latest_date": "2026-09-28",
   "anchor_date": "2026-07-28",
@@ -7,10 +7,10 @@
     "housing": "2026-09",
     "sp500": "2026-11",
     "ndx": "2026-11",
-    "gold": "2026-10",
+    "gold": "2026-11",
     "t10y": "2026-11"
   },
-  "gold_mode": "fallback-gcf",
+  "gold_mode": "macrotrends",
   "latest": {
     "housing": {
       "date": "2026-09",
@@ -37,7 +37,7 @@
       "gain_pct": 339.4
     }
   },
-  "caliber": "Methodology and cross-check anchors. All six legs are cumulative multiples with 1995-01 = 1 (log scale); the endpoint month is the latest common month across the six legs, set by the housing leg (FRED CSUSHPINSA), which lags about three months. Housing = FRED CSUSHPINSA (seasonally adjusted, monthly); S&P 500 / Nasdaq 100 = local month-end closes (price index, dividends excluded); gold = fallback-gcf; 10Y Treasury = 10-year zero-coupon price approximated as 100/(1+r)^10 from the DGS10 month-end yield (no free total-return series back to 1995, dividends excluded); nominal GDP = FRED nominal GDP (quarterly, annualized, forward-filled to month). Recession bands = local us_recessions.json (NBER / FRED USREC).",
+  "caliber": "Methodology and cross-check anchors. All six legs are cumulative multiples with 1995-01 = 1 (log scale); the endpoint month is the latest common month across the six legs, set by the housing leg (FRED CSUSHPINSA), which lags about three months. Housing = FRED CSUSHPINSA (seasonally adjusted, monthly); S&P 500 / Nasdaq 100 = local month-end closes (price index, dividends excluded); gold = macrotrends; 10Y Treasury = 10-year zero-coupon price approximated as 100/(1+r)^10 from the DGS10 month-end yield (no free total-return series back to 1995, dividends excluded); nominal GDP = FRED nominal GDP (quarterly, annualized, forward-filled to month). Recession bands = local us_recessions.json (NBER / FRED USREC).",
   "source": {
     "housing": {
       "name": "FRED CSUSHPINSA (Case-Shiller National, seasonally adjusted, monthly)",
@@ -52,8 +52,8 @@
       "file": "ndx_price.json"
     },
     "gold": {
-      "name": "已入库 Macrotrends 历史 + COMEX 黄金期货 GC=F 月末收盘（拼接校准）",
-      "url": "https://finance.yahoo.com/quote/GC=F"
+      "name": "Macrotrends nominal gold price (1333, monthly)",
+      "url": "https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart"
     },
     "t10y": {
       "name": "FRED DGS10 (10-year Treasury yield, month-end) → zero-coupon price approximation",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "ICI Combined Estimated Long-Term Mutual Fund Flows and ETF Net Issuance",
   "source_url": "https://www.ici.org/research/statistics/etfs/weekly-combined-estimated-etf-and-longterm-flows",
   "xls_url": "https://www.ici.org/combined_flows_data_2026.xls",
@@ -573,14 +573,14 @@
     },
     {
       "date": "2026-11-04",
-      "total": 17153.0,
-      "equity": 17432.0,
+      "total": 17060.0,
+      "equity": 17430.0,
       "equity_domestic": 11914.0,
-      "equity_world": 5518.0,
-      "hybrid": -2762.0,
-      "bond": 2353.0,
-      "bond_taxable": 2456.0,
-      "bond_municipal": -104.0,
+      "equity_world": 5517.0,
+      "hybrid": -2763.0,
+      "bond": 2262.0,
+      "bond_taxable": 2367.0,
+      "bond_municipal": -105.0,
       "commodity": 130.0
     },
     {
@@ -597,39 +597,51 @@
     },
     {
       "date": "2026-11-18",
-      "total": 48025.0,
-      "equity": 56105.0,
-      "equity_domestic": 38241.0,
+      "total": 47749.0,
+      "equity": 55869.0,
+      "equity_domestic": 38005.0,
       "equity_world": 17864.0,
-      "hybrid": -3254.0,
-      "bond": -5115.0,
-      "bond_taxable": -4676.0,
+      "hybrid": -3290.0,
+      "bond": -5118.0,
+      "bond_taxable": -4679.0,
       "bond_municipal": -439.0,
       "commodity": 289.0
     },
     {
       "date": "2026-11-24",
-      "total": -20647.0,
-      "equity": -8633.0,
-      "equity_domestic": -775.0,
-      "equity_world": -7858.0,
+      "total": -20515.0,
+      "equity": -8498.0,
+      "equity_domestic": -639.0,
+      "equity_world": -7859.0,
       "hybrid": -4714.0,
-      "bond": -4219.0,
-      "bond_taxable": -5245.0,
-      "bond_municipal": 1026.0,
+      "bond": -4223.0,
+      "bond_taxable": -5247.0,
+      "bond_municipal": 1024.0,
       "commodity": -3080.0
+    },
+    {
+      "date": "2026-12-02",
+      "total": -4015.0,
+      "equity": 9604.0,
+      "equity_domestic": 7001.0,
+      "equity_world": 2604.0,
+      "hybrid": -3465.0,
+      "bond": -10230.0,
+      "bond_taxable": -7233.0,
+      "bond_municipal": -2996.0,
+      "commodity": 75.0
     }
   ],
-  "latest_date": "2026-11-24",
-  "latest_week_ended": "2026-11-24",
+  "latest_date": "2026-12-02",
+  "latest_week_ended": "2026-12-02",
   "latest_month": "2026-10-31",
-  "last_successful_fetch": "2026-12-09T01:45:52+00:00",
+  "last_successful_fetch": "2026-12-10T01:49:06+00:00",
   "source_release_date": null,
   "weekly_source_url": "https://www.ici.org/combined_flows_data_2026.xls",
   "fetch_method": "curl_cffi-chrome",
   "caliber": "Combined long-term mutual fund net new cash flow plus ETF net issuance; Domestic = primarily US company stocks; World includes global, international and regional funds. Weekly dates are week ended (normally Wednesday; holiday weeks may shift ±1 day), not publication dates. Weekly estimates may be revised; monthly actuals are collected separately. Positive = inflow, negative = outflow.",
   "series_fetched_at": {
-    "weekly": "2026-12-09T01:45:52+00:00",
-    "monthly": "2026-12-09T01:45:52+00:00"
+    "weekly": "2026-12-10T01:49:06+00:00",
+    "monthly": "2026-12-10T01:49:06+00:00"
   }
 }
