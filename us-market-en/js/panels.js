@@ -125,7 +125,7 @@ const FILES = {
   recession:      'data/us_recessions.json?v=ae3491df69',
   century:        'data/sp500_century.json?v=4100aae8e7',
   annualReturns:  'data/sp500_annual_returns_long.json?v=e37e8e76b8',
-  returnDetails:  'data/sp500_return_details.json?v=445b6195b2',
+  returnDetails:  'data/sp500_return_details.json?v=c65bf5dcbd',
   m7:             'data/m7_index.json?v=ac67f94251',
   sectors:        'data/sp500_sectors.json?v=9ef6b114a4',
   changes:        'data/sp500_changes.json?v=21ca5df510',
@@ -140,7 +140,7 @@ const FILES = {
   cagrPaths:      'data/sp500_cagr_paths.json?v=5ede37b7c2',
   // Cross / NDX
   nasdaqComp:     'data/nasdaq_composite.json?v=4a08d87146',
-  nasdaq100:      'data/nasdaq100_panels.json?v=3669f67d7d',
+  nasdaq100:      'data/nasdaq100_panels.json?v=262accc5d0',
   dowCentury:     'data/dow_jones_century.json?v=18dbe91676',
   ndxAnnualLong:  'data/ndx_annual_returns_long.json?v=3de3caeebc',
   ndxAnnualTr:    'data/ndx_annual_tr.json?v=1558452815',
@@ -152,7 +152,7 @@ const FILES = {
   ndxRolling5y:   'data/ndx_rolling5y.json?v=85102c8d43',
   ndxIntrayearDd: 'data/ndx_intrayear_dd.json?v=970ad2f847',
   ndxVxn:         'data/ndx_vxn.json?v=079aad9e15',
-  qqqDetails:     'data/qqq_return_details.json?v=7ce7f348f7',
+  qqqDetails:     'data/qqq_return_details.json?v=401d54ecc5',
   equalWeight:    'data/sp500_equal_weight.json?v=4d36e9f287',
   ndxBreadth:     'data/ndx_breadth.json?v=6d950776bd',
   // Style ETF
