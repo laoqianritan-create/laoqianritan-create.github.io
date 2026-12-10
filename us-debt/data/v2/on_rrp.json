@@ -2,11 +2,11 @@
   "series_id": "RRPONTSYD",
   "friendly": "on_rrp",
   "source": "FRED",
-  "fetched": "2026-12-09",
-  "count": 3383,
+  "fetched": "2026-12-10",
+  "count": 3384,
   "latest": {
-    "date": "2026-12-08",
-    "value": 0.481
+    "date": "2026-12-09",
+    "value": 0.281
   },
   "data": [
     {
@@ -13540,6 +13540,10 @@
     {
       "date": "2026-12-08",
       "value": 0.481
+    },
+    {
+      "date": "2026-12-09",
+      "value": 0.281
     }
   ]
 }

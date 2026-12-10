@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:19:41Z",
+  "updated": "2026-12-10T02:00:55Z",
   "source": "FRED OECD Long-Term Interest Rates · IRLTLT01* monthly series + DGS10 daily (US)；中债国债到期收益率:10年（月均，akshare/中国债券信息网）",
   "source_url": "https://fred.stlouisfed.org/release?rid=205",
   "frequency": "monthly_plus_us_daily",
@@ -69176,10 +69176,14 @@
     {
       "date": "2026-12-07",
       "value": 5.01
+    },
+    {
+      "date": "2026-12-08",
+      "value": 5.01
     }
   ],
   "us_daily_latest": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "value": 5.01
   },
   "latest": {

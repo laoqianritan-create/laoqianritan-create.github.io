@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:30:20Z",
+  "updated": "2026-12-10T02:12:08Z",
   "sources": [
     {
       "name": "debt-total",
@@ -8,9 +8,9 @@
       "panels": [
         "panel-debt-total"
       ],
-      "latest_data": "2026-12-07",
-      "elapsed_sec": 3.6,
-      "started_at": "2026-12-09T02:03:47Z",
+      "latest_data": "2026-12-08",
+      "elapsed_sec": 4.0,
+      "started_at": "2026-12-10T01:40:05Z",
       "error": null
     },
     {
@@ -20,9 +20,9 @@
       "panels": [
         "panel-global-debt"
       ],
-      "latest_data": "2026-12-07",
-      "elapsed_sec": 6.3,
-      "started_at": "2026-12-09T02:03:51Z",
+      "latest_data": "2026-12-08",
+      "elapsed_sec": 7.4,
+      "started_at": "2026-12-10T01:40:09Z",
       "error": null
     },
     {
@@ -34,7 +34,7 @@
       ],
       "latest_data": "2026-12-07",
       "elapsed_sec": 22.6,
-      "started_at": "2026-12-09T02:03:57Z",
+      "started_at": "2026-12-10T01:40:16Z",
       "error": null
     },
     {
@@ -45,8 +45,8 @@
         "panel-rate-by-type"
       ],
       "latest_data": "2026-11-01",
-      "elapsed_sec": 3.1,
-      "started_at": "2026-12-09T02:04:20Z",
+      "elapsed_sec": 3.3,
+      "started_at": "2026-12-10T01:40:39Z",
       "error": null
     },
     {
@@ -56,9 +56,9 @@
       "panels": [
         "panel-yield-curve"
       ],
-      "latest_data": "2026-12-07",
-      "elapsed_sec": 25.1,
-      "started_at": "2026-12-09T02:04:23Z",
+      "latest_data": "2026-12-08",
+      "elapsed_sec": 26.5,
+      "started_at": "2026-12-10T01:40:42Z",
       "error": null
     },
     {
@@ -73,8 +73,8 @@
         "panel-debt-gdp"
       ],
       "latest_data": "2026-09-30",
-      "elapsed_sec": 7.4,
-      "started_at": "2026-12-09T02:04:48Z",
+      "elapsed_sec": 8.8,
+      "started_at": "2026-12-10T01:41:09Z",
       "error": null
     },
     {
@@ -85,8 +85,8 @@
         "panel-holders-foreign"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 22.1,
-      "started_at": "2026-12-09T02:04:55Z",
+      "elapsed_sec": 23.7,
+      "started_at": "2026-12-10T01:41:17Z",
       "error": null
     },
     {
@@ -97,8 +97,8 @@
         "panel-mandatory"
       ],
       "latest_data": "2026-01-01",
-      "elapsed_sec": 3.2,
-      "started_at": "2026-12-09T02:05:17Z",
+      "elapsed_sec": 3.6,
+      "started_at": "2026-12-10T01:41:41Z",
       "error": null
     },
     {
@@ -109,8 +109,8 @@
         "panel-reserve-currency"
       ],
       "latest_data": "2026-06-01",
-      "elapsed_sec": 6.9,
-      "started_at": "2026-12-09T02:05:21Z",
+      "elapsed_sec": 123.4,
+      "started_at": "2026-12-10T01:41:45Z",
       "error": null
     },
     {
@@ -123,8 +123,8 @@
         "panel-sankey"
       ],
       "latest_data": "2026-01-01",
-      "elapsed_sec": 66.8,
-      "started_at": "2026-12-09T02:05:28Z",
+      "elapsed_sec": 74.1,
+      "started_at": "2026-12-10T01:43:48Z",
       "error": null
     },
     {
@@ -135,8 +135,8 @@
         "panel-gold-reserves"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 30.7,
-      "started_at": "2026-12-09T02:06:34Z",
+      "elapsed_sec": 159.9,
+      "started_at": "2026-12-10T01:45:02Z",
       "error": null
     },
     {
@@ -149,8 +149,8 @@
         "panel-maturity-schedule"
       ],
       "latest_data": "2026-11-30",
-      "elapsed_sec": 10.1,
-      "started_at": "2026-12-09T02:07:05Z",
+      "elapsed_sec": 12.8,
+      "started_at": "2026-12-10T01:47:42Z",
       "error": null
     },
     {
@@ -161,8 +161,8 @@
         "panel-holders-domestic"
       ],
       "latest_data": "2026-06-01",
-      "elapsed_sec": 0.1,
-      "started_at": "2026-12-09T02:07:15Z",
+      "elapsed_sec": 4.7,
+      "started_at": "2026-12-10T01:47:55Z",
       "error": null
     },
     {
@@ -174,8 +174,8 @@
         "P29-P37"
       ],
       "latest_data": null,
-      "elapsed_sec": 22.0,
-      "started_at": "2026-12-09T02:07:15Z",
+      "elapsed_sec": 27.0,
+      "started_at": "2026-12-10T01:48:00Z",
       "error": null
     },
     {
@@ -186,8 +186,8 @@
         "lab-bills-coupons"
       ],
       "latest_data": "2026-09-30",
-      "elapsed_sec": 422.3,
-      "started_at": "2026-12-09T02:07:37Z",
+      "elapsed_sec": 453.6,
+      "started_at": "2026-12-10T01:48:27Z",
       "error": null
     },
     {
@@ -197,9 +197,9 @@
       "panels": [
         "lab-g7-yields"
       ],
-      "latest_data": "2026-12-07",
-      "elapsed_sec": 301.8,
-      "started_at": "2026-12-09T02:14:40Z",
+      "latest_data": "2026-12-08",
+      "elapsed_sec": 294.7,
+      "started_at": "2026-12-10T01:56:00Z",
       "error": null
     },
     {
@@ -210,8 +210,8 @@
         "panel-treasury-issuance"
       ],
       "latest_data": "2026-10-01",
-      "elapsed_sec": 30.8,
-      "started_at": "2026-12-09T02:19:41Z",
+      "elapsed_sec": 32.0,
+      "started_at": "2026-12-10T02:00:55Z",
       "error": null
     },
     {
@@ -222,9 +222,9 @@
         "panel-us10y-price-return",
         "panel-us30y-price-return"
       ],
-      "latest_data": "2026-12-07",
+      "latest_data": "2026-12-08",
       "elapsed_sec": 3.8,
-      "started_at": "2026-12-09T02:20:12Z",
+      "started_at": "2026-12-10T02:01:27Z",
       "error": null
     },
     {
@@ -234,9 +234,9 @@
       "panels": [
         "fed-*"
       ],
-      "latest_data": "2026-12-09",
-      "elapsed_sec": 11.1,
-      "started_at": "2026-12-09T02:20:16Z",
+      "latest_data": "2026-12-10",
+      "elapsed_sec": 11.6,
+      "started_at": "2026-12-10T02:01:31Z",
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-09T02:20:27Z",
+      "started_at": "2026-12-10T02:01:43Z",
       "error": null
     },
     {
@@ -256,7 +256,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-09T02:20:27Z",
+      "started_at": "2026-12-10T02:01:43Z",
       "error": null
     },
     {
@@ -275,8 +275,8 @@
       "critical": false,
       "panels": [],
       "latest_data": null,
-      "elapsed_sec": 592.8,
-      "started_at": "2026-12-09T02:20:27Z",
+      "elapsed_sec": 625.2,
+      "started_at": "2026-12-10T02:01:43Z",
       "error": null
     }
   ],
