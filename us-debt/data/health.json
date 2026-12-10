@@ -1,219 +1,6 @@
 {
-  "updated": "2026-12-10T02:34:31Z",
+  "updated": "2026-12-10T02:36:31Z",
   "sources": [
-    {
-      "name": "debt-total",
-      "ok": true,
-      "critical": true,
-      "panels": [
-        "panel-debt-total"
-      ],
-      "latest_data": "2026-12-08",
-      "elapsed_sec": 3.6,
-      "started_at": "2026-12-10T02:04:03Z",
-      "error": null
-    },
-    {
-      "name": "global-debt",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-global-debt"
-      ],
-      "latest_data": "2026-12-08",
-      "elapsed_sec": 7.8,
-      "started_at": "2026-12-10T02:04:07Z",
-      "error": null
-    },
-    {
-      "name": "auction",
-      "ok": true,
-      "critical": true,
-      "panels": [
-        "panel-auction"
-      ],
-      "latest_data": "2026-12-07",
-      "elapsed_sec": 23.0,
-      "started_at": "2026-12-10T02:04:14Z",
-      "error": null
-    },
-    {
-      "name": "rate-by-type",
-      "ok": true,
-      "critical": true,
-      "panels": [
-        "panel-rate-by-type"
-      ],
-      "latest_data": "2026-11-01",
-      "elapsed_sec": 3.5,
-      "started_at": "2026-12-10T02:04:37Z",
-      "error": null
-    },
-    {
-      "name": "yield-curve",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-yield-curve"
-      ],
-      "latest_data": "2026-12-08",
-      "elapsed_sec": 27.4,
-      "started_at": "2026-12-10T02:04:41Z",
-      "error": null
-    },
-    {
-      "name": "macro-annual",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-revenue",
-        "panel-spending",
-        "panel-deficit",
-        "panel-deficit-gdp",
-        "panel-debt-gdp"
-      ],
-      "latest_data": "2026-09-30",
-      "elapsed_sec": 8.9,
-      "started_at": "2026-12-10T02:05:08Z",
-      "error": null
-    },
-    {
-      "name": "tic-holders",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-holders-foreign"
-      ],
-      "latest_data": "2026-09-01",
-      "elapsed_sec": 21.9,
-      "started_at": "2026-12-10T02:05:17Z",
-      "error": null
-    },
-    {
-      "name": "omb-outlays",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-mandatory"
-      ],
-      "latest_data": "2026-01-01",
-      "elapsed_sec": 3.3,
-      "started_at": "2026-12-10T02:05:39Z",
-      "error": null
-    },
-    {
-      "name": "reserve-currency",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-reserve-currency"
-      ],
-      "latest_data": "2026-06-01",
-      "elapsed_sec": 150.0,
-      "started_at": "2026-12-10T02:05:42Z",
-      "error": null
-    },
-    {
-      "name": "mts-detail",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-revenue-breakdown",
-        "panel-spending-breakdown",
-        "panel-sankey"
-      ],
-      "latest_data": "2026-01-01",
-      "elapsed_sec": 73.7,
-      "started_at": "2026-12-10T02:08:12Z",
-      "error": null
-    },
-    {
-      "name": "gold-reserves",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-gold-reserves"
-      ],
-      "latest_data": "2026-09-01",
-      "elapsed_sec": 85.5,
-      "started_at": "2026-12-10T02:09:26Z",
-      "error": null
-    },
-    {
-      "name": "mspd",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-expense-by-type",
-        "panel-maturity",
-        "panel-maturity-schedule"
-      ],
-      "latest_data": "2026-11-30",
-      "elapsed_sec": 10.5,
-      "started_at": "2026-12-10T02:10:52Z",
-      "error": null
-    },
-    {
-      "name": "holders-domestic",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-holders-domestic"
-      ],
-      "latest_data": "2026-06-01",
-      "elapsed_sec": 0.1,
-      "started_at": "2026-12-10T02:11:02Z",
-      "error": null
-    },
-    {
-      "name": "v2-fred",
-      "ok": true,
-      "critical": true,
-      "panels": [
-        "lab-*",
-        "P29-P37"
-      ],
-      "latest_data": null,
-      "elapsed_sec": 25.0,
-      "started_at": "2026-12-10T02:11:02Z",
-      "error": null
-    },
-    {
-      "name": "bills-coupons",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "lab-bills-coupons"
-      ],
-      "latest_data": "2026-09-30",
-      "elapsed_sec": 469.6,
-      "started_at": "2026-12-10T02:11:27Z",
-      "error": null
-    },
-    {
-      "name": "g7-yields",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "lab-g7-yields"
-      ],
-      "latest_data": "2026-12-08",
-      "elapsed_sec": 285.0,
-      "started_at": "2026-12-10T02:19:17Z",
-      "error": null
-    },
-    {
-      "name": "treasury-issuance",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "panel-treasury-issuance"
-      ],
-      "latest_data": "2026-10-01",
-      "elapsed_sec": 31.5,
-      "started_at": "2026-12-10T02:24:02Z",
-      "error": null
-    },
     {
       "name": "bond-price-return",
       "ok": true,
@@ -223,31 +10,14 @@
         "panel-us30y-price-return"
       ],
       "latest_data": "2026-12-08",
-      "elapsed_sec": 4.6,
-      "started_at": "2026-12-10T02:24:33Z",
-      "error": null
-    },
-    {
-      "name": "fed-core",
-      "ok": true,
-      "critical": false,
-      "panels": [
-        "fed-*"
-      ],
-      "latest_data": "2026-12-10",
-      "elapsed_sec": 10.8,
-      "started_at": "2026-12-10T02:24:38Z",
-      "error": null
-    },
-    {
-      "name": "v2-compile",
-      "ok": true,
-      "critical": false,
-      "panels": [],
-      "latest_data": null,
-      "elapsed_sec": 0.1,
-      "started_at": "2026-12-10T02:24:49Z",
-      "error": null
+      "elapsed_sec": 4.0,
+      "started_at": "2026-12-10T02:36:27Z",
+      "error": null,
+      "degraded": false,
+      "stale": false,
+      "lag_days": 2,
+      "cadence_days": 5,
+      "freshness_reason": "ok"
     },
     {
       "name": "macro-yield-compile",
@@ -256,8 +26,13 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-10T02:24:49Z",
-      "error": null
+      "started_at": "2026-12-10T02:36:31Z",
+      "error": null,
+      "degraded": false,
+      "stale": false,
+      "lag_days": null,
+      "cadence_days": null,
+      "freshness_reason": null
     },
     {
       "name": "codegen-sync",
@@ -265,24 +40,21 @@
       "critical": true,
       "panels": [],
       "latest_data": null,
-      "elapsed_sec": null,
-      "started_at": null,
-      "error": null
-    },
-    {
-      "name": "duckdb-archive",
-      "ok": true,
-      "critical": false,
-      "panels": [],
-      "latest_data": null,
-      "elapsed_sec": 582.1,
-      "started_at": "2026-12-10T02:24:49Z",
-      "error": null
+      "elapsed_sec": 0.0,
+      "started_at": "2026-12-10T02:36:31Z",
+      "error": null,
+      "degraded": false,
+      "stale": false,
+      "lag_days": null,
+      "cadence_days": null,
+      "freshness_reason": null
     }
   ],
   "summary": {
-    "ok": 23,
+    "ok": 3,
     "fail": 0,
-    "total": 23
+    "total": 3,
+    "degraded": 0,
+    "stale": 0
   }
 }
