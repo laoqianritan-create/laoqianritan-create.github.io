@@ -1,15 +1,15 @@
 {
-  "updated": "2026-04-01",
-  "latest_date": "2026-04-01",
-  "latest_quarter": "2026Q2",
-  "quarter_end": "2026-06-30",
-  "source_release_date": "2026-09-11",
+  "updated": "2026-07-01",
+  "latest_date": "2026-07-01",
+  "latest_quarter": "2026Q3",
+  "quarter_end": "2026-09-30",
+  "source_release_date": "2026-12-10",
   "next_release_date": null,
-  "last_successful_fetch": "2026-12-10T01:49:20+00:00",
+  "last_successful_fetch": "2026-12-11T01:45:28+00:00",
   "source": "Federal Reserve · Z.1 Financial Accounts of the United States · Table F51.1.s Corporate equities",
   "source_url": "https://www.federalreserve.gov/releases/z1/",
-  "table_url": "https://www.federalreserve.gov/releases/z1/20260911/html/f51_1_s.htm",
-  "csv_zip_url": "https://www.federalreserve.gov/releases/z1/20260911/z1_csv_files.zip",
+  "table_url": "https://www.federalreserve.gov/releases/z1/20261210/html/f51_1_s.htm",
+  "csv_zip_url": "https://www.federalreserve.gov/releases/z1/20261210/z1_csv_files.zip",
   "unit": "millions of USD (market value level)",
   "denominator": "US-issued corporate equities = LM893064105 − LM263164105",
   "hh_method": "residual: household = US-issued equities − all non-household holders; identity: = LM153064105 − LM263164105 (assumes all foreign equities held by US residents are household-held)",
@@ -864,475 +864,479 @@
     },
     {
       "date": "1997-01-01",
-      "value_millions": 9139079.0
+      "value_millions": 9140225.0
     },
     {
       "date": "1997-04-01",
-      "value_millions": 10573387.0
+      "value_millions": 10574643.0
     },
     {
       "date": "1997-07-01",
-      "value_millions": 11532671.0
+      "value_millions": 11533975.0
     },
     {
       "date": "1997-10-01",
-      "value_millions": 11787070.0
+      "value_millions": 11788519.0
     },
     {
       "date": "1998-01-01",
-      "value_millions": 13421751.0
+      "value_millions": 13423464.0
     },
     {
       "date": "1998-04-01",
-      "value_millions": 13690210.0
+      "value_millions": 13692203.0
     },
     {
       "date": "1998-07-01",
-      "value_millions": 12112614.0
+      "value_millions": 12114530.0
     },
     {
       "date": "1998-10-01",
-      "value_millions": 14439038.0
+      "value_millions": 14441690.0
     },
     {
       "date": "1999-01-01",
-      "value_millions": 14844513.0
+      "value_millions": 14847233.0
     },
     {
       "date": "1999-04-01",
-      "value_millions": 16092904.0
+      "value_millions": 16092916.0
     },
     {
       "date": "1999-07-01",
-      "value_millions": 15151397.0
+      "value_millions": 15154014.0
     },
     {
       "date": "1999-10-01",
-      "value_millions": 17973267.0
+      "value_millions": 17975532.0
     },
     {
       "date": "2000-01-01",
-      "value_millions": 18885212.0
+      "value_millions": 18887654.0
     },
     {
       "date": "2000-04-01",
-      "value_millions": 18162223.0
+      "value_millions": 18164566.0
     },
     {
       "date": "2000-07-01",
-      "value_millions": 18228819.0
+      "value_millions": 18230957.0
     },
     {
       "date": "2000-10-01",
-      "value_millions": 16391413.0
+      "value_millions": 16393635.0
     },
     {
       "date": "2001-01-01",
-      "value_millions": 14520138.0
+      "value_millions": 14522786.0
     },
     {
       "date": "2001-04-01",
-      "value_millions": 15599540.0
+      "value_millions": 15602346.0
     },
     {
       "date": "2001-07-01",
-      "value_millions": 13213042.0
+      "value_millions": 13215391.0
     },
     {
       "date": "2001-10-01",
-      "value_millions": 14774503.0
+      "value_millions": 14776796.0
     },
     {
       "date": "2002-01-01",
-      "value_millions": 14957463.0
+      "value_millions": 14959517.0
     },
     {
       "date": "2002-04-01",
-      "value_millions": 13221562.0
+      "value_millions": 13222803.0
     },
     {
       "date": "2002-07-01",
-      "value_millions": 11082755.0
+      "value_millions": 11084072.0
     },
     {
       "date": "2002-10-01",
-      "value_millions": 11819198.0
+      "value_millions": 11820380.0
     },
     {
       "date": "2003-01-01",
-      "value_millions": 11451666.0
+      "value_millions": 11452999.0
     },
     {
       "date": "2003-04-01",
-      "value_millions": 13214785.0
+      "value_millions": 13216130.0
     },
     {
       "date": "2003-07-01",
-      "value_millions": 13728720.0
+      "value_millions": 13730136.0
     },
     {
       "date": "2003-10-01",
-      "value_millions": 15249251.0
+      "value_millions": 15250566.0
     },
     {
       "date": "2004-01-01",
-      "value_millions": 15848294.0
+      "value_millions": 15849654.0
     },
     {
       "date": "2004-04-01",
-      "value_millions": 16035005.0
+      "value_millions": 16036204.0
     },
     {
       "date": "2004-07-01",
-      "value_millions": 15764492.0
+      "value_millions": 15793637.0
     },
     {
       "date": "2004-10-01",
-      "value_millions": 17240238.0
+      "value_millions": 17274493.0
     },
     {
       "date": "2005-01-01",
-      "value_millions": 17011361.0
+      "value_millions": 17040670.0
     },
     {
       "date": "2005-04-01",
-      "value_millions": 17432311.0
+      "value_millions": 17463678.0
     },
     {
       "date": "2005-07-01",
-      "value_millions": 17974753.0
+      "value_millions": 18011143.0
     },
     {
       "date": "2005-10-01",
-      "value_millions": 18199791.0
+      "value_millions": 18239731.0
     },
     {
       "date": "2006-01-01",
-      "value_millions": 19396104.0
+      "value_millions": 19429543.0
     },
     {
       "date": "2006-04-01",
-      "value_millions": 18810034.0
+      "value_millions": 18847562.0
     },
     {
       "date": "2006-07-01",
-      "value_millions": 19438909.0
+      "value_millions": 19473412.0
     },
     {
       "date": "2006-10-01",
-      "value_millions": 20645589.0
+      "value_millions": 20683854.0
     },
     {
       "date": "2007-01-01",
-      "value_millions": 21212244.0
+      "value_millions": 21249406.0
     },
     {
       "date": "2007-04-01",
-      "value_millions": 22029112.0
+      "value_millions": 22071161.0
     },
     {
       "date": "2007-07-01",
-      "value_millions": 22088283.0
+      "value_millions": 22133526.0
     },
     {
       "date": "2007-10-01",
-      "value_millions": 21053133.0
+      "value_millions": 21106944.0
     },
     {
       "date": "2008-01-01",
-      "value_millions": 19254295.0
+      "value_millions": 19289225.0
     },
     {
       "date": "2008-04-01",
-      "value_millions": 18651650.0
+      "value_millions": 18692054.0
     },
     {
       "date": "2008-07-01",
-      "value_millions": 17128433.0
+      "value_millions": 17159378.0
     },
     {
       "date": "2008-10-01",
-      "value_millions": 13732860.0
+      "value_millions": 13756671.0
     },
     {
       "date": "2009-01-01",
-      "value_millions": 12219340.0
+      "value_millions": 12246082.0
     },
     {
       "date": "2009-04-01",
-      "value_millions": 14103469.0
+      "value_millions": 14135400.0
     },
     {
       "date": "2009-07-01",
-      "value_millions": 16334715.0
+      "value_millions": 16373233.0
     },
     {
       "date": "2009-10-01",
-      "value_millions": 17012465.0
+      "value_millions": 17058829.0
     },
     {
       "date": "2010-01-01",
-      "value_millions": 17925355.0
+      "value_millions": 17967188.0
     },
     {
       "date": "2010-04-01",
-      "value_millions": 16136002.0
+      "value_millions": 16168323.0
     },
     {
       "date": "2010-07-01",
-      "value_millions": 17739641.0
+      "value_millions": 17777414.0
     },
     {
       "date": "2010-10-01",
-      "value_millions": 19527712.0
+      "value_millions": 19573662.0
     },
     {
       "date": "2011-01-01",
-      "value_millions": 20704179.0
+      "value_millions": 20744541.0
     },
     {
       "date": "2011-04-01",
-      "value_millions": 20515452.0
+      "value_millions": 20549752.0
     },
     {
       "date": "2011-07-01",
-      "value_millions": 17477455.0
+      "value_millions": 17515206.0
     },
     {
       "date": "2011-10-01",
-      "value_millions": 19149936.0
+      "value_millions": 19191738.0
     },
     {
       "date": "2012-01-01",
-      "value_millions": 21470164.0
+      "value_millions": 21513377.0
     },
     {
       "date": "2012-04-01",
-      "value_millions": 20762128.0
+      "value_millions": 20847040.0
     },
     {
       "date": "2012-07-01",
-      "value_millions": 21787068.0
+      "value_millions": 21861354.0
     },
     {
       "date": "2012-10-01",
-      "value_millions": 21738802.0
+      "value_millions": 21801054.0
     },
     {
       "date": "2013-01-01",
-      "value_millions": 24348292.0
+      "value_millions": 24412815.0
     },
     {
       "date": "2013-04-01",
-      "value_millions": 24898944.0
+      "value_millions": 24965475.0
     },
     {
       "date": "2013-07-01",
-      "value_millions": 26205236.0
+      "value_millions": 26283775.0
     },
     {
       "date": "2013-10-01",
-      "value_millions": 28293084.0
+      "value_millions": 28386353.0
     },
     {
       "date": "2014-01-01",
-      "value_millions": 29183320.0
+      "value_millions": 29278101.0
     },
     {
       "date": "2014-04-01",
-      "value_millions": 30423910.0
+      "value_millions": 30497459.0
     },
     {
       "date": "2014-07-01",
-      "value_millions": 30292131.0
+      "value_millions": 30372106.0
     },
     {
       "date": "2014-10-01",
-      "value_millions": 31655636.0
+      "value_millions": 31730590.0
     },
     {
       "date": "2015-01-01",
-      "value_millions": 31869728.0
+      "value_millions": 31947447.0
     },
     {
       "date": "2015-04-01",
-      "value_millions": 31724991.0
+      "value_millions": 31809115.0
     },
     {
       "date": "2015-07-01",
-      "value_millions": 29323226.0
+      "value_millions": 29421982.0
     },
     {
       "date": "2015-10-01",
-      "value_millions": 30621738.0
+      "value_millions": 30731202.0
     },
     {
       "date": "2016-01-01",
-      "value_millions": 30815036.0
+      "value_millions": 30929334.0
     },
     {
       "date": "2016-04-01",
-      "value_millions": 31442223.0
+      "value_millions": 31550622.0
     },
     {
       "date": "2016-07-01",
-      "value_millions": 32400216.0
+      "value_millions": 32519741.0
     },
     {
       "date": "2016-10-01",
-      "value_millions": 33188162.0
+      "value_millions": 33299270.0
     },
     {
       "date": "2017-01-01",
-      "value_millions": 34943610.0
+      "value_millions": 35071950.0
     },
     {
       "date": "2017-04-01",
-      "value_millions": 35714351.0
+      "value_millions": 35849908.0
     },
     {
       "date": "2017-07-01",
-      "value_millions": 36886933.0
+      "value_millions": 37031394.0
     },
     {
       "date": "2017-10-01",
-      "value_millions": 39026614.0
+      "value_millions": 39174260.0
     },
     {
       "date": "2018-01-01",
-      "value_millions": 38675210.0
+      "value_millions": 38807609.0
     },
     {
       "date": "2018-04-01",
-      "value_millions": 39785449.0
+      "value_millions": 39938577.0
     },
     {
       "date": "2018-07-01",
-      "value_millions": 41883743.0
+      "value_millions": 42026632.0
     },
     {
       "date": "2018-10-01",
-      "value_millions": 36132821.0
+      "value_millions": 36250939.0
     },
     {
       "date": "2019-01-01",
-      "value_millions": 40739210.0
+      "value_millions": 40878433.0
     },
     {
       "date": "2019-04-01",
-      "value_millions": 42003633.0
+      "value_millions": 42148792.0
     },
     {
       "date": "2019-07-01",
-      "value_millions": 42170668.0
+      "value_millions": 42314900.0
     },
     {
       "date": "2019-10-01",
-      "value_millions": 45245707.0
+      "value_millions": 45408591.0
     },
     {
       "date": "2020-01-01",
-      "value_millions": 35648552.0
+      "value_millions": 35786286.0
     },
     {
       "date": "2020-04-01",
-      "value_millions": 43392976.0
+      "value_millions": 43571915.0
     },
     {
       "date": "2020-07-01",
-      "value_millions": 47465651.0
+      "value_millions": 47659751.0
     },
     {
       "date": "2020-10-01",
-      "value_millions": 54919798.0
+      "value_millions": 55134938.0
     },
     {
       "date": "2021-01-01",
-      "value_millions": 59112138.0
+      "value_millions": 59351104.0
     },
     {
       "date": "2021-04-01",
-      "value_millions": 64009079.0
+      "value_millions": 64269937.0
     },
     {
       "date": "2021-07-01",
-      "value_millions": 64293735.0
+      "value_millions": 64576480.0
     },
     {
       "date": "2021-10-01",
-      "value_millions": 69329896.0
+      "value_millions": 69626993.0
     },
     {
       "date": "2022-01-01",
-      "value_millions": 65919132.0
+      "value_millions": 66161849.0
     },
     {
       "date": "2022-04-01",
-      "value_millions": 55039903.0
+      "value_millions": 55215927.0
     },
     {
       "date": "2022-07-01",
-      "value_millions": 52579628.0
+      "value_millions": 52740748.0
     },
     {
       "date": "2022-10-01",
-      "value_millions": 55355139.0
+      "value_millions": 55499256.0
     },
     {
       "date": "2023-01-01",
-      "value_millions": 58684860.0
+      "value_millions": 58807967.0
     },
     {
       "date": "2023-04-01",
-      "value_millions": 62830054.0
+      "value_millions": 62913985.0
     },
     {
       "date": "2023-07-01",
-      "value_millions": 60625960.0
+      "value_millions": 60659682.0
     },
     {
       "date": "2023-10-01",
-      "value_millions": 67186150.0
+      "value_millions": 67151596.0
     },
     {
       "date": "2024-01-01",
-      "value_millions": 73475924.0
+      "value_millions": 73466768.0
     },
     {
       "date": "2024-04-01",
-      "value_millions": 75378661.0
+      "value_millions": 75416086.0
     },
     {
       "date": "2024-07-01",
-      "value_millions": 80068875.0
+      "value_millions": 80097893.0
     },
     {
       "date": "2024-10-01",
-      "value_millions": 82185191.0
+      "value_millions": 82213848.0
     },
     {
       "date": "2025-01-01",
-      "value_millions": 79061495.0
+      "value_millions": 79047603.0
     },
     {
       "date": "2025-04-01",
-      "value_millions": 86481418.0
+      "value_millions": 86528768.0
     },
     {
       "date": "2025-07-01",
-      "value_millions": 93128405.0
+      "value_millions": 93242356.0
     },
     {
       "date": "2025-10-01",
-      "value_millions": 95643713.0
+      "value_millions": 95798451.0
     },
     {
       "date": "2026-01-01",
-      "value_millions": 93038056.0
+      "value_millions": 93264490.0
     },
     {
       "date": "2026-04-01",
-      "value_millions": 109244695.0
+      "value_millions": 110492347.0
+    },
+    {
+      "date": "2026-07-01",
+      "value_millions": 110567434.0
     }
   ],
   "sector_holdings": {
@@ -2539,7 +2543,7 @@
       },
       {
         "date": "2025-04-01",
-        "value_millions": 17676080.0
+        "value_millions": 17675847.0
       },
       {
         "date": "2025-07-01",
@@ -2547,15 +2551,19 @@
       },
       {
         "date": "2025-10-01",
-        "value_millions": 19887775.0
+        "value_millions": 19886433.0
       },
       {
         "date": "2026-01-01",
-        "value_millions": 18937267.0
+        "value_millions": 18972767.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 22210667.0
+        "value_millions": 22044286.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 22552893.0
       }
     ],
     "mutual_fund": [
@@ -3773,11 +3781,15 @@
       },
       {
         "date": "2026-01-01",
-        "value_millions": 16407961.0
+        "value_millions": 16357961.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 18621486.0
+        "value_millions": 18486047.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 18221688.0
       }
     ],
     "etf": [
@@ -4979,27 +4991,31 @@
       },
       {
         "date": "2025-01-01",
-        "value_millions": 8249220.0
+        "value_millions": 8249210.0
       },
       {
         "date": "2025-04-01",
-        "value_millions": 9262389.0
+        "value_millions": 9262110.0
       },
       {
         "date": "2025-07-01",
-        "value_millions": 10207887.0
+        "value_millions": 10207112.0
       },
       {
         "date": "2025-10-01",
-        "value_millions": 10760928.0
+        "value_millions": 10759709.0
       },
       {
         "date": "2026-01-01",
-        "value_millions": 10753431.0
+        "value_millions": 10752289.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 12797403.0
+        "value_millions": 12794372.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 13133973.0
       }
     ],
     "private_pension": [
@@ -6185,43 +6201,47 @@
       },
       {
         "date": "2024-01-01",
-        "value_millions": 3966523.0
+        "value_millions": 3686286.0
       },
       {
         "date": "2024-04-01",
-        "value_millions": 4002177.0
+        "value_millions": 3716904.0
       },
       {
         "date": "2024-07-01",
-        "value_millions": 4155716.0
+        "value_millions": 3869600.0
       },
       {
         "date": "2024-10-01",
-        "value_millions": 4192553.0
+        "value_millions": 3913461.0
       },
       {
         "date": "2025-01-01",
-        "value_millions": 3733977.0
+        "value_millions": 3680690.0
       },
       {
         "date": "2025-04-01",
-        "value_millions": 4198547.0
+        "value_millions": 4092337.0
       },
       {
         "date": "2025-07-01",
-        "value_millions": 4750991.0
+        "value_millions": 4657863.0
       },
       {
         "date": "2025-10-01",
-        "value_millions": 4875660.0
+        "value_millions": 4751267.0
       },
       {
         "date": "2026-01-01",
-        "value_millions": 4644353.0
+        "value_millions": 4555374.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 5333402.0
+        "value_millions": 5295141.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 5362304.0
       }
     ],
     "state_pension": [
@@ -7415,7 +7435,7 @@
       },
       {
         "date": "2024-07-01",
-        "value_millions": 3487613.0
+        "value_millions": 3487183.0
       },
       {
         "date": "2024-10-01",
@@ -7427,23 +7447,27 @@
       },
       {
         "date": "2025-04-01",
-        "value_millions": 3641111.0
+        "value_millions": 3640577.0
       },
       {
         "date": "2025-07-01",
-        "value_millions": 3797069.0
+        "value_millions": 3797587.0
       },
       {
         "date": "2025-10-01",
-        "value_millions": 3855219.0
+        "value_millions": 3859153.0
       },
       {
         "date": "2026-01-01",
-        "value_millions": 3657228.0
+        "value_millions": 3652532.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 4065798.0
+        "value_millions": 4037303.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 4060177.0
       }
     ],
     "fed_pension": [
@@ -8665,7 +8689,11 @@
       },
       {
         "date": "2026-04-01",
-        "value_millions": 780298.0
+        "value_millions": 814368.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 813403.0
       }
     ],
     "life_insurance": [
@@ -9751,143 +9779,147 @@
       },
       {
         "date": "2017-10-01",
-        "value_millions": 660820.0
+        "value_millions": 660453.0
       },
       {
         "date": "2018-01-01",
-        "value_millions": 641130.0
+        "value_millions": 640764.0
       },
       {
         "date": "2018-04-01",
-        "value_millions": 641342.0
+        "value_millions": 640978.0
       },
       {
         "date": "2018-07-01",
-        "value_millions": 650703.0
+        "value_millions": 650314.0
       },
       {
         "date": "2018-10-01",
-        "value_millions": 573169.0
+        "value_millions": 572850.0
       },
       {
         "date": "2019-01-01",
-        "value_millions": 621526.0
+        "value_millions": 621143.0
       },
       {
         "date": "2019-04-01",
-        "value_millions": 641963.0
+        "value_millions": 641550.0
       },
       {
         "date": "2019-07-01",
-        "value_millions": 647391.0
+        "value_millions": 646983.0
       },
       {
         "date": "2019-10-01",
-        "value_millions": 682855.0
+        "value_millions": 682428.0
       },
       {
         "date": "2020-01-01",
-        "value_millions": 587555.0
+        "value_millions": 587236.0
       },
       {
         "date": "2020-04-01",
-        "value_millions": 658694.0
+        "value_millions": 658278.0
       },
       {
         "date": "2020-07-01",
-        "value_millions": 695395.0
+        "value_millions": 694943.0
       },
       {
         "date": "2020-10-01",
-        "value_millions": 769765.0
+        "value_millions": 769196.0
       },
       {
         "date": "2021-01-01",
-        "value_millions": 791557.0
+        "value_millions": 790983.0
       },
       {
         "date": "2021-04-01",
-        "value_millions": 814452.0
+        "value_millions": 813841.0
       },
       {
         "date": "2021-07-01",
-        "value_millions": 802860.0
+        "value_millions": 802258.0
       },
       {
         "date": "2021-10-01",
-        "value_millions": 809307.0
+        "value_millions": 808719.0
       },
       {
         "date": "2022-01-01",
-        "value_millions": 770277.0
+        "value_millions": 769773.0
       },
       {
         "date": "2022-04-01",
-        "value_millions": 673937.0
+        "value_millions": 673541.0
       },
       {
         "date": "2022-07-01",
-        "value_millions": 630052.0
+        "value_millions": 629648.0
       },
       {
         "date": "2022-10-01",
-        "value_millions": 658501.0
+        "value_millions": 658078.0
       },
       {
         "date": "2023-01-01",
-        "value_millions": 677816.0
+        "value_millions": 677370.0
       },
       {
         "date": "2023-04-01",
-        "value_millions": 687659.0
+        "value_millions": 687203.0
       },
       {
         "date": "2023-07-01",
-        "value_millions": 655682.0
+        "value_millions": 655257.0
       },
       {
         "date": "2023-10-01",
-        "value_millions": 695948.0
+        "value_millions": 695492.0
       },
       {
         "date": "2024-01-01",
-        "value_millions": 740496.0
+        "value_millions": 740000.0
       },
       {
         "date": "2024-04-01",
-        "value_millions": 764994.0
+        "value_millions": 764522.0
       },
       {
         "date": "2024-07-01",
-        "value_millions": 806054.0
+        "value_millions": 805572.0
       },
       {
         "date": "2024-10-01",
-        "value_millions": 800533.0
+        "value_millions": 800041.0
       },
       {
         "date": "2025-01-01",
-        "value_millions": 782825.0
+        "value_millions": 782425.0
       },
       {
         "date": "2025-04-01",
-        "value_millions": 830206.0
+        "value_millions": 829810.0
       },
       {
         "date": "2025-07-01",
-        "value_millions": 849682.0
+        "value_millions": 849354.0
       },
       {
         "date": "2025-10-01",
-        "value_millions": 824530.0
+        "value_millions": 824292.0
       },
       {
         "date": "2026-01-01",
-        "value_millions": 786797.0
+        "value_millions": 786602.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 861396.0
+        "value_millions": 863718.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 841777.0
       }
     ],
     "pc_insurance": [
@@ -11041,15 +11073,15 @@
       },
       {
         "date": "2022-01-01",
-        "value_millions": 673600.0
+        "value_millions": 673601.0
       },
       {
         "date": "2022-04-01",
-        "value_millions": 595397.0
+        "value_millions": 595399.0
       },
       {
         "date": "2022-07-01",
-        "value_millions": 507900.0
+        "value_millions": 507904.0
       },
       {
         "date": "2022-10-01",
@@ -11057,15 +11089,15 @@
       },
       {
         "date": "2023-01-01",
-        "value_millions": 576382.0
+        "value_millions": 576387.0
       },
       {
         "date": "2023-04-01",
-        "value_millions": 605232.0
+        "value_millions": 605236.0
       },
       {
         "date": "2023-07-01",
-        "value_millions": 557117.0
+        "value_millions": 557122.0
       },
       {
         "date": "2023-10-01",
@@ -11073,15 +11105,15 @@
       },
       {
         "date": "2024-01-01",
-        "value_millions": 599463.0
+        "value_millions": 599466.0
       },
       {
         "date": "2024-04-01",
-        "value_millions": 550207.0
+        "value_millions": 550216.0
       },
       {
         "date": "2024-07-01",
-        "value_millions": 545129.0
+        "value_millions": 545132.0
       },
       {
         "date": "2024-10-01",
@@ -11089,27 +11121,31 @@
       },
       {
         "date": "2025-01-01",
-        "value_millions": 538065.0
+        "value_millions": 537992.0
       },
       {
         "date": "2025-04-01",
-        "value_millions": 576762.0
+        "value_millions": 576628.0
       },
       {
         "date": "2025-07-01",
-        "value_millions": 594248.0
+        "value_millions": 594048.0
       },
       {
         "date": "2025-10-01",
-        "value_millions": 613251.0
+        "value_millions": 612987.0
       },
       {
         "date": "2026-01-01",
-        "value_millions": 612616.0
+        "value_millions": 615304.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 682849.0
+        "value_millions": 682658.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 684090.0
       }
     ],
     "closed_end": [
@@ -12263,55 +12299,55 @@
       },
       {
         "date": "2022-01-01",
-        "value_millions": 115523.0
+        "value_millions": 116576.0
       },
       {
         "date": "2022-04-01",
-        "value_millions": 99752.0
+        "value_millions": 100829.0
       },
       {
         "date": "2022-07-01",
-        "value_millions": 92849.0
+        "value_millions": 93791.0
       },
       {
         "date": "2022-10-01",
-        "value_millions": 98518.0
+        "value_millions": 99419.0
       },
       {
         "date": "2023-01-01",
-        "value_millions": 98387.0
+        "value_millions": 99252.0
       },
       {
         "date": "2023-04-01",
-        "value_millions": 101018.0
+        "value_millions": 101855.0
       },
       {
         "date": "2023-07-01",
-        "value_millions": 95482.0
+        "value_millions": 96275.0
       },
       {
         "date": "2023-10-01",
-        "value_millions": 99770.0
+        "value_millions": 100537.0
       },
       {
         "date": "2024-01-01",
-        "value_millions": 104205.0
+        "value_millions": 104930.0
       },
       {
         "date": "2024-04-01",
-        "value_millions": 102843.0
+        "value_millions": 103553.0
       },
       {
         "date": "2024-07-01",
-        "value_millions": 107841.0
+        "value_millions": 108651.0
       },
       {
         "date": "2024-10-01",
-        "value_millions": 104086.0
+        "value_millions": 104877.0
       },
       {
         "date": "2025-01-01",
-        "value_millions": 102669.0
+        "value_millions": 103400.0
       },
       {
         "date": "2025-04-01",
@@ -12331,7 +12367,11 @@
       },
       {
         "date": "2026-04-01",
-        "value_millions": 122775.0
+        "value_millions": 122706.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 118759.0
       }
     ],
     "broker_dealer": [
@@ -13554,6 +13594,10 @@
       {
         "date": "2026-04-01",
         "value_millions": 181446.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 259764.0
       }
     ],
     "bank_mmf": [
@@ -14747,7 +14791,7 @@
       },
       {
         "date": "2024-07-01",
-        "value_millions": 82017.0
+        "value_millions": 82018.0
       },
       {
         "date": "2024-10-01",
@@ -14763,11 +14807,11 @@
       },
       {
         "date": "2025-07-01",
-        "value_millions": 91062.0
+        "value_millions": 91063.0
       },
       {
         "date": "2025-10-01",
-        "value_millions": 96211.0
+        "value_millions": 96210.0
       },
       {
         "date": "2026-01-01",
@@ -14775,7 +14819,11 @@
       },
       {
         "date": "2026-04-01",
-        "value_millions": 102471.0
+        "value_millions": 102470.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 102757.0
       }
     ],
     "nonfin_corp": [
@@ -15977,27 +16025,31 @@
       },
       {
         "date": "2025-01-01",
-        "value_millions": 3077324.0
+        "value_millions": 3077856.0
       },
       {
         "date": "2025-04-01",
-        "value_millions": 3360377.0
+        "value_millions": 3360816.0
       },
       {
         "date": "2025-07-01",
-        "value_millions": 3576762.0
+        "value_millions": 3577073.0
       },
       {
         "date": "2025-10-01",
-        "value_millions": 3614207.0
+        "value_millions": 3614360.0
       },
       {
         "date": "2026-01-01",
-        "value_millions": 3403770.0
+        "value_millions": 3403762.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 3866853.0
+        "value_millions": 3866692.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 3901921.0
       }
     ],
     "other_holders": [
@@ -16855,15 +16907,15 @@
       },
       {
         "date": "2003-07-01",
-        "value_millions": 88992.0
+        "value_millions": 89021.0
       },
       {
         "date": "2003-10-01",
-        "value_millions": 93976.0
+        "value_millions": 94033.0
       },
       {
         "date": "2004-01-01",
-        "value_millions": 97991.0
+        "value_millions": 97480.0
       },
       {
         "date": "2004-04-01",
@@ -16871,15 +16923,15 @@
       },
       {
         "date": "2004-07-01",
-        "value_millions": 101322.0
+        "value_millions": 101091.0
       },
       {
         "date": "2004-10-01",
-        "value_millions": 91015.0
+        "value_millions": 90994.0
       },
       {
         "date": "2005-01-01",
-        "value_millions": 88525.0
+        "value_millions": 88223.0
       },
       {
         "date": "2005-04-01",
@@ -16887,15 +16939,15 @@
       },
       {
         "date": "2005-07-01",
-        "value_millions": 104150.0
+        "value_millions": 104139.0
       },
       {
         "date": "2005-10-01",
-        "value_millions": 103688.0
+        "value_millions": 103737.0
       },
       {
         "date": "2006-01-01",
-        "value_millions": 96047.0
+        "value_millions": 96946.0
       },
       {
         "date": "2006-04-01",
@@ -16903,15 +16955,15 @@
       },
       {
         "date": "2006-07-01",
-        "value_millions": 103987.0
+        "value_millions": 103991.0
       },
       {
         "date": "2006-10-01",
-        "value_millions": 106573.0
+        "value_millions": 106530.0
       },
       {
         "date": "2007-01-01",
-        "value_millions": 112676.0
+        "value_millions": 113049.0
       },
       {
         "date": "2007-04-01",
@@ -16919,15 +16971,15 @@
       },
       {
         "date": "2007-07-01",
-        "value_millions": 114259.0
+        "value_millions": 114621.0
       },
       {
         "date": "2007-10-01",
-        "value_millions": 115028.0
+        "value_millions": 115985.0
       },
       {
         "date": "2008-01-01",
-        "value_millions": 112205.0
+        "value_millions": 113112.0
       },
       {
         "date": "2008-04-01",
@@ -16935,15 +16987,15 @@
       },
       {
         "date": "2008-07-01",
-        "value_millions": 150108.0
+        "value_millions": 151756.0
       },
       {
         "date": "2008-10-01",
-        "value_millions": 366594.0
+        "value_millions": 367587.0
       },
       {
         "date": "2009-01-01",
-        "value_millions": 419341.0
+        "value_millions": 419312.0
       },
       {
         "date": "2009-04-01",
@@ -16951,15 +17003,15 @@
       },
       {
         "date": "2009-07-01",
-        "value_millions": 411648.0
+        "value_millions": 412483.0
       },
       {
         "date": "2009-10-01",
-        "value_millions": 353365.0
+        "value_millions": 353403.0
       },
       {
         "date": "2010-01-01",
-        "value_millions": 357963.0
+        "value_millions": 357954.0
       },
       {
         "date": "2010-04-01",
@@ -16967,15 +17019,15 @@
       },
       {
         "date": "2010-07-01",
-        "value_millions": 378866.0
+        "value_millions": 379465.0
       },
       {
         "date": "2010-10-01",
-        "value_millions": 359730.0
+        "value_millions": 359273.0
       },
       {
         "date": "2011-01-01",
-        "value_millions": 327320.0
+        "value_millions": 327429.0
       },
       {
         "date": "2011-04-01",
@@ -16983,15 +17035,15 @@
       },
       {
         "date": "2011-07-01",
-        "value_millions": 300138.0
+        "value_millions": 299186.0
       },
       {
         "date": "2011-10-01",
-        "value_millions": 310618.0
+        "value_millions": 309749.0
       },
       {
         "date": "2012-01-01",
-        "value_millions": 290585.0
+        "value_millions": 290522.0
       },
       {
         "date": "2012-04-01",
@@ -16999,15 +17051,15 @@
       },
       {
         "date": "2012-07-01",
-        "value_millions": 242691.0
+        "value_millions": 242619.0
       },
       {
         "date": "2012-10-01",
-        "value_millions": 569526.0
+        "value_millions": 569099.0
       },
       {
         "date": "2013-01-01",
-        "value_millions": 605341.0
+        "value_millions": 605589.0
       },
       {
         "date": "2013-04-01",
@@ -17015,15 +17067,15 @@
       },
       {
         "date": "2013-07-01",
-        "value_millions": 656459.0
+        "value_millions": 656688.0
       },
       {
         "date": "2013-10-01",
-        "value_millions": 690028.0
+        "value_millions": 690102.0
       },
       {
         "date": "2014-01-01",
-        "value_millions": 672343.0
+        "value_millions": 672779.0
       },
       {
         "date": "2014-04-01",
@@ -17031,15 +17083,15 @@
       },
       {
         "date": "2014-07-01",
-        "value_millions": 672657.0
+        "value_millions": 672484.0
       },
       {
         "date": "2014-10-01",
-        "value_millions": 689764.0
+        "value_millions": 689018.0
       },
       {
         "date": "2015-01-01",
-        "value_millions": 728313.0
+        "value_millions": 727529.0
       },
       {
         "date": "2015-04-01",
@@ -17047,15 +17099,15 @@
       },
       {
         "date": "2015-07-01",
-        "value_millions": 673418.0
+        "value_millions": 672266.0
       },
       {
         "date": "2015-10-01",
-        "value_millions": 678812.0
+        "value_millions": 678788.0
       },
       {
         "date": "2016-01-01",
-        "value_millions": 661871.0
+        "value_millions": 661079.0
       },
       {
         "date": "2016-04-01",
@@ -17063,15 +17115,15 @@
       },
       {
         "date": "2016-07-01",
-        "value_millions": 697531.0
+        "value_millions": 697663.0
       },
       {
         "date": "2016-10-01",
-        "value_millions": 699473.0
+        "value_millions": 699698.0
       },
       {
         "date": "2017-01-01",
-        "value_millions": 735326.0
+        "value_millions": 735981.0
       },
       {
         "date": "2017-04-01",
@@ -17079,15 +17131,15 @@
       },
       {
         "date": "2017-07-01",
-        "value_millions": 774632.0
+        "value_millions": 774729.0
       },
       {
         "date": "2017-10-01",
-        "value_millions": 839813.0
+        "value_millions": 840594.0
       },
       {
         "date": "2018-01-01",
-        "value_millions": 826493.0
+        "value_millions": 827284.0
       },
       {
         "date": "2018-04-01",
@@ -17095,15 +17147,15 @@
       },
       {
         "date": "2018-07-01",
-        "value_millions": 874510.0
+        "value_millions": 874479.0
       },
       {
         "date": "2018-10-01",
-        "value_millions": 789338.0
+        "value_millions": 785971.0
       },
       {
         "date": "2019-01-01",
-        "value_millions": 845725.0
+        "value_millions": 844772.0
       },
       {
         "date": "2019-04-01",
@@ -17111,15 +17163,15 @@
       },
       {
         "date": "2019-07-01",
-        "value_millions": 847463.0
+        "value_millions": 846943.0
       },
       {
         "date": "2019-10-01",
-        "value_millions": 898797.0
+        "value_millions": 898352.0
       },
       {
         "date": "2020-01-01",
-        "value_millions": 779875.0
+        "value_millions": 780697.0
       },
       {
         "date": "2020-04-01",
@@ -17127,15 +17179,15 @@
       },
       {
         "date": "2020-07-01",
-        "value_millions": 922784.0
+        "value_millions": 922315.0
       },
       {
         "date": "2020-10-01",
-        "value_millions": 1021335.0
+        "value_millions": 1021849.0
       },
       {
         "date": "2021-01-01",
-        "value_millions": 1082660.0
+        "value_millions": 1083383.0
       },
       {
         "date": "2021-04-01",
@@ -17143,83 +17195,87 @@
       },
       {
         "date": "2021-07-01",
-        "value_millions": 1186515.0
+        "value_millions": 1186037.0
       },
       {
         "date": "2021-10-01",
-        "value_millions": 1279833.0
+        "value_millions": 1287213.0
       },
       {
         "date": "2022-01-01",
-        "value_millions": 1206107.0
+        "value_millions": 1214160.0
       },
       {
         "date": "2022-04-01",
-        "value_millions": 1121060.0
+        "value_millions": 1128257.0
       },
       {
         "date": "2022-07-01",
-        "value_millions": 1096809.0
+        "value_millions": 1103986.0
       },
       {
         "date": "2022-10-01",
-        "value_millions": 1116000.0
+        "value_millions": 1122124.0
       },
       {
         "date": "2023-01-01",
-        "value_millions": 1134319.0
+        "value_millions": 1140898.0
       },
       {
         "date": "2023-04-01",
-        "value_millions": 1168658.0
+        "value_millions": 1174392.0
       },
       {
         "date": "2023-07-01",
-        "value_millions": 1170468.0
+        "value_millions": 1175985.0
       },
       {
         "date": "2023-10-01",
-        "value_millions": 1231723.0
+        "value_millions": 1238062.0
       },
       {
         "date": "2024-01-01",
-        "value_millions": 1309358.0
+        "value_millions": 1316237.0
       },
       {
         "date": "2024-04-01",
-        "value_millions": 1332643.0
+        "value_millions": 1342143.0
       },
       {
         "date": "2024-07-01",
-        "value_millions": 1418858.0
+        "value_millions": 1428233.0
       },
       {
         "date": "2024-10-01",
-        "value_millions": 1487372.0
+        "value_millions": 1499507.0
       },
       {
         "date": "2025-01-01",
-        "value_millions": 1470409.0
+        "value_millions": 1477378.0
       },
       {
         "date": "2025-04-01",
-        "value_millions": 1571301.0
+        "value_millions": 1582704.0
       },
       {
         "date": "2025-07-01",
-        "value_millions": 1680516.0
+        "value_millions": 1692492.0
       },
       {
         "date": "2025-10-01",
-        "value_millions": 1762818.0
+        "value_millions": 1776378.0
       },
       {
         "date": "2026-01-01",
-        "value_millions": 1733942.0
+        "value_millions": 1747480.0
       },
       {
         "date": "2026-04-01",
-        "value_millions": 1941215.0
+        "value_millions": 1958566.0
+      },
+      {
+        "date": "2026-07-01",
+        "value_millions": 1966152.0
       }
     ]
   },
@@ -17974,475 +18030,479 @@
     },
     {
       "date": "1997-01-01",
-      "value_millions": 3542385.0
+      "value_millions": 3543531.0
     },
     {
       "date": "1997-04-01",
-      "value_millions": 4055703.0
+      "value_millions": 4056959.0
     },
     {
       "date": "1997-07-01",
-      "value_millions": 4350870.0
+      "value_millions": 4352174.0
     },
     {
       "date": "1997-10-01",
-      "value_millions": 4522025.0
+      "value_millions": 4523474.0
     },
     {
       "date": "1998-01-01",
-      "value_millions": 5084777.0
+      "value_millions": 5086490.0
     },
     {
       "date": "1998-04-01",
-      "value_millions": 5164093.0
+      "value_millions": 5166086.0
     },
     {
       "date": "1998-07-01",
-      "value_millions": 4624215.0
+      "value_millions": 4626131.0
     },
     {
       "date": "1998-10-01",
-      "value_millions": 5373509.0
+      "value_millions": 5376161.0
     },
     {
       "date": "1999-01-01",
-      "value_millions": 5323412.0
+      "value_millions": 5326132.0
     },
     {
       "date": "1999-04-01",
-      "value_millions": 5740154.0
+      "value_millions": 5740166.0
     },
     {
       "date": "1999-07-01",
-      "value_millions": 5333502.0
+      "value_millions": 5336119.0
     },
     {
       "date": "1999-10-01",
-      "value_millions": 6346069.0
+      "value_millions": 6348334.0
     },
     {
       "date": "2000-01-01",
-      "value_millions": 6583783.0
+      "value_millions": 6586225.0
     },
     {
       "date": "2000-04-01",
-      "value_millions": 6198132.0
+      "value_millions": 6200475.0
     },
     {
       "date": "2000-07-01",
-      "value_millions": 6191960.0
+      "value_millions": 6194098.0
     },
     {
       "date": "2000-10-01",
-      "value_millions": 5318140.0
+      "value_millions": 5320362.0
     },
     {
       "date": "2001-01-01",
-      "value_millions": 4743546.0
+      "value_millions": 4746194.0
     },
     {
       "date": "2001-04-01",
-      "value_millions": 5127333.0
+      "value_millions": 5130139.0
     },
     {
       "date": "2001-07-01",
-      "value_millions": 4273843.0
+      "value_millions": 4276192.0
     },
     {
       "date": "2001-10-01",
-      "value_millions": 4805318.0
+      "value_millions": 4807611.0
     },
     {
       "date": "2002-01-01",
-      "value_millions": 4859091.0
+      "value_millions": 4861145.0
     },
     {
       "date": "2002-04-01",
-      "value_millions": 4290678.0
+      "value_millions": 4291919.0
     },
     {
       "date": "2002-07-01",
-      "value_millions": 3489442.0
+      "value_millions": 3490759.0
     },
     {
       "date": "2002-10-01",
-      "value_millions": 3638559.0
+      "value_millions": 3639741.0
     },
     {
       "date": "2003-01-01",
-      "value_millions": 3409350.0
+      "value_millions": 3410683.0
     },
     {
       "date": "2003-04-01",
-      "value_millions": 3972653.0
+      "value_millions": 3973998.0
     },
     {
       "date": "2003-07-01",
-      "value_millions": 4144149.0
+      "value_millions": 4145536.0
     },
     {
       "date": "2003-10-01",
-      "value_millions": 4547665.0
+      "value_millions": 4548923.0
     },
     {
       "date": "2004-01-01",
-      "value_millions": 4796494.0
+      "value_millions": 4798365.0
     },
     {
       "date": "2004-04-01",
-      "value_millions": 4786430.0
+      "value_millions": 4787629.0
     },
     {
       "date": "2004-07-01",
-      "value_millions": 4627195.0
+      "value_millions": 4656571.0
     },
     {
       "date": "2004-10-01",
-      "value_millions": 4812989.0
+      "value_millions": 4847265.0
     },
     {
       "date": "2005-01-01",
-      "value_millions": 4776762.0
+      "value_millions": 4806373.0
     },
     {
       "date": "2005-04-01",
-      "value_millions": 4975219.0
+      "value_millions": 5006586.0
     },
     {
       "date": "2005-07-01",
-      "value_millions": 5004605.0
+      "value_millions": 5041006.0
     },
     {
       "date": "2005-10-01",
-      "value_millions": 4875328.0
+      "value_millions": 4915219.0
     },
     {
       "date": "2006-01-01",
-      "value_millions": 5748909.0
+      "value_millions": 5781449.0
     },
     {
       "date": "2006-04-01",
-      "value_millions": 5482008.0
+      "value_millions": 5519536.0
     },
     {
       "date": "2006-07-01",
-      "value_millions": 5614341.0
+      "value_millions": 5648840.0
     },
     {
       "date": "2006-10-01",
-      "value_millions": 5822046.0
+      "value_millions": 5860354.0
     },
     {
       "date": "2007-01-01",
-      "value_millions": 6038589.0
+      "value_millions": 6075378.0
     },
     {
       "date": "2007-04-01",
-      "value_millions": 5741891.0
+      "value_millions": 5783940.0
     },
     {
       "date": "2007-07-01",
-      "value_millions": 5397587.0
+      "value_millions": 5442468.0
     },
     {
       "date": "2007-10-01",
-      "value_millions": 4728777.0
+      "value_millions": 4781631.0
     },
     {
       "date": "2008-01-01",
-      "value_millions": 4345170.0
+      "value_millions": 4379193.0
     },
     {
       "date": "2008-04-01",
-      "value_millions": 3811506.0
+      "value_millions": 3851910.0
     },
     {
       "date": "2008-07-01",
-      "value_millions": 3823159.0
+      "value_millions": 3852456.0
     },
     {
       "date": "2008-10-01",
-      "value_millions": 3127267.0
+      "value_millions": 3150085.0
     },
     {
       "date": "2009-01-01",
-      "value_millions": 2736217.0
+      "value_millions": 2762988.0
     },
     {
       "date": "2009-04-01",
-      "value_millions": 3109607.0
+      "value_millions": 3141538.0
     },
     {
       "date": "2009-07-01",
-      "value_millions": 3505754.0
+      "value_millions": 3543437.0
     },
     {
       "date": "2009-10-01",
-      "value_millions": 3457976.0
+      "value_millions": 3504302.0
     },
     {
       "date": "2010-01-01",
-      "value_millions": 3711756.0
+      "value_millions": 3753598.0
     },
     {
       "date": "2010-04-01",
-      "value_millions": 3418850.0
+      "value_millions": 3451171.0
     },
     {
       "date": "2010-07-01",
-      "value_millions": 3553034.0
+      "value_millions": 3590208.0
     },
     {
       "date": "2010-10-01",
-      "value_millions": 3908572.0
+      "value_millions": 3954979.0
     },
     {
       "date": "2011-01-01",
-      "value_millions": 4266644.0
+      "value_millions": 4306897.0
     },
     {
       "date": "2011-04-01",
-      "value_millions": 4102974.0
+      "value_millions": 4137274.0
     },
     {
       "date": "2011-07-01",
-      "value_millions": 3531149.0
+      "value_millions": 3569852.0
     },
     {
       "date": "2011-10-01",
-      "value_millions": 3845921.0
+      "value_millions": 3888592.0
     },
     {
       "date": "2012-01-01",
-      "value_millions": 4312996.0
+      "value_millions": 4356272.0
     },
     {
       "date": "2012-04-01",
-      "value_millions": 4339772.0
+      "value_millions": 4424684.0
     },
     {
       "date": "2012-07-01",
-      "value_millions": 4481859.0
+      "value_millions": 4556217.0
     },
     {
       "date": "2012-10-01",
-      "value_millions": 4470653.0
+      "value_millions": 4533332.0
     },
     {
       "date": "2013-01-01",
-      "value_millions": 5575851.0
+      "value_millions": 5640126.0
     },
     {
       "date": "2013-04-01",
-      "value_millions": 5859863.0
+      "value_millions": 5926394.0
     },
     {
       "date": "2013-07-01",
-      "value_millions": 5912969.0
+      "value_millions": 5991279.0
     },
     {
       "date": "2013-10-01",
-      "value_millions": 6232732.0
+      "value_millions": 6325927.0
     },
     {
       "date": "2014-01-01",
-      "value_millions": 6814375.0
+      "value_millions": 6908720.0
     },
     {
       "date": "2014-04-01",
-      "value_millions": 7090078.0
+      "value_millions": 7163627.0
     },
     {
       "date": "2014-07-01",
-      "value_millions": 7091329.0
+      "value_millions": 7171477.0
     },
     {
       "date": "2014-10-01",
-      "value_millions": 7793214.0
+      "value_millions": 7868914.0
     },
     {
       "date": "2015-01-01",
-      "value_millions": 7570546.0
+      "value_millions": 7649049.0
     },
     {
       "date": "2015-04-01",
-      "value_millions": 7481552.0
+      "value_millions": 7565676.0
     },
     {
       "date": "2015-07-01",
-      "value_millions": 7119680.0
+      "value_millions": 7219588.0
     },
     {
       "date": "2015-10-01",
-      "value_millions": 7465263.0
+      "value_millions": 7574751.0
     },
     {
       "date": "2016-01-01",
-      "value_millions": 7871162.0
+      "value_millions": 7986252.0
     },
     {
       "date": "2016-04-01",
-      "value_millions": 8250816.0
+      "value_millions": 8359215.0
     },
     {
       "date": "2016-07-01",
-      "value_millions": 8233515.0
+      "value_millions": 8352908.0
     },
     {
       "date": "2016-10-01",
-      "value_millions": 8529150.0
+      "value_millions": 8640033.0
     },
     {
       "date": "2017-01-01",
-      "value_millions": 8806749.0
+      "value_millions": 8934434.0
     },
     {
       "date": "2017-04-01",
-      "value_millions": 8801234.0
+      "value_millions": 8936791.0
     },
     {
       "date": "2017-07-01",
-      "value_millions": 8731199.0
+      "value_millions": 8875563.0
     },
     {
       "date": "2017-10-01",
-      "value_millions": 9388060.0
+      "value_millions": 9535292.0
     },
     {
       "date": "2018-01-01",
-      "value_millions": 9226960.0
+      "value_millions": 9358934.0
     },
     {
       "date": "2018-04-01",
-      "value_millions": 9776741.0
+      "value_millions": 9930233.0
     },
     {
       "date": "2018-07-01",
-      "value_millions": 10398267.0
+      "value_millions": 10541576.0
     },
     {
       "date": "2018-10-01",
-      "value_millions": 9008693.0
+      "value_millions": 9130497.0
     },
     {
       "date": "2019-01-01",
-      "value_millions": 10482074.0
+      "value_millions": 10622633.0
     },
     {
       "date": "2019-04-01",
-      "value_millions": 10730845.0
+      "value_millions": 10876417.0
     },
     {
       "date": "2019-07-01",
-      "value_millions": 10825362.0
+      "value_millions": 10970522.0
     },
     {
       "date": "2019-10-01",
-      "value_millions": 11456686.0
+      "value_millions": 11620442.0
     },
     {
       "date": "2020-01-01",
-      "value_millions": 8744748.0
+      "value_millions": 8881979.0
     },
     {
       "date": "2020-04-01",
-      "value_millions": 11273673.0
+      "value_millions": 11453028.0
     },
     {
       "date": "2020-07-01",
-      "value_millions": 12753446.0
+      "value_millions": 12948467.0
     },
     {
       "date": "2020-10-01",
-      "value_millions": 15249443.0
+      "value_millions": 15464638.0
     },
     {
       "date": "2021-01-01",
-      "value_millions": 17152706.0
+      "value_millions": 17391523.0
     },
     {
       "date": "2021-04-01",
-      "value_millions": 18992713.0
+      "value_millions": 19254182.0
     },
     {
       "date": "2021-07-01",
-      "value_millions": 19543891.0
+      "value_millions": 19827716.0
     },
     {
       "date": "2021-10-01",
-      "value_millions": 20691958.0
+      "value_millions": 20982263.0
     },
     {
       "date": "2022-01-01",
-      "value_millions": 20255375.0
+      "value_millions": 20489489.0
     },
     {
       "date": "2022-04-01",
-      "value_millions": 16531339.0
+      "value_millions": 16699483.0
     },
     {
       "date": "2022-07-01",
-      "value_millions": 16301147.0
+      "value_millions": 16454548.0
     },
     {
       "date": "2022-10-01",
-      "value_millions": 16616248.0
+      "value_millions": 16753763.0
     },
     {
       "date": "2023-01-01",
-      "value_millions": 17773296.0
+      "value_millions": 17889400.0
     },
     {
       "date": "2023-04-01",
-      "value_millions": 19262995.0
+      "value_millions": 19340807.0
     },
     {
       "date": "2023-07-01",
-      "value_millions": 18696568.0
+      "value_millions": 18724400.0
     },
     {
       "date": "2023-10-01",
-      "value_millions": 20788588.0
+      "value_millions": 20747384.0
     },
     {
       "date": "2024-01-01",
-      "value_millions": 22754818.0
+      "value_millions": 23018788.0
     },
     {
       "date": "2024-04-01",
-      "value_millions": 23608186.0
+      "value_millions": 23921137.0
     },
     {
       "date": "2024-07-01",
-      "value_millions": 25418030.0
+      "value_millions": 25723887.0
     },
     {
       "date": "2024-10-01",
-      "value_millions": 26824161.0
+      "value_millions": 27119476.0
     },
     {
       "date": "2025-01-01",
-      "value_millions": 25945202.0
+      "value_millions": 25976848.0
     },
     {
       "date": "2025-04-01",
-      "value_millions": 27883141.0
+      "value_millions": 28026435.0
     },
     {
       "date": "2025-07-01",
-      "value_millions": 30403319.0
+      "value_millions": 30598895.0
     },
     {
       "date": "2025-10-01",
-      "value_millions": 31250800.0
+      "value_millions": 31515348.0
     },
     {
       "date": "2026-01-01",
-      "value_millions": 31003033.0
+      "value_millions": 31322761.0
     },
     {
       "date": "2026-04-01",
-      "value_millions": 37676636.0
+      "value_millions": 39242574.0
+    },
+    {
+      "date": "2026-07-01",
+      "value_millions": 38547776.0
     }
   ],
   "ownership_pct": [
@@ -21627,45 +21687,45 @@
     },
     {
       "date": "1997-01-01",
-      "foreign": 6.579,
-      "mutual_fund": 19.366,
+      "foreign": 6.578,
+      "mutual_fund": 19.364,
       "etf": 0.03,
-      "private_pension": 13.869,
-      "state_pension": 9.287,
+      "private_pension": 13.867,
+      "state_pension": 9.286,
       "fed_pension": 0.221,
       "life_insurance": 2.241,
-      "pc_insurance": 1.643,
+      "pc_insurance": 1.642,
       "closed_end": 0.487,
       "broker_dealer": -0.304,
       "bank_mmf": 0.099,
-      "nonfin_corp": 7.172,
+      "nonfin_corp": 7.171,
       "other_holders": 0.55,
-      "household": 38.761
+      "household": 38.769
     },
     {
       "date": "1997-04-01",
-      "foreign": 6.846,
-      "mutual_fund": 19.749,
+      "foreign": 6.845,
+      "mutual_fund": 19.747,
       "etf": 0.034,
-      "private_pension": 13.629,
-      "state_pension": 9.006,
+      "private_pension": 13.627,
+      "state_pension": 9.005,
       "fed_pension": 0.235,
       "life_insurance": 2.187,
       "pc_insurance": 1.563,
       "closed_end": 0.466,
       "broker_dealer": -0.207,
       "bank_mmf": 0.091,
-      "nonfin_corp": 7.467,
+      "nonfin_corp": 7.466,
       "other_holders": 0.577,
-      "household": 38.358
+      "household": 38.365
     },
     {
       "date": "1997-07-01",
-      "foreign": 6.969,
-      "mutual_fund": 20.448,
+      "foreign": 6.968,
+      "mutual_fund": 20.446,
       "etf": 0.043,
-      "private_pension": 13.428,
-      "state_pension": 8.953,
+      "private_pension": 13.426,
+      "state_pension": 8.952,
       "fed_pension": 0.242,
       "life_insurance": 2.174,
       "pc_insurance": 1.495,
@@ -21674,109 +21734,109 @@
       "bank_mmf": 0.085,
       "nonfin_corp": 7.541,
       "other_holders": 0.62,
-      "household": 37.726
+      "household": 37.734
     },
     {
       "date": "1997-10-01",
-      "foreign": 7.111,
-      "mutual_fund": 20.028,
+      "foreign": 7.11,
+      "mutual_fund": 20.026,
       "etf": 0.057,
-      "private_pension": 12.666,
-      "state_pension": 8.919,
+      "private_pension": 12.664,
+      "state_pension": 8.918,
       "fed_pension": 0.254,
       "life_insurance": 2.139,
       "pc_insurance": 1.564,
       "closed_end": 0.42,
       "broker_dealer": -0.064,
       "bank_mmf": 0.091,
-      "nonfin_corp": 7.775,
+      "nonfin_corp": 7.774,
       "other_holders": 0.676,
-      "household": 38.364
+      "household": 38.372
     },
     {
       "date": "1998-01-01",
-      "foreign": 7.484,
-      "mutual_fund": 20.52,
+      "foreign": 7.483,
+      "mutual_fund": 20.518,
       "etf": 0.061,
-      "private_pension": 12.52,
-      "state_pension": 8.591,
+      "private_pension": 12.519,
+      "state_pension": 8.59,
       "fed_pension": 0.262,
-      "life_insurance": 2.09,
+      "life_insurance": 2.089,
       "pc_insurance": 1.475,
       "closed_end": 0.395,
       "broker_dealer": -0.03,
       "bank_mmf": 0.093,
-      "nonfin_corp": 7.989,
+      "nonfin_corp": 7.988,
       "other_holders": 0.663,
-      "household": 37.885
+      "household": 37.893
     },
     {
       "date": "1998-04-01",
-      "foreign": 7.636,
-      "mutual_fund": 20.772,
+      "foreign": 7.635,
+      "mutual_fund": 20.769,
       "etf": 0.067,
-      "private_pension": 12.028,
-      "state_pension": 8.491,
+      "private_pension": 12.027,
+      "state_pension": 8.49,
       "fed_pension": 0.276,
       "life_insurance": 2.089,
       "pc_insurance": 1.465,
       "closed_end": 0.372,
       "broker_dealer": -0.015,
       "bank_mmf": 0.097,
-      "nonfin_corp": 8.301,
-      "other_holders": 0.699,
-      "household": 37.721
+      "nonfin_corp": 8.299,
+      "other_holders": 0.698,
+      "household": 37.73
     },
     {
       "date": "1998-07-01",
-      "foreign": 7.704,
-      "mutual_fund": 20.322,
+      "foreign": 7.703,
+      "mutual_fund": 20.319,
       "etf": 0.081,
-      "private_pension": 11.69,
-      "state_pension": 8.387,
+      "private_pension": 11.689,
+      "state_pension": 8.386,
       "fed_pension": 0.284,
-      "life_insurance": 2.119,
+      "life_insurance": 2.118,
       "pc_insurance": 1.472,
       "closed_end": 0.344,
       "broker_dealer": -0.056,
       "bank_mmf": 0.108,
-      "nonfin_corp": 8.658,
+      "nonfin_corp": 8.657,
       "other_holders": 0.71,
-      "household": 38.177
+      "household": 38.187
     },
     {
       "date": "1998-10-01",
-      "foreign": 7.678,
-      "mutual_fund": 20.814,
+      "foreign": 7.677,
+      "mutual_fund": 20.811,
       "etf": 0.108,
-      "private_pension": 12.02,
-      "state_pension": 8.228,
-      "fed_pension": 0.298,
-      "life_insurance": 2.075,
-      "pc_insurance": 1.371,
+      "private_pension": 12.018,
+      "state_pension": 8.227,
+      "fed_pension": 0.297,
+      "life_insurance": 2.074,
+      "pc_insurance": 1.37,
       "closed_end": 0.329,
       "broker_dealer": 0.022,
       "bank_mmf": 0.105,
-      "nonfin_corp": 9.025,
+      "nonfin_corp": 9.023,
       "other_holders": 0.712,
-      "household": 37.215
+      "household": 37.227
     },
     {
       "date": "1999-01-01",
-      "foreign": 8.196,
-      "mutual_fund": 21.172,
+      "foreign": 8.194,
+      "mutual_fund": 21.168,
       "etf": 0.111,
-      "private_pension": 11.579,
-      "state_pension": 8.197,
+      "private_pension": 11.577,
+      "state_pension": 8.196,
       "fed_pension": 0.311,
-      "life_insurance": 2.133,
+      "life_insurance": 2.132,
       "pc_insurance": 1.335,
       "closed_end": 0.34,
       "broker_dealer": 0.013,
       "bank_mmf": 0.11,
-      "nonfin_corp": 9.95,
+      "nonfin_corp": 9.948,
       "other_holders": 0.692,
-      "household": 35.861
+      "household": 35.873
     },
     {
       "date": "1999-04-01",
@@ -21797,266 +21857,266 @@
     },
     {
       "date": "1999-07-01",
-      "foreign": 8.221,
-      "mutual_fund": 21.887,
+      "foreign": 8.219,
+      "mutual_fund": 21.883,
       "etf": 0.139,
-      "private_pension": 10.506,
-      "state_pension": 8.131,
+      "private_pension": 10.504,
+      "state_pension": 8.13,
       "fed_pension": 0.32,
-      "life_insurance": 2.191,
+      "life_insurance": 2.19,
       "pc_insurance": 1.256,
       "closed_end": 0.242,
       "broker_dealer": -0.08,
-      "bank_mmf": 0.105,
-      "nonfin_corp": 11.211,
+      "bank_mmf": 0.104,
+      "nonfin_corp": 11.209,
       "other_holders": 0.67,
-      "household": 35.201
+      "household": 35.213
     },
     {
       "date": "1999-10-01",
-      "foreign": 7.985,
-      "mutual_fund": 22.59,
+      "foreign": 7.984,
+      "mutual_fund": 22.587,
       "etf": 0.188,
-      "private_pension": 10.052,
-      "state_pension": 7.832,
+      "private_pension": 10.051,
+      "state_pension": 7.831,
       "fed_pension": 0.317,
-      "life_insurance": 2.133,
+      "life_insurance": 2.132,
       "pc_insurance": 1.158,
       "closed_end": 0.229,
       "broker_dealer": -0.007,
       "bank_mmf": 0.099,
-      "nonfin_corp": 11.545,
-      "other_holders": 0.571,
-      "household": 35.308
+      "nonfin_corp": 11.544,
+      "other_holders": 0.57,
+      "household": 35.317
     },
     {
       "date": "2000-01-01",
-      "foreign": 8.056,
-      "mutual_fund": 23.511,
+      "foreign": 8.055,
+      "mutual_fund": 23.508,
       "etf": 0.195,
-      "private_pension": 10.327,
-      "state_pension": 7.676,
+      "private_pension": 10.326,
+      "state_pension": 7.675,
       "fed_pension": 0.32,
-      "life_insurance": 2.095,
+      "life_insurance": 2.094,
       "pc_insurance": 1.089,
       "closed_end": 0.222,
       "broker_dealer": 0.026,
       "bank_mmf": 0.097,
-      "nonfin_corp": 10.986,
+      "nonfin_corp": 10.984,
       "other_holders": 0.539,
-      "household": 34.862
+      "household": 34.871
     },
     {
       "date": "2000-04-01",
-      "foreign": 8.381,
-      "mutual_fund": 23.613,
+      "foreign": 8.38,
+      "mutual_fund": 23.61,
       "etf": 0.254,
-      "private_pension": 10.51,
-      "state_pension": 7.757,
+      "private_pension": 10.509,
+      "state_pension": 7.756,
       "fed_pension": 0.331,
       "life_insurance": 2.115,
       "pc_insurance": 1.126,
       "closed_end": 0.226,
       "broker_dealer": 0.044,
       "bank_mmf": 0.099,
-      "nonfin_corp": 10.865,
-      "other_holders": 0.552,
-      "household": 34.127
+      "nonfin_corp": 10.863,
+      "other_holders": 0.551,
+      "household": 34.135
     },
     {
       "date": "2000-07-01",
-      "foreign": 8.518,
-      "mutual_fund": 23.773,
+      "foreign": 8.517,
+      "mutual_fund": 23.77,
       "etf": 0.273,
-      "private_pension": 10.65,
-      "state_pension": 7.844,
+      "private_pension": 10.649,
+      "state_pension": 7.843,
       "fed_pension": 0.333,
       "life_insurance": 2.118,
       "pc_insurance": 1.098,
       "closed_end": 0.215,
       "broker_dealer": 0.091,
       "bank_mmf": 0.105,
-      "nonfin_corp": 10.471,
+      "nonfin_corp": 10.47,
       "other_holders": 0.544,
-      "household": 33.968
+      "household": 33.976
     },
     {
       "date": "2000-10-01",
-      "foreign": 9.045,
-      "mutual_fund": 23.857,
+      "foreign": 9.043,
+      "mutual_fund": 23.854,
       "etf": 0.4,
-      "private_pension": 11.122,
-      "state_pension": 7.923,
+      "private_pension": 11.121,
+      "state_pension": 7.922,
       "fed_pension": 0.345,
       "life_insurance": 2.163,
       "pc_insurance": 1.19,
       "closed_end": 0.223,
       "broker_dealer": 0.102,
       "bank_mmf": 0.113,
-      "nonfin_corp": 10.478,
-      "other_holders": 0.594,
-      "household": 32.445
+      "nonfin_corp": 10.477,
+      "other_holders": 0.593,
+      "household": 32.454
     },
     {
       "date": "2001-01-01",
-      "foreign": 9.303,
-      "mutual_fund": 23.207,
-      "etf": 0.455,
-      "private_pension": 11.374,
-      "state_pension": 8.167,
+      "foreign": 9.301,
+      "mutual_fund": 23.203,
+      "etf": 0.454,
+      "private_pension": 11.372,
+      "state_pension": 8.166,
       "fed_pension": 0.338,
-      "life_insurance": 2.159,
+      "life_insurance": 2.158,
       "pc_insurance": 1.193,
       "closed_end": 0.224,
       "broker_dealer": 0.093,
       "bank_mmf": 0.124,
-      "nonfin_corp": 10.036,
+      "nonfin_corp": 10.034,
       "other_holders": 0.659,
-      "household": 32.669
+      "household": 32.681
     },
     {
       "date": "2001-04-01",
-      "foreign": 9.447,
-      "mutual_fund": 23.361,
+      "foreign": 9.445,
+      "mutual_fund": 23.357,
       "etf": 0.484,
-      "private_pension": 11.538,
-      "state_pension": 8.114,
+      "private_pension": 11.536,
+      "state_pension": 8.113,
       "fed_pension": 0.338,
-      "life_insurance": 2.131,
+      "life_insurance": 2.13,
       "pc_insurance": 1.162,
       "closed_end": 0.217,
       "broker_dealer": 0.101,
       "bank_mmf": 0.124,
-      "nonfin_corp": 9.504,
+      "nonfin_corp": 9.502,
       "other_holders": 0.611,
-      "household": 32.868
+      "household": 32.881
     },
     {
       "date": "2001-07-01",
-      "foreign": 9.698,
-      "mutual_fund": 22.773,
+      "foreign": 9.696,
+      "mutual_fund": 22.768,
       "etf": 0.487,
-      "private_pension": 12.094,
-      "state_pension": 8.518,
+      "private_pension": 12.092,
+      "state_pension": 8.516,
       "fed_pension": 0.331,
-      "life_insurance": 2.229,
-      "pc_insurance": 1.258,
+      "life_insurance": 2.228,
+      "pc_insurance": 1.257,
       "closed_end": 0.22,
       "broker_dealer": 0.016,
       "bank_mmf": 0.147,
-      "nonfin_corp": 9.184,
+      "nonfin_corp": 9.183,
       "other_holders": 0.7,
-      "household": 32.346
+      "household": 32.358
     },
     {
       "date": "2001-10-01",
-      "foreign": 9.756,
-      "mutual_fund": 23.184,
+      "foreign": 9.755,
+      "mutual_fund": 23.18,
       "etf": 0.562,
-      "private_pension": 12.084,
-      "state_pension": 8.531,
+      "private_pension": 12.082,
+      "state_pension": 8.529,
       "fed_pension": 0.332,
-      "life_insurance": 2.065,
+      "life_insurance": 2.064,
       "pc_insurance": 1.195,
       "closed_end": 0.21,
       "broker_dealer": 0.088,
       "bank_mmf": 0.139,
-      "nonfin_corp": 8.709,
-      "other_holders": 0.622,
-      "household": 32.524
+      "nonfin_corp": 8.708,
+      "other_holders": 0.621,
+      "household": 32.535
     },
     {
       "date": "2002-01-01",
-      "foreign": 9.877,
-      "mutual_fund": 23.359,
+      "foreign": 9.875,
+      "mutual_fund": 23.356,
       "etf": 0.59,
-      "private_pension": 11.891,
-      "state_pension": 8.652,
+      "private_pension": 11.889,
+      "state_pension": 8.65,
       "fed_pension": 0.338,
       "life_insurance": 2.057,
       "pc_insurance": 1.199,
       "closed_end": 0.207,
       "broker_dealer": 0.017,
       "bank_mmf": 0.135,
-      "nonfin_corp": 8.594,
+      "nonfin_corp": 8.592,
       "other_holders": 0.598,
-      "household": 32.486
+      "household": 32.495
     },
     {
       "date": "2002-04-01",
-      "foreign": 9.683,
-      "mutual_fund": 23.437,
+      "foreign": 9.682,
+      "mutual_fund": 23.434,
       "etf": 0.673,
-      "private_pension": 11.928,
-      "state_pension": 8.616,
+      "private_pension": 11.927,
+      "state_pension": 8.615,
       "fed_pension": 0.335,
-      "life_insurance": 2.161,
-      "pc_insurance": 1.264,
+      "life_insurance": 2.16,
+      "pc_insurance": 1.263,
       "closed_end": 0.229,
       "broker_dealer": 0.039,
       "bank_mmf": 0.143,
-      "nonfin_corp": 8.383,
+      "nonfin_corp": 8.382,
       "other_holders": 0.658,
-      "household": 32.452
+      "household": 32.458
     },
     {
       "date": "2002-07-01",
-      "foreign": 9.824,
-      "mutual_fund": 22.599,
+      "foreign": 9.823,
+      "mutual_fund": 22.597,
       "etf": 0.707,
-      "private_pension": 12.437,
-      "state_pension": 9.714,
+      "private_pension": 12.435,
+      "state_pension": 9.713,
       "fed_pension": 0.334,
-      "life_insurance": 2.235,
+      "life_insurance": 2.234,
       "pc_insurance": 1.344,
       "closed_end": 0.277,
       "broker_dealer": -0.102,
       "bank_mmf": 0.153,
-      "nonfin_corp": 8.234,
+      "nonfin_corp": 8.233,
       "other_holders": 0.759,
-      "household": 31.485
+      "household": 31.493
     },
     {
       "date": "2002-10-01",
-      "foreign": 10.402,
-      "mutual_fund": 22.75,
+      "foreign": 10.401,
+      "mutual_fund": 22.748,
       "etf": 0.831,
-      "private_pension": 12.635,
-      "state_pension": 9.108,
+      "private_pension": 12.633,
+      "state_pension": 9.107,
       "fed_pension": 0.413,
       "life_insurance": 2.24,
       "pc_insurance": 1.316,
       "closed_end": 0.284,
       "broker_dealer": 0.045,
       "bank_mmf": 0.162,
-      "nonfin_corp": 8.328,
+      "nonfin_corp": 8.327,
       "other_holders": 0.7,
-      "household": 30.785
+      "household": 30.792
     },
     {
       "date": "2003-01-01",
-      "foreign": 10.556,
-      "mutual_fund": 22.527,
+      "foreign": 10.555,
+      "mutual_fund": 22.525,
       "etf": 0.848,
-      "private_pension": 13.251,
-      "state_pension": 9.775,
+      "private_pension": 13.25,
+      "state_pension": 9.774,
       "fed_pension": 0.491,
-      "life_insurance": 2.286,
+      "life_insurance": 2.285,
       "pc_insurance": 1.31,
       "closed_end": 0.294,
       "broker_dealer": -0.056,
       "bank_mmf": 0.165,
       "nonfin_corp": 8.057,
       "other_holders": 0.722,
-      "household": 29.772
+      "household": 29.78
     },
     {
       "date": "2003-04-01",
-      "foreign": 10.958,
-      "mutual_fund": 23.271,
+      "foreign": 10.957,
+      "mutual_fund": 23.268,
       "etf": 0.891,
-      "private_pension": 13.273,
-      "state_pension": 8.647,
+      "private_pension": 13.272,
+      "state_pension": 8.646,
       "fed_pension": 0.508,
       "life_insurance": 2.222,
       "pc_insurance": 1.253,
@@ -22065,32 +22125,32 @@
       "bank_mmf": 0.166,
       "nonfin_corp": 7.794,
       "other_holders": 0.662,
-      "household": 30.062
+      "household": 30.069
     },
     {
       "date": "2003-07-01",
-      "foreign": 10.803,
-      "mutual_fund": 23.907,
+      "foreign": 10.802,
+      "mutual_fund": 23.905,
       "etf": 0.842,
-      "private_pension": 13.102,
-      "state_pension": 8.636,
+      "private_pension": 13.1,
+      "state_pension": 8.635,
       "fed_pension": 0.487,
       "life_insurance": 2.211,
       "pc_insurance": 1.237,
       "closed_end": 0.332,
       "broker_dealer": -0.007,
       "bank_mmf": 0.172,
-      "nonfin_corp": 7.444,
+      "nonfin_corp": 7.443,
       "other_holders": 0.648,
-      "household": 30.186
+      "household": 30.193
     },
     {
       "date": "2003-10-01",
-      "foreign": 11.123,
-      "mutual_fund": 24.67,
+      "foreign": 11.122,
+      "mutual_fund": 24.668,
       "etf": 0.959,
-      "private_pension": 12.902,
-      "state_pension": 8.225,
+      "private_pension": 12.901,
+      "state_pension": 8.224,
       "fed_pension": 0.518,
       "life_insurance": 2.136,
       "pc_insurance": 1.213,
@@ -22098,1538 +22158,1555 @@
       "broker_dealer": 0.047,
       "bank_mmf": 0.165,
       "nonfin_corp": 7.256,
-      "other_holders": 0.616,
-      "household": 29.822
+      "other_holders": 0.617,
+      "household": 29.828
     },
     {
       "date": "2004-01-01",
-      "foreign": 10.891,
-      "mutual_fund": 25.036,
+      "foreign": 10.89,
+      "mutual_fund": 25.033,
       "etf": 0.982,
-      "private_pension": 12.785,
-      "state_pension": 7.778,
+      "private_pension": 12.784,
+      "state_pension": 7.777,
       "fed_pension": 0.529,
       "life_insurance": 2.134,
       "pc_insurance": 1.201,
       "closed_end": 0.422,
       "broker_dealer": 0.109,
       "bank_mmf": 0.167,
-      "nonfin_corp": 7.083,
-      "other_holders": 0.618,
-      "household": 30.265
+      "nonfin_corp": 7.082,
+      "other_holders": 0.615,
+      "household": 30.274
     },
     {
       "date": "2004-04-01",
-      "foreign": 11.036,
-      "mutual_fund": 25.155,
+      "foreign": 11.035,
+      "mutual_fund": 25.153,
       "etf": 1.072,
-      "private_pension": 12.662,
-      "state_pension": 8.081,
+      "private_pension": 12.661,
+      "state_pension": 8.08,
       "fed_pension": 0.536,
       "life_insurance": 2.132,
       "pc_insurance": 1.204,
       "closed_end": 0.443,
       "broker_dealer": -0.008,
       "bank_mmf": 0.159,
-      "nonfin_corp": 7.103,
+      "nonfin_corp": 7.102,
       "other_holders": 0.576,
-      "household": 29.85
+      "household": 29.855
     },
     {
       "date": "2004-07-01",
-      "foreign": 11.03,
-      "mutual_fund": 25.427,
-      "etf": 1.103,
-      "private_pension": 12.857,
-      "state_pension": 7.979,
-      "fed_pension": 0.544,
-      "life_insurance": 2.164,
-      "pc_insurance": 1.224,
-      "closed_end": 0.473,
+      "foreign": 11.01,
+      "mutual_fund": 25.38,
+      "etf": 1.101,
+      "private_pension": 12.833,
+      "state_pension": 7.964,
+      "fed_pension": 0.543,
+      "life_insurance": 2.16,
+      "pc_insurance": 1.222,
+      "closed_end": 0.472,
       "broker_dealer": -0.027,
       "bank_mmf": 0.161,
-      "nonfin_corp": 7.07,
-      "other_holders": 0.643,
-      "household": 29.352
+      "nonfin_corp": 7.057,
+      "other_holders": 0.64,
+      "household": 29.484
     },
     {
       "date": "2004-10-01",
-      "foreign": 11.323,
-      "mutual_fund": 26.05,
-      "etf": 1.263,
-      "private_pension": 12.722,
-      "state_pension": 8.533,
-      "fed_pension": 0.57,
-      "life_insurance": 2.127,
-      "pc_insurance": 1.176,
+      "foreign": 11.301,
+      "mutual_fund": 25.998,
+      "etf": 1.26,
+      "private_pension": 12.697,
+      "state_pension": 8.516,
+      "fed_pension": 0.569,
+      "life_insurance": 2.123,
+      "pc_insurance": 1.173,
       "closed_end": 0.474,
       "broker_dealer": 0.124,
       "bank_mmf": 0.153,
-      "nonfin_corp": 7.041,
-      "other_holders": 0.528,
-      "household": 27.917
+      "nonfin_corp": 7.027,
+      "other_holders": 0.527,
+      "household": 28.06
     },
     {
       "date": "2005-01-01",
-      "foreign": 11.365,
-      "mutual_fund": 26.202,
-      "etf": 1.278,
-      "private_pension": 12.561,
-      "state_pension": 8.664,
-      "fed_pension": 0.581,
-      "life_insurance": 2.138,
-      "pc_insurance": 1.156,
-      "closed_end": 0.517,
-      "broker_dealer": 0.103,
-      "bank_mmf": 0.15,
-      "nonfin_corp": 6.685,
-      "other_holders": 0.52,
-      "household": 28.08
+      "foreign": 11.346,
+      "mutual_fund": 26.157,
+      "etf": 1.276,
+      "private_pension": 12.54,
+      "state_pension": 8.649,
+      "fed_pension": 0.58,
+      "life_insurance": 2.134,
+      "pc_insurance": 1.154,
+      "closed_end": 0.516,
+      "broker_dealer": 0.102,
+      "bank_mmf": 0.149,
+      "nonfin_corp": 6.673,
+      "other_holders": 0.518,
+      "household": 28.205
     },
     {
       "date": "2005-04-01",
-      "foreign": 11.314,
-      "mutual_fund": 26.321,
-      "etf": 1.321,
-      "private_pension": 12.459,
-      "state_pension": 8.557,
-      "fed_pension": 0.581,
-      "life_insurance": 2.114,
-      "pc_insurance": 1.145,
-      "closed_end": 0.547,
+      "foreign": 11.294,
+      "mutual_fund": 26.274,
+      "etf": 1.318,
+      "private_pension": 12.437,
+      "state_pension": 8.541,
+      "fed_pension": 0.58,
+      "life_insurance": 2.11,
+      "pc_insurance": 1.143,
+      "closed_end": 0.546,
       "broker_dealer": 0.087,
-      "bank_mmf": 0.152,
-      "nonfin_corp": 6.321,
-      "other_holders": 0.543,
-      "household": 28.54
+      "bank_mmf": 0.151,
+      "nonfin_corp": 6.309,
+      "other_holders": 0.542,
+      "household": 28.669
     },
     {
       "date": "2005-07-01",
-      "foreign": 11.472,
-      "mutual_fund": 27.176,
-      "etf": 1.366,
-      "private_pension": 12.492,
-      "state_pension": 8.374,
-      "fed_pension": 0.602,
-      "life_insurance": 2.094,
-      "pc_insurance": 1.139,
-      "closed_end": 0.573,
+      "foreign": 11.449,
+      "mutual_fund": 27.122,
+      "etf": 1.363,
+      "private_pension": 12.467,
+      "state_pension": 8.357,
+      "fed_pension": 0.601,
+      "life_insurance": 2.089,
+      "pc_insurance": 1.137,
+      "closed_end": 0.572,
       "broker_dealer": 0.08,
       "bank_mmf": 0.15,
-      "nonfin_corp": 6.061,
-      "other_holders": 0.579,
-      "household": 27.842
+      "nonfin_corp": 6.048,
+      "other_holders": 0.578,
+      "household": 27.988
     },
     {
       "date": "2005-10-01",
-      "foreign": 11.636,
-      "mutual_fund": 27.785,
-      "etf": 1.544,
-      "private_pension": 12.57,
-      "state_pension": 8.407,
-      "fed_pension": 0.619,
-      "life_insurance": 2.09,
-      "pc_insurance": 1.131,
-      "closed_end": 0.576,
-      "broker_dealer": 0.318,
+      "foreign": 11.611,
+      "mutual_fund": 27.724,
+      "etf": 1.541,
+      "private_pension": 12.543,
+      "state_pension": 8.388,
+      "fed_pension": 0.618,
+      "life_insurance": 2.085,
+      "pc_insurance": 1.128,
+      "closed_end": 0.575,
+      "broker_dealer": 0.317,
       "bank_mmf": 0.148,
-      "nonfin_corp": 5.818,
-      "other_holders": 0.57,
-      "household": 26.788
+      "nonfin_corp": 5.805,
+      "other_holders": 0.569,
+      "household": 26.948
     },
     {
       "date": "2006-01-01",
-      "foreign": 11.636,
-      "mutual_fund": 28.062,
-      "etf": 1.577,
-      "private_pension": 9.608,
-      "state_pension": 8.746,
-      "fed_pension": 0.625,
-      "life_insurance": 2.066,
-      "pc_insurance": 1.087,
-      "closed_end": 0.562,
-      "broker_dealer": 0.37,
+      "foreign": 11.616,
+      "mutual_fund": 28.014,
+      "etf": 1.574,
+      "private_pension": 9.592,
+      "state_pension": 8.731,
+      "fed_pension": 0.624,
+      "life_insurance": 2.062,
+      "pc_insurance": 1.085,
+      "closed_end": 0.561,
+      "broker_dealer": 0.369,
       "bank_mmf": 0.145,
-      "nonfin_corp": 5.381,
-      "other_holders": 0.495,
-      "household": 29.64
+      "nonfin_corp": 5.372,
+      "other_holders": 0.499,
+      "household": 29.756
     },
     {
       "date": "2006-04-01",
-      "foreign": 11.875,
-      "mutual_fund": 28.407,
-      "etf": 1.688,
-      "private_pension": 9.6,
-      "state_pension": 8.773,
-      "fed_pension": 0.631,
-      "life_insurance": 2.086,
-      "pc_insurance": 1.104,
-      "closed_end": 0.57,
+      "foreign": 11.852,
+      "mutual_fund": 28.35,
+      "etf": 1.685,
+      "private_pension": 9.581,
+      "state_pension": 8.756,
+      "fed_pension": 0.629,
+      "life_insurance": 2.082,
+      "pc_insurance": 1.102,
+      "closed_end": 0.568,
       "broker_dealer": 0.296,
       "bank_mmf": 0.143,
-      "nonfin_corp": 5.159,
-      "other_holders": 0.524,
-      "household": 29.144
+      "nonfin_corp": 5.149,
+      "other_holders": 0.523,
+      "household": 29.285
     },
     {
       "date": "2006-07-01",
-      "foreign": 12.281,
-      "mutual_fund": 28.544,
-      "etf": 1.706,
-      "private_pension": 9.593,
-      "state_pension": 8.615,
-      "fed_pension": 0.647,
-      "life_insurance": 2.099,
-      "pc_insurance": 1.112,
-      "closed_end": 0.574,
-      "broker_dealer": 0.308,
+      "foreign": 12.26,
+      "mutual_fund": 28.494,
+      "etf": 1.703,
+      "private_pension": 9.576,
+      "state_pension": 8.6,
+      "fed_pension": 0.646,
+      "life_insurance": 2.095,
+      "pc_insurance": 1.11,
+      "closed_end": 0.573,
+      "broker_dealer": 0.307,
       "bank_mmf": 0.143,
-      "nonfin_corp": 4.961,
-      "other_holders": 0.535,
-      "household": 28.882
+      "nonfin_corp": 4.952,
+      "other_holders": 0.534,
+      "household": 29.008
     },
     {
       "date": "2006-10-01",
-      "foreign": 12.392,
-      "mutual_fund": 29.19,
-      "etf": 1.876,
-      "private_pension": 9.572,
-      "state_pension": 8.4,
-      "fed_pension": 0.67,
-      "life_insurance": 2.24,
-      "pc_insurance": 1.122,
-      "closed_end": 0.589,
-      "broker_dealer": 0.414,
+      "foreign": 12.369,
+      "mutual_fund": 29.136,
+      "etf": 1.873,
+      "private_pension": 9.555,
+      "state_pension": 8.384,
+      "fed_pension": 0.669,
+      "life_insurance": 2.236,
+      "pc_insurance": 1.12,
+      "closed_end": 0.588,
+      "broker_dealer": 0.413,
       "bank_mmf": 0.148,
-      "nonfin_corp": 4.67,
-      "other_holders": 0.516,
-      "household": 28.2
+      "nonfin_corp": 4.661,
+      "other_holders": 0.515,
+      "household": 28.333
     },
     {
       "date": "2007-01-01",
-      "foreign": 12.26,
-      "mutual_fund": 29.394,
-      "etf": 1.907,
-      "private_pension": 9.395,
-      "state_pension": 8.255,
-      "fed_pension": 0.665,
-      "life_insurance": 2.229,
-      "pc_insurance": 1.099,
-      "closed_end": 0.643,
-      "broker_dealer": 0.422,
+      "foreign": 12.239,
+      "mutual_fund": 29.342,
+      "etf": 1.904,
+      "private_pension": 9.379,
+      "state_pension": 8.24,
+      "fed_pension": 0.664,
+      "life_insurance": 2.225,
+      "pc_insurance": 1.098,
+      "closed_end": 0.641,
+      "broker_dealer": 0.421,
       "bank_mmf": 0.139,
-      "nonfin_corp": 4.593,
-      "other_holders": 0.531,
-      "household": 28.467
+      "nonfin_corp": 4.585,
+      "other_holders": 0.532,
+      "household": 28.591
     },
     {
       "date": "2007-04-01",
-      "foreign": 12.988,
-      "mutual_fund": 30.373,
-      "etf": 2.009,
-      "private_pension": 9.545,
-      "state_pension": 8.505,
-      "fed_pension": 0.69,
-      "life_insurance": 2.245,
-      "pc_insurance": 1.12,
-      "closed_end": 0.665,
-      "broker_dealer": 0.454,
+      "foreign": 12.963,
+      "mutual_fund": 30.315,
+      "etf": 2.006,
+      "private_pension": 9.527,
+      "state_pension": 8.489,
+      "fed_pension": 0.689,
+      "life_insurance": 2.241,
+      "pc_insurance": 1.118,
+      "closed_end": 0.663,
+      "broker_dealer": 0.453,
       "bank_mmf": 0.145,
-      "nonfin_corp": 4.72,
-      "other_holders": 0.476,
-      "household": 26.065
+      "nonfin_corp": 4.711,
+      "other_holders": 0.475,
+      "household": 26.206
     },
     {
       "date": "2007-07-01",
-      "foreign": 13.328,
-      "mutual_fund": 31.029,
-      "etf": 2.257,
-      "private_pension": 9.605,
-      "state_pension": 8.515,
-      "fed_pension": 0.697,
-      "life_insurance": 2.27,
-      "pc_insurance": 1.138,
-      "closed_end": 0.69,
-      "broker_dealer": 0.537,
+      "foreign": 13.301,
+      "mutual_fund": 30.966,
+      "etf": 2.252,
+      "private_pension": 9.586,
+      "state_pension": 8.497,
+      "fed_pension": 0.696,
+      "life_insurance": 2.266,
+      "pc_insurance": 1.136,
+      "closed_end": 0.689,
+      "broker_dealer": 0.536,
       "bank_mmf": 0.156,
-      "nonfin_corp": 4.822,
-      "other_holders": 0.517,
-      "household": 24.436
+      "nonfin_corp": 4.812,
+      "other_holders": 0.518,
+      "household": 24.589
     },
     {
       "date": "2007-10-01",
-      "foreign": 14.031,
-      "mutual_fund": 31.406,
-      "etf": 2.588,
-      "private_pension": 9.694,
-      "state_pension": 8.736,
-      "fed_pension": 0.716,
-      "life_insurance": 2.281,
-      "pc_insurance": 1.127,
-      "closed_end": 0.69,
-      "broker_dealer": 0.655,
-      "bank_mmf": 0.16,
-      "nonfin_corp": 4.908,
-      "other_holders": 0.546,
-      "household": 22.461
+      "foreign": 13.995,
+      "mutual_fund": 31.326,
+      "etf": 2.581,
+      "private_pension": 9.67,
+      "state_pension": 8.714,
+      "fed_pension": 0.715,
+      "life_insurance": 2.276,
+      "pc_insurance": 1.124,
+      "closed_end": 0.688,
+      "broker_dealer": 0.653,
+      "bank_mmf": 0.159,
+      "nonfin_corp": 4.895,
+      "other_holders": 0.55,
+      "household": 22.654
     },
     {
       "date": "2008-01-01",
-      "foreign": 14.267,
-      "mutual_fund": 30.975,
-      "etf": 2.569,
-      "private_pension": 9.581,
-      "state_pension": 9.024,
-      "fed_pension": 0.68,
-      "life_insurance": 2.258,
-      "pc_insurance": 1.127,
-      "closed_end": 0.674,
-      "broker_dealer": 0.4,
-      "bank_mmf": 0.166,
-      "nonfin_corp": 5.131,
-      "other_holders": 0.583,
-      "household": 22.567
+      "foreign": 14.241,
+      "mutual_fund": 30.919,
+      "etf": 2.564,
+      "private_pension": 9.564,
+      "state_pension": 9.007,
+      "fed_pension": 0.678,
+      "life_insurance": 2.254,
+      "pc_insurance": 1.125,
+      "closed_end": 0.673,
+      "broker_dealer": 0.399,
+      "bank_mmf": 0.165,
+      "nonfin_corp": 5.121,
+      "other_holders": 0.586,
+      "household": 22.703
     },
     {
       "date": "2008-04-01",
-      "foreign": 14.482,
-      "mutual_fund": 31.74,
-      "etf": 2.639,
-      "private_pension": 9.729,
-      "state_pension": 9.488,
-      "fed_pension": 0.699,
-      "life_insurance": 2.257,
-      "pc_insurance": 1.15,
-      "closed_end": 0.664,
-      "broker_dealer": 0.558,
+      "foreign": 14.451,
+      "mutual_fund": 31.671,
+      "etf": 2.633,
+      "private_pension": 9.708,
+      "state_pension": 9.467,
+      "fed_pension": 0.697,
+      "life_insurance": 2.252,
+      "pc_insurance": 1.147,
+      "closed_end": 0.663,
+      "broker_dealer": 0.557,
       "bank_mmf": 0.166,
-      "nonfin_corp": 5.422,
-      "other_holders": 0.572,
-      "household": 20.435
+      "nonfin_corp": 5.41,
+      "other_holders": 0.571,
+      "household": 20.607
     },
     {
       "date": "2008-07-01",
-      "foreign": 14.538,
-      "mutual_fund": 29.308,
-      "etf": 2.868,
-      "private_pension": 9.666,
-      "state_pension": 9.357,
-      "fed_pension": 0.651,
-      "life_insurance": 2.278,
-      "pc_insurance": 1.238,
-      "closed_end": 0.578,
-      "broker_dealer": 0.496,
-      "bank_mmf": 0.152,
-      "nonfin_corp": 5.674,
-      "other_holders": 0.876,
-      "household": 22.321
+      "foreign": 14.512,
+      "mutual_fund": 29.255,
+      "etf": 2.863,
+      "private_pension": 9.649,
+      "state_pension": 9.34,
+      "fed_pension": 0.65,
+      "life_insurance": 2.273,
+      "pc_insurance": 1.236,
+      "closed_end": 0.577,
+      "broker_dealer": 0.495,
+      "bank_mmf": 0.151,
+      "nonfin_corp": 5.663,
+      "other_holders": 0.884,
+      "household": 22.451
     },
     {
       "date": "2008-10-01",
-      "foreign": 14.053,
-      "mutual_fund": 27.207,
-      "etf": 3.192,
-      "private_pension": 9.285,
-      "state_pension": 9.46,
-      "fed_pension": 0.632,
-      "life_insurance": 2.337,
-      "pc_insurance": 1.427,
-      "closed_end": 0.526,
-      "broker_dealer": 0.514,
-      "bank_mmf": 0.162,
-      "nonfin_corp": 5.764,
-      "other_holders": 2.669,
-      "household": 22.772
+      "foreign": 14.029,
+      "mutual_fund": 27.16,
+      "etf": 3.186,
+      "private_pension": 9.268,
+      "state_pension": 9.444,
+      "fed_pension": 0.631,
+      "life_insurance": 2.333,
+      "pc_insurance": 1.425,
+      "closed_end": 0.525,
+      "broker_dealer": 0.513,
+      "bank_mmf": 0.161,
+      "nonfin_corp": 5.754,
+      "other_holders": 2.672,
+      "household": 22.899
     },
     {
       "date": "2009-01-01",
-      "foreign": 14.014,
-      "mutual_fund": 27.478,
-      "etf": 2.96,
-      "private_pension": 9.096,
-      "state_pension": 9.984,
-      "fed_pension": 0.624,
-      "life_insurance": 2.122,
-      "pc_insurance": 1.37,
-      "closed_end": 0.531,
-      "broker_dealer": 0.244,
+      "foreign": 13.983,
+      "mutual_fund": 27.418,
+      "etf": 2.953,
+      "private_pension": 9.076,
+      "state_pension": 9.962,
+      "fed_pension": 0.622,
+      "life_insurance": 2.117,
+      "pc_insurance": 1.367,
+      "closed_end": 0.53,
+      "broker_dealer": 0.243,
       "bank_mmf": 0.198,
-      "nonfin_corp": 5.555,
-      "other_holders": 3.432,
-      "household": 22.393
+      "nonfin_corp": 5.543,
+      "other_holders": 3.424,
+      "household": 22.562
     },
     {
       "date": "2009-04-01",
-      "foreign": 14.45,
-      "mutual_fund": 28.902,
-      "etf": 3.187,
-      "private_pension": 9.004,
-      "state_pension": 9.211,
-      "fed_pension": 0.664,
-      "life_insurance": 2.063,
-      "pc_insurance": 1.35,
-      "closed_end": 0.531,
-      "broker_dealer": 0.278,
-      "bank_mmf": 0.169,
-      "nonfin_corp": 5.379,
-      "other_holders": 2.763,
-      "household": 22.049
+      "foreign": 14.417,
+      "mutual_fund": 28.837,
+      "etf": 3.18,
+      "private_pension": 8.984,
+      "state_pension": 9.19,
+      "fed_pension": 0.662,
+      "life_insurance": 2.059,
+      "pc_insurance": 1.347,
+      "closed_end": 0.529,
+      "broker_dealer": 0.277,
+      "bank_mmf": 0.168,
+      "nonfin_corp": 5.367,
+      "other_holders": 2.757,
+      "household": 22.225
     },
     {
       "date": "2009-07-01",
-      "foreign": 14.962,
-      "mutual_fund": 29.554,
-      "etf": 3.274,
-      "private_pension": 8.869,
-      "state_pension": 9.196,
-      "fed_pension": 0.678,
-      "life_insurance": 1.994,
-      "pc_insurance": 1.365,
-      "closed_end": 0.512,
-      "broker_dealer": 0.284,
+      "foreign": 14.927,
+      "mutual_fund": 29.485,
+      "etf": 3.267,
+      "private_pension": 8.848,
+      "state_pension": 9.175,
+      "fed_pension": 0.676,
+      "life_insurance": 1.989,
+      "pc_insurance": 1.362,
+      "closed_end": 0.511,
+      "broker_dealer": 0.283,
       "bank_mmf": 0.154,
-      "nonfin_corp": 5.175,
-      "other_holders": 2.52,
-      "household": 21.462
+      "nonfin_corp": 5.163,
+      "other_holders": 2.519,
+      "household": 21.642
     },
     {
       "date": "2009-10-01",
-      "foreign": 15.62,
-      "mutual_fund": 29.941,
-      "etf": 3.5,
-      "private_pension": 8.843,
-      "state_pension": 9.258,
-      "fed_pension": 0.704,
-      "life_insurance": 2.064,
-      "pc_insurance": 1.32,
-      "closed_end": 0.514,
-      "broker_dealer": 0.411,
-      "bank_mmf": 0.348,
-      "nonfin_corp": 5.074,
-      "other_holders": 2.077,
-      "household": 20.326
+      "foreign": 15.578,
+      "mutual_fund": 29.859,
+      "etf": 3.491,
+      "private_pension": 8.819,
+      "state_pension": 9.232,
+      "fed_pension": 0.702,
+      "life_insurance": 2.058,
+      "pc_insurance": 1.316,
+      "closed_end": 0.513,
+      "broker_dealer": 0.41,
+      "bank_mmf": 0.347,
+      "nonfin_corp": 5.06,
+      "other_holders": 2.072,
+      "household": 20.542
     },
     {
       "date": "2010-01-01",
-      "foreign": 15.958,
-      "mutual_fund": 29.895,
-      "etf": 3.436,
-      "private_pension": 8.924,
-      "state_pension": 9.018,
-      "fed_pension": 0.714,
-      "life_insurance": 2.098,
-      "pc_insurance": 1.235,
-      "closed_end": 0.497,
+      "foreign": 15.921,
+      "mutual_fund": 29.825,
+      "etf": 3.428,
+      "private_pension": 8.903,
+      "state_pension": 8.997,
+      "fed_pension": 0.712,
+      "life_insurance": 2.093,
+      "pc_insurance": 1.232,
+      "closed_end": 0.496,
       "broker_dealer": 0.211,
-      "bank_mmf": 0.334,
-      "nonfin_corp": 4.977,
-      "other_holders": 1.997,
-      "household": 20.707
+      "bank_mmf": 0.333,
+      "nonfin_corp": 4.965,
+      "other_holders": 1.992,
+      "household": 20.891
     },
     {
       "date": "2010-04-01",
-      "foreign": 15.744,
-      "mutual_fund": 29.333,
-      "etf": 3.462,
-      "private_pension": 8.831,
-      "state_pension": 9.245,
-      "fed_pension": 0.705,
-      "life_insurance": 2.193,
-      "pc_insurance": 1.226,
-      "closed_end": 0.508,
+      "foreign": 15.713,
+      "mutual_fund": 29.274,
+      "etf": 3.455,
+      "private_pension": 8.813,
+      "state_pension": 9.227,
+      "fed_pension": 0.703,
+      "life_insurance": 2.188,
+      "pc_insurance": 1.223,
+      "closed_end": 0.507,
       "broker_dealer": 0.129,
-      "bank_mmf": 0.335,
-      "nonfin_corp": 4.801,
-      "other_holders": 2.299,
-      "household": 21.188
+      "bank_mmf": 0.334,
+      "nonfin_corp": 4.792,
+      "other_holders": 2.295,
+      "household": 21.345
     },
     {
       "date": "2010-07-01",
-      "foreign": 16.142,
-      "mutual_fund": 30.057,
-      "etf": 3.682,
-      "private_pension": 8.969,
-      "state_pension": 9.13,
-      "fed_pension": 0.72,
-      "life_insurance": 2.235,
-      "pc_insurance": 1.178,
-      "closed_end": 0.519,
+      "foreign": 16.108,
+      "mutual_fund": 29.993,
+      "etf": 3.674,
+      "private_pension": 8.95,
+      "state_pension": 9.11,
+      "fed_pension": 0.719,
+      "life_insurance": 2.23,
+      "pc_insurance": 1.176,
+      "closed_end": 0.518,
       "broker_dealer": 0.122,
       "bank_mmf": 0.317,
-      "nonfin_corp": 4.764,
-      "other_holders": 2.136,
-      "household": 20.029
+      "nonfin_corp": 4.754,
+      "other_holders": 2.135,
+      "household": 20.195
     },
     {
       "date": "2010-10-01",
-      "foreign": 16.456,
-      "mutual_fund": 30.074,
-      "etf": 3.854,
-      "private_pension": 9.105,
-      "state_pension": 8.823,
-      "fed_pension": 0.744,
-      "life_insurance": 2.2,
-      "pc_insurance": 1.148,
-      "closed_end": 0.495,
-      "broker_dealer": 0.232,
-      "bank_mmf": 0.315,
-      "nonfin_corp": 4.697,
-      "other_holders": 1.842,
-      "household": 20.016
+      "foreign": 16.417,
+      "mutual_fund": 30.003,
+      "etf": 3.844,
+      "private_pension": 9.084,
+      "state_pension": 8.803,
+      "fed_pension": 0.742,
+      "life_insurance": 2.194,
+      "pc_insurance": 1.145,
+      "closed_end": 0.494,
+      "broker_dealer": 0.231,
+      "bank_mmf": 0.314,
+      "nonfin_corp": 4.686,
+      "other_holders": 1.835,
+      "household": 20.206
     },
     {
       "date": "2011-01-01",
-      "foreign": 16.605,
-      "mutual_fund": 30.193,
-      "etf": 3.869,
-      "private_pension": 8.996,
-      "state_pension": 8.56,
-      "fed_pension": 0.741,
-      "life_insurance": 2.159,
-      "pc_insurance": 1.101,
-      "closed_end": 0.485,
+      "foreign": 16.573,
+      "mutual_fund": 30.134,
+      "etf": 3.862,
+      "private_pension": 8.979,
+      "state_pension": 8.544,
+      "fed_pension": 0.74,
+      "life_insurance": 2.155,
+      "pc_insurance": 1.098,
+      "closed_end": 0.484,
       "broker_dealer": 0.235,
-      "bank_mmf": 0.167,
-      "nonfin_corp": 4.7,
-      "other_holders": 1.581,
-      "household": 20.608
+      "bank_mmf": 0.166,
+      "nonfin_corp": 4.691,
+      "other_holders": 1.578,
+      "household": 20.762
     },
     {
       "date": "2011-04-01",
-      "foreign": 16.864,
-      "mutual_fund": 30.368,
-      "etf": 3.957,
-      "private_pension": 8.936,
-      "state_pension": 8.611,
-      "fed_pension": 0.752,
-      "life_insurance": 2.214,
-      "pc_insurance": 1.101,
-      "closed_end": 0.492,
-      "broker_dealer": 0.236,
-      "bank_mmf": 0.187,
-      "nonfin_corp": 4.755,
-      "other_holders": 1.528,
-      "household": 19.999
+      "foreign": 16.836,
+      "mutual_fund": 30.317,
+      "etf": 3.951,
+      "private_pension": 8.921,
+      "state_pension": 8.597,
+      "fed_pension": 0.751,
+      "life_insurance": 2.21,
+      "pc_insurance": 1.099,
+      "closed_end": 0.491,
+      "broker_dealer": 0.235,
+      "bank_mmf": 0.186,
+      "nonfin_corp": 4.747,
+      "other_holders": 1.526,
+      "household": 20.133
     },
     {
       "date": "2011-07-01",
-      "foreign": 17.323,
-      "mutual_fund": 29.051,
-      "etf": 3.845,
-      "private_pension": 8.729,
-      "state_pension": 9.303,
-      "fed_pension": 0.714,
-      "life_insurance": 2.32,
-      "pc_insurance": 1.198,
-      "closed_end": 0.544,
+      "foreign": 17.286,
+      "mutual_fund": 28.988,
+      "etf": 3.836,
+      "private_pension": 8.71,
+      "state_pension": 9.283,
+      "fed_pension": 0.713,
+      "life_insurance": 2.315,
+      "pc_insurance": 1.195,
+      "closed_end": 0.543,
       "broker_dealer": 0.053,
       "bank_mmf": 0.188,
-      "nonfin_corp": 4.812,
-      "other_holders": 1.717,
-      "household": 20.204
+      "nonfin_corp": 4.801,
+      "other_holders": 1.708,
+      "household": 20.381
     },
     {
       "date": "2011-10-01",
-      "foreign": 17.74,
-      "mutual_fund": 28.773,
-      "etf": 3.938,
-      "private_pension": 8.775,
-      "state_pension": 9.064,
-      "fed_pension": 0.69,
-      "life_insurance": 2.31,
-      "pc_insurance": 1.207,
-      "closed_end": 0.501,
+      "foreign": 17.701,
+      "mutual_fund": 28.71,
+      "etf": 3.929,
+      "private_pension": 8.756,
+      "state_pension": 9.044,
+      "fed_pension": 0.689,
+      "life_insurance": 2.305,
+      "pc_insurance": 1.204,
+      "closed_end": 0.499,
       "broker_dealer": 0.207,
       "bank_mmf": 0.178,
-      "nonfin_corp": 4.912,
-      "other_holders": 1.622,
-      "household": 20.083
+      "nonfin_corp": 4.901,
+      "other_holders": 1.614,
+      "household": 20.262
     },
     {
       "date": "2012-01-01",
-      "foreign": 17.913,
-      "mutual_fund": 28.974,
-      "etf": 4.067,
-      "private_pension": 8.766,
-      "state_pension": 9.028,
-      "fed_pension": 0.702,
-      "life_insurance": 2.227,
-      "pc_insurance": 1.192,
-      "closed_end": 0.456,
-      "broker_dealer": 0.229,
-      "bank_mmf": 0.128,
-      "nonfin_corp": 4.876,
-      "other_holders": 1.353,
-      "household": 20.088
+      "foreign": 17.877,
+      "mutual_fund": 28.916,
+      "etf": 4.059,
+      "private_pension": 8.748,
+      "state_pension": 9.01,
+      "fed_pension": 0.701,
+      "life_insurance": 2.222,
+      "pc_insurance": 1.19,
+      "closed_end": 0.455,
+      "broker_dealer": 0.228,
+      "bank_mmf": 0.127,
+      "nonfin_corp": 4.866,
+      "other_holders": 1.35,
+      "household": 20.249
     },
     {
       "date": "2012-04-01",
-      "foreign": 17.9,
-      "mutual_fund": 28.337,
-      "etf": 4.022,
-      "private_pension": 8.71,
-      "state_pension": 9.063,
-      "fed_pension": 0.693,
-      "life_insurance": 2.208,
-      "pc_insurance": 1.212,
-      "closed_end": 0.463,
-      "broker_dealer": 0.194,
+      "foreign": 17.827,
+      "mutual_fund": 28.222,
+      "etf": 4.005,
+      "private_pension": 8.674,
+      "state_pension": 9.026,
+      "fed_pension": 0.69,
+      "life_insurance": 2.199,
+      "pc_insurance": 1.207,
+      "closed_end": 0.462,
+      "broker_dealer": 0.193,
       "bank_mmf": 0.135,
-      "nonfin_corp": 4.846,
-      "other_holders": 1.314,
-      "household": 20.902
+      "nonfin_corp": 4.826,
+      "other_holders": 1.309,
+      "household": 21.225
     },
     {
       "date": "2012-07-01",
-      "foreign": 18.084,
-      "mutual_fund": 28.537,
-      "etf": 4.229,
-      "private_pension": 8.74,
-      "state_pension": 8.883,
-      "fed_pension": 0.699,
-      "life_insurance": 2.199,
-      "pc_insurance": 1.219,
-      "closed_end": 0.461,
-      "broker_dealer": 0.273,
+      "foreign": 18.023,
+      "mutual_fund": 28.441,
+      "etf": 4.214,
+      "private_pension": 8.711,
+      "state_pension": 8.852,
+      "fed_pension": 0.697,
+      "life_insurance": 2.192,
+      "pc_insurance": 1.215,
+      "closed_end": 0.459,
+      "broker_dealer": 0.272,
       "bank_mmf": 0.137,
-      "nonfin_corp": 4.853,
-      "other_holders": 1.114,
-      "household": 20.571
+      "nonfin_corp": 4.837,
+      "other_holders": 1.11,
+      "household": 20.841
     },
     {
       "date": "2012-10-01",
-      "foreign": 17.775,
-      "mutual_fund": 28.969,
-      "etf": 4.472,
-      "private_pension": 7.867,
-      "state_pension": 7.862,
-      "fed_pension": 0.704,
-      "life_insurance": 2.212,
-      "pc_insurance": 1.225,
-      "closed_end": 0.463,
-      "broker_dealer": 0.342,
+      "foreign": 17.724,
+      "mutual_fund": 28.886,
+      "etf": 4.46,
+      "private_pension": 7.844,
+      "state_pension": 7.84,
+      "fed_pension": 0.702,
+      "life_insurance": 2.206,
+      "pc_insurance": 1.221,
+      "closed_end": 0.462,
+      "broker_dealer": 0.341,
       "bank_mmf": 0.14,
-      "nonfin_corp": 4.785,
-      "other_holders": 2.62,
-      "household": 20.565
+      "nonfin_corp": 4.771,
+      "other_holders": 2.61,
+      "household": 20.794
     },
     {
       "date": "2013-01-01",
-      "foreign": 17.648,
-      "mutual_fund": 28.198,
-      "etf": 4.462,
-      "private_pension": 7.551,
-      "state_pension": 7.26,
-      "fed_pension": 0.708,
-      "life_insurance": 2.103,
-      "pc_insurance": 1.157,
-      "closed_end": 0.444,
-      "broker_dealer": 0.24,
-      "bank_mmf": 0.133,
-      "nonfin_corp": 4.71,
-      "other_holders": 2.486,
-      "household": 22.9
+      "foreign": 17.601,
+      "mutual_fund": 28.123,
+      "etf": 4.45,
+      "private_pension": 7.531,
+      "state_pension": 7.241,
+      "fed_pension": 0.706,
+      "life_insurance": 2.097,
+      "pc_insurance": 1.154,
+      "closed_end": 0.442,
+      "broker_dealer": 0.239,
+      "bank_mmf": 0.132,
+      "nonfin_corp": 4.698,
+      "other_holders": 2.481,
+      "household": 23.103
     },
     {
       "date": "2013-04-01",
-      "foreign": 17.536,
-      "mutual_fund": 28.071,
-      "etf": 4.416,
-      "private_pension": 7.362,
-      "state_pension": 7.09,
-      "fed_pension": 0.716,
-      "life_insurance": 2.072,
-      "pc_insurance": 1.151,
-      "closed_end": 0.433,
-      "broker_dealer": 0.224,
+      "foreign": 17.489,
+      "mutual_fund": 27.996,
+      "etf": 4.404,
+      "private_pension": 7.343,
+      "state_pension": 7.071,
+      "fed_pension": 0.714,
+      "life_insurance": 2.067,
+      "pc_insurance": 1.148,
+      "closed_end": 0.432,
+      "broker_dealer": 0.223,
       "bank_mmf": 0.126,
-      "nonfin_corp": 4.725,
-      "other_holders": 2.543,
-      "household": 23.535
+      "nonfin_corp": 4.713,
+      "other_holders": 2.536,
+      "household": 23.738
     },
     {
       "date": "2013-07-01",
-      "foreign": 17.844,
-      "mutual_fund": 28.828,
-      "etf": 4.638,
-      "private_pension": 7.213,
-      "state_pension": 7.042,
-      "fed_pension": 0.725,
-      "life_insurance": 2.037,
-      "pc_insurance": 1.124,
-      "closed_end": 0.42,
-      "broker_dealer": 0.221,
-      "bank_mmf": 0.128,
-      "nonfin_corp": 4.71,
-      "other_holders": 2.505,
-      "household": 22.564
+      "foreign": 17.79,
+      "mutual_fund": 28.742,
+      "etf": 4.624,
+      "private_pension": 7.192,
+      "state_pension": 7.021,
+      "fed_pension": 0.722,
+      "life_insurance": 2.031,
+      "pc_insurance": 1.121,
+      "closed_end": 0.419,
+      "broker_dealer": 0.22,
+      "bank_mmf": 0.127,
+      "nonfin_corp": 4.696,
+      "other_holders": 2.498,
+      "household": 22.795
     },
     {
       "date": "2013-10-01",
-      "foreign": 18.026,
-      "mutual_fund": 29.079,
-      "etf": 4.818,
-      "private_pension": 7.153,
-      "state_pension": 6.799,
-      "fed_pension": 0.767,
-      "life_insurance": 1.995,
-      "pc_insurance": 1.15,
-      "closed_end": 0.404,
-      "broker_dealer": 0.408,
-      "bank_mmf": 0.127,
-      "nonfin_corp": 4.806,
-      "other_holders": 2.439,
-      "household": 22.029
+      "foreign": 17.967,
+      "mutual_fund": 28.983,
+      "etf": 4.802,
+      "private_pension": 7.129,
+      "state_pension": 6.777,
+      "fed_pension": 0.764,
+      "life_insurance": 1.989,
+      "pc_insurance": 1.146,
+      "closed_end": 0.402,
+      "broker_dealer": 0.407,
+      "bank_mmf": 0.126,
+      "nonfin_corp": 4.79,
+      "other_holders": 2.431,
+      "household": 22.285
     },
     {
       "date": "2014-01-01",
-      "foreign": 18.077,
-      "mutual_fund": 28.823,
-      "etf": 4.739,
-      "private_pension": 6.873,
-      "state_pension": 6.462,
-      "fed_pension": 0.763,
-      "life_insurance": 1.931,
-      "pc_insurance": 1.123,
-      "closed_end": 0.402,
-      "broker_dealer": 0.281,
+      "foreign": 18.019,
+      "mutual_fund": 28.73,
+      "etf": 4.723,
+      "private_pension": 6.85,
+      "state_pension": 6.441,
+      "fed_pension": 0.761,
+      "life_insurance": 1.924,
+      "pc_insurance": 1.12,
+      "closed_end": 0.401,
+      "broker_dealer": 0.28,
       "bank_mmf": 0.122,
-      "nonfin_corp": 4.75,
-      "other_holders": 2.304,
-      "household": 23.35
+      "nonfin_corp": 4.735,
+      "other_holders": 2.298,
+      "household": 23.597
     },
     {
       "date": "2014-04-01",
-      "foreign": 18.149,
-      "mutual_fund": 28.885,
-      "etf": 4.893,
-      "private_pension": 6.727,
-      "state_pension": 6.369,
-      "fed_pension": 0.765,
-      "life_insurance": 1.881,
-      "pc_insurance": 1.101,
-      "closed_end": 0.408,
-      "broker_dealer": 0.324,
-      "bank_mmf": 0.122,
-      "nonfin_corp": 4.801,
-      "other_holders": 2.272,
-      "household": 23.304
+      "foreign": 18.105,
+      "mutual_fund": 28.815,
+      "etf": 4.882,
+      "private_pension": 6.711,
+      "state_pension": 6.353,
+      "fed_pension": 0.763,
+      "life_insurance": 1.877,
+      "pc_insurance": 1.098,
+      "closed_end": 0.407,
+      "broker_dealer": 0.323,
+      "bank_mmf": 0.121,
+      "nonfin_corp": 4.789,
+      "other_holders": 2.266,
+      "household": 23.489
     },
     {
       "date": "2014-07-01",
-      "foreign": 18.473,
-      "mutual_fund": 28.466,
-      "etf": 4.923,
-      "private_pension": 6.588,
-      "state_pension": 6.388,
-      "fed_pension": 0.778,
-      "life_insurance": 1.867,
-      "pc_insurance": 1.107,
-      "closed_end": 0.408,
-      "broker_dealer": 0.37,
+      "foreign": 18.424,
+      "mutual_fund": 28.391,
+      "etf": 4.91,
+      "private_pension": 6.571,
+      "state_pension": 6.371,
+      "fed_pension": 0.776,
+      "life_insurance": 1.862,
+      "pc_insurance": 1.104,
+      "closed_end": 0.407,
+      "broker_dealer": 0.369,
       "bank_mmf": 0.12,
-      "nonfin_corp": 4.883,
-      "other_holders": 2.221,
-      "household": 23.41
+      "nonfin_corp": 4.87,
+      "other_holders": 2.214,
+      "household": 23.612
     },
     {
       "date": "2014-10-01",
-      "foreign": 18.311,
-      "mutual_fund": 27.797,
-      "etf": 5.115,
-      "private_pension": 6.426,
-      "state_pension": 6.085,
-      "fed_pension": 0.759,
-      "life_insurance": 1.805,
-      "pc_insurance": 1.08,
-      "closed_end": 0.377,
-      "broker_dealer": 0.42,
+      "foreign": 18.267,
+      "mutual_fund": 27.731,
+      "etf": 5.102,
+      "private_pension": 6.41,
+      "state_pension": 6.071,
+      "fed_pension": 0.757,
+      "life_insurance": 1.801,
+      "pc_insurance": 1.078,
+      "closed_end": 0.376,
+      "broker_dealer": 0.419,
       "bank_mmf": 0.12,
-      "nonfin_corp": 4.908,
-      "other_holders": 2.179,
-      "household": 24.619
+      "nonfin_corp": 4.897,
+      "other_holders": 2.171,
+      "household": 24.799
     },
     {
       "date": "2015-01-01",
-      "foreign": 18.358,
-      "mutual_fund": 28.433,
-      "etf": 5.28,
-      "private_pension": 6.39,
-      "state_pension": 6.192,
-      "fed_pension": 0.778,
-      "life_insurance": 1.791,
-      "pc_insurance": 1.057,
-      "closed_end": 0.372,
-      "broker_dealer": 0.327,
-      "bank_mmf": 0.119,
-      "nonfin_corp": 4.863,
-      "other_holders": 2.285,
-      "household": 23.755
+      "foreign": 18.313,
+      "mutual_fund": 28.364,
+      "etf": 5.267,
+      "private_pension": 6.375,
+      "state_pension": 6.177,
+      "fed_pension": 0.776,
+      "life_insurance": 1.787,
+      "pc_insurance": 1.054,
+      "closed_end": 0.371,
+      "broker_dealer": 0.326,
+      "bank_mmf": 0.118,
+      "nonfin_corp": 4.851,
+      "other_holders": 2.277,
+      "household": 23.943
     },
     {
       "date": "2015-04-01",
-      "foreign": 18.175,
-      "mutual_fund": 28.741,
-      "etf": 5.384,
-      "private_pension": 6.366,
-      "state_pension": 6.22,
-      "fed_pension": 0.78,
-      "life_insurance": 1.793,
-      "pc_insurance": 1.052,
-      "closed_end": 0.366,
+      "foreign": 18.127,
+      "mutual_fund": 28.665,
+      "etf": 5.37,
+      "private_pension": 6.35,
+      "state_pension": 6.203,
+      "fed_pension": 0.778,
+      "life_insurance": 1.788,
+      "pc_insurance": 1.049,
+      "closed_end": 0.365,
       "broker_dealer": 0.322,
       "bank_mmf": 0.12,
-      "nonfin_corp": 4.84,
-      "other_holders": 2.258,
-      "household": 23.583
+      "nonfin_corp": 4.827,
+      "other_holders": 2.252,
+      "household": 23.785
     },
     {
       "date": "2015-07-01",
-      "foreign": 17.939,
-      "mutual_fund": 28.246,
-      "etf": 5.343,
-      "private_pension": 6.286,
-      "state_pension": 6.3,
-      "fed_pension": 0.776,
-      "life_insurance": 1.898,
-      "pc_insurance": 1.089,
-      "closed_end": 0.346,
-      "broker_dealer": 0.239,
+      "foreign": 17.879,
+      "mutual_fund": 28.151,
+      "etf": 5.325,
+      "private_pension": 6.265,
+      "state_pension": 6.279,
+      "fed_pension": 0.774,
+      "life_insurance": 1.892,
+      "pc_insurance": 1.086,
+      "closed_end": 0.345,
+      "broker_dealer": 0.238,
       "bank_mmf": 0.121,
-      "nonfin_corp": 4.839,
-      "other_holders": 2.297,
-      "household": 24.28
+      "nonfin_corp": 4.823,
+      "other_holders": 2.285,
+      "household": 24.538
     },
     {
       "date": "2015-10-01",
-      "foreign": 17.589,
-      "mutual_fund": 28.167,
-      "etf": 5.58,
-      "private_pension": 6.393,
-      "state_pension": 6.21,
-      "fed_pension": 0.785,
-      "life_insurance": 1.89,
-      "pc_insurance": 1.091,
-      "closed_end": 0.326,
-      "broker_dealer": 0.353,
-      "bank_mmf": 0.123,
-      "nonfin_corp": 4.898,
-      "other_holders": 2.217,
-      "household": 24.379
+      "foreign": 17.526,
+      "mutual_fund": 28.067,
+      "etf": 5.56,
+      "private_pension": 6.37,
+      "state_pension": 6.188,
+      "fed_pension": 0.782,
+      "life_insurance": 1.883,
+      "pc_insurance": 1.087,
+      "closed_end": 0.325,
+      "broker_dealer": 0.352,
+      "bank_mmf": 0.122,
+      "nonfin_corp": 4.881,
+      "other_holders": 2.209,
+      "household": 24.648
     },
     {
       "date": "2016-01-01",
-      "foreign": 17.199,
-      "mutual_fund": 27.765,
-      "etf": 5.544,
-      "private_pension": 6.312,
-      "state_pension": 6.189,
-      "fed_pension": 0.773,
-      "life_insurance": 1.864,
-      "pc_insurance": 1.073,
-      "closed_end": 0.317,
-      "broker_dealer": 0.218,
-      "bank_mmf": 0.099,
-      "nonfin_corp": 4.957,
-      "other_holders": 2.148,
-      "household": 25.543
+      "foreign": 17.135,
+      "mutual_fund": 27.662,
+      "etf": 5.524,
+      "private_pension": 6.288,
+      "state_pension": 6.166,
+      "fed_pension": 0.77,
+      "life_insurance": 1.857,
+      "pc_insurance": 1.069,
+      "closed_end": 0.316,
+      "broker_dealer": 0.217,
+      "bank_mmf": 0.098,
+      "nonfin_corp": 4.939,
+      "other_holders": 2.137,
+      "household": 25.821
     },
     {
       "date": "2016-04-01",
-      "foreign": 16.972,
-      "mutual_fund": 27.509,
-      "etf": 5.561,
-      "private_pension": 6.23,
-      "state_pension": 6.026,
-      "fed_pension": 0.766,
-      "life_insurance": 1.842,
-      "pc_insurance": 1.048,
-      "closed_end": 0.324,
+      "foreign": 16.914,
+      "mutual_fund": 27.414,
+      "etf": 5.542,
+      "private_pension": 6.209,
+      "state_pension": 6.005,
+      "fed_pension": 0.763,
+      "life_insurance": 1.836,
+      "pc_insurance": 1.044,
+      "closed_end": 0.322,
       "broker_dealer": 0.244,
       "bank_mmf": 0.098,
-      "nonfin_corp": 5.003,
-      "other_holders": 2.136,
-      "household": 26.241
+      "nonfin_corp": 4.986,
+      "other_holders": 2.129,
+      "household": 26.495
     },
     {
       "date": "2016-07-01",
-      "foreign": 17.26,
-      "mutual_fund": 27.801,
-      "etf": 5.794,
-      "private_pension": 6.203,
-      "state_pension": 5.994,
-      "fed_pension": 0.773,
-      "life_insurance": 1.824,
-      "pc_insurance": 1.018,
-      "closed_end": 0.32,
-      "broker_dealer": 0.283,
-      "bank_mmf": 0.098,
-      "nonfin_corp": 5.068,
-      "other_holders": 2.153,
-      "household": 25.412
+      "foreign": 17.196,
+      "mutual_fund": 27.698,
+      "etf": 5.773,
+      "private_pension": 6.18,
+      "state_pension": 5.972,
+      "fed_pension": 0.77,
+      "life_insurance": 1.817,
+      "pc_insurance": 1.014,
+      "closed_end": 0.318,
+      "broker_dealer": 0.282,
+      "bank_mmf": 0.097,
+      "nonfin_corp": 5.049,
+      "other_holders": 2.145,
+      "household": 25.686
     },
     {
       "date": "2016-10-01",
-      "foreign": 17.053,
-      "mutual_fund": 27.329,
-      "etf": 6.114,
-      "private_pension": 6.213,
-      "state_pension": 5.92,
-      "fed_pension": 0.786,
-      "life_insurance": 1.768,
-      "pc_insurance": 1.068,
-      "closed_end": 0.307,
-      "broker_dealer": 0.374,
-      "bank_mmf": 0.101,
-      "nonfin_corp": 5.161,
-      "other_holders": 2.108,
-      "household": 25.699
+      "foreign": 16.996,
+      "mutual_fund": 27.238,
+      "etf": 6.094,
+      "private_pension": 6.192,
+      "state_pension": 5.9,
+      "fed_pension": 0.783,
+      "life_insurance": 1.763,
+      "pc_insurance": 1.064,
+      "closed_end": 0.306,
+      "broker_dealer": 0.373,
+      "bank_mmf": 0.1,
+      "nonfin_corp": 5.144,
+      "other_holders": 2.101,
+      "household": 25.947
     },
     {
       "date": "2017-01-01",
-      "foreign": 17.364,
-      "mutual_fund": 27.487,
-      "etf": 6.401,
-      "private_pension": 6.193,
-      "state_pension": 5.858,
-      "fed_pension": 0.793,
-      "life_insurance": 1.741,
-      "pc_insurance": 1.042,
-      "closed_end": 0.302,
-      "broker_dealer": 0.303,
-      "bank_mmf": 0.097,
-      "nonfin_corp": 5.112,
-      "other_holders": 2.104,
-      "household": 25.203
+      "foreign": 17.301,
+      "mutual_fund": 27.386,
+      "etf": 6.378,
+      "private_pension": 6.17,
+      "state_pension": 5.837,
+      "fed_pension": 0.79,
+      "life_insurance": 1.735,
+      "pc_insurance": 1.038,
+      "closed_end": 0.301,
+      "broker_dealer": 0.301,
+      "bank_mmf": 0.096,
+      "nonfin_corp": 5.094,
+      "other_holders": 2.098,
+      "household": 25.475
     },
     {
       "date": "2017-04-01",
-      "foreign": 17.32,
-      "mutual_fund": 27.785,
-      "etf": 6.635,
-      "private_pension": 6.179,
-      "state_pension": 5.935,
-      "fed_pension": 0.807,
-      "life_insurance": 1.747,
-      "pc_insurance": 1.035,
-      "closed_end": 0.297,
-      "broker_dealer": 0.353,
-      "bank_mmf": 0.097,
-      "nonfin_corp": 5.069,
-      "other_holders": 2.096,
-      "household": 24.643
+      "foreign": 17.255,
+      "mutual_fund": 27.68,
+      "etf": 6.61,
+      "private_pension": 6.156,
+      "state_pension": 5.913,
+      "fed_pension": 0.804,
+      "life_insurance": 1.741,
+      "pc_insurance": 1.031,
+      "closed_end": 0.296,
+      "broker_dealer": 0.352,
+      "bank_mmf": 0.096,
+      "nonfin_corp": 5.05,
+      "other_holders": 2.088,
+      "household": 24.928
     },
     {
       "date": "2017-07-01",
-      "foreign": 17.727,
-      "mutual_fund": 28.062,
-      "etf": 6.849,
-      "private_pension": 6.208,
-      "state_pension": 5.988,
-      "fed_pension": 0.814,
-      "life_insurance": 1.748,
-      "pc_insurance": 1.039,
-      "closed_end": 0.294,
-      "broker_dealer": 0.364,
+      "foreign": 17.657,
+      "mutual_fund": 27.953,
+      "etf": 6.823,
+      "private_pension": 6.184,
+      "state_pension": 5.965,
+      "fed_pension": 0.811,
+      "life_insurance": 1.742,
+      "pc_insurance": 1.035,
+      "closed_end": 0.293,
+      "broker_dealer": 0.362,
       "bank_mmf": 0.094,
-      "nonfin_corp": 5.041,
-      "other_holders": 2.1,
-      "household": 23.67
+      "nonfin_corp": 5.021,
+      "other_holders": 2.092,
+      "household": 23.968
     },
     {
       "date": "2017-10-01",
-      "foreign": 17.629,
-      "mutual_fund": 27.724,
-      "etf": 7.102,
-      "private_pension": 6.184,
-      "state_pension": 5.892,
-      "fed_pension": 0.831,
-      "life_insurance": 1.693,
-      "pc_insurance": 1.052,
-      "closed_end": 0.28,
-      "broker_dealer": 0.317,
-      "bank_mmf": 0.094,
-      "nonfin_corp": 4.995,
-      "other_holders": 2.152,
-      "household": 24.056
+      "foreign": 17.562,
+      "mutual_fund": 27.619,
+      "etf": 7.075,
+      "private_pension": 6.161,
+      "state_pension": 5.87,
+      "fed_pension": 0.828,
+      "life_insurance": 1.686,
+      "pc_insurance": 1.048,
+      "closed_end": 0.279,
+      "broker_dealer": 0.316,
+      "bank_mmf": 0.093,
+      "nonfin_corp": 4.976,
+      "other_holders": 2.146,
+      "household": 24.341
     },
     {
       "date": "2018-01-01",
-      "foreign": 17.881,
-      "mutual_fund": 27.826,
-      "etf": 7.166,
-      "private_pension": 6.108,
-      "state_pension": 5.843,
-      "fed_pension": 0.833,
-      "life_insurance": 1.658,
-      "pc_insurance": 1.053,
-      "closed_end": 0.267,
-      "broker_dealer": 0.318,
+      "foreign": 17.82,
+      "mutual_fund": 27.732,
+      "etf": 7.141,
+      "private_pension": 6.087,
+      "state_pension": 5.823,
+      "fed_pension": 0.83,
+      "life_insurance": 1.651,
+      "pc_insurance": 1.05,
+      "closed_end": 0.266,
+      "broker_dealer": 0.317,
       "bank_mmf": 0.099,
-      "nonfin_corp": 4.953,
-      "other_holders": 2.137,
-      "household": 23.858
+      "nonfin_corp": 4.936,
+      "other_holders": 2.132,
+      "household": 24.116
     },
     {
       "date": "2018-04-01",
-      "foreign": 17.706,
-      "mutual_fund": 27.474,
-      "etf": 7.124,
-      "private_pension": 6.125,
-      "state_pension": 5.79,
-      "fed_pension": 0.831,
-      "life_insurance": 1.612,
-      "pc_insurance": 1.03,
-      "closed_end": 0.262,
-      "broker_dealer": 0.332,
-      "bank_mmf": 0.096,
-      "nonfin_corp": 4.93,
-      "other_holders": 2.114,
-      "household": 24.574
+      "foreign": 17.638,
+      "mutual_fund": 27.368,
+      "etf": 7.097,
+      "private_pension": 6.101,
+      "state_pension": 5.768,
+      "fed_pension": 0.828,
+      "life_insurance": 1.605,
+      "pc_insurance": 1.026,
+      "closed_end": 0.261,
+      "broker_dealer": 0.331,
+      "bank_mmf": 0.095,
+      "nonfin_corp": 4.911,
+      "other_holders": 2.106,
+      "household": 24.864
     },
     {
       "date": "2018-07-01",
-      "foreign": 17.756,
-      "mutual_fund": 27.14,
-      "etf": 7.201,
-      "private_pension": 6.197,
-      "state_pension": 5.65,
-      "fed_pension": 0.832,
-      "life_insurance": 1.554,
-      "pc_insurance": 1.037,
-      "closed_end": 0.253,
-      "broker_dealer": 0.379,
+      "foreign": 17.696,
+      "mutual_fund": 27.048,
+      "etf": 7.177,
+      "private_pension": 6.176,
+      "state_pension": 5.631,
+      "fed_pension": 0.829,
+      "life_insurance": 1.547,
+      "pc_insurance": 1.033,
+      "closed_end": 0.252,
+      "broker_dealer": 0.378,
       "bank_mmf": 0.092,
-      "nonfin_corp": 4.994,
-      "other_holders": 2.088,
-      "household": 24.826
+      "nonfin_corp": 4.977,
+      "other_holders": 2.081,
+      "household": 25.083
     },
     {
       "date": "2018-10-01",
-      "foreign": 17.98,
-      "mutual_fund": 26.728,
-      "etf": 7.359,
-      "private_pension": 5.989,
-      "state_pension": 5.778,
-      "fed_pension": 0.808,
-      "life_insurance": 1.586,
-      "pc_insurance": 1.085,
+      "foreign": 17.921,
+      "mutual_fund": 26.641,
+      "etf": 7.335,
+      "private_pension": 5.97,
+      "state_pension": 5.76,
+      "fed_pension": 0.806,
+      "life_insurance": 1.58,
+      "pc_insurance": 1.082,
       "closed_end": 0.252,
-      "broker_dealer": 0.267,
-      "bank_mmf": 0.097,
-      "nonfin_corp": 4.954,
-      "other_holders": 2.185,
-      "household": 24.932
+      "broker_dealer": 0.266,
+      "bank_mmf": 0.096,
+      "nonfin_corp": 4.937,
+      "other_holders": 2.168,
+      "household": 25.187
     },
     {
       "date": "2019-01-01",
-      "foreign": 17.436,
-      "mutual_fund": 26.707,
-      "etf": 7.364,
-      "private_pension": 6.005,
-      "state_pension": 5.753,
-      "fed_pension": 0.813,
-      "life_insurance": 1.526,
-      "pc_insurance": 1.025,
-      "closed_end": 0.25,
-      "broker_dealer": 0.246,
+      "foreign": 17.377,
+      "mutual_fund": 26.616,
+      "etf": 7.339,
+      "private_pension": 5.984,
+      "state_pension": 5.733,
+      "fed_pension": 0.81,
+      "life_insurance": 1.519,
+      "pc_insurance": 1.021,
+      "closed_end": 0.249,
+      "broker_dealer": 0.245,
       "bank_mmf": 0.097,
-      "nonfin_corp": 4.973,
-      "other_holders": 2.076,
-      "household": 25.73
+      "nonfin_corp": 4.957,
+      "other_holders": 2.067,
+      "household": 25.986
     },
     {
       "date": "2019-04-01",
-      "foreign": 17.799,
-      "mutual_fund": 26.626,
-      "etf": 7.388,
-      "private_pension": 5.946,
-      "state_pension": 5.657,
-      "fed_pension": 0.813,
-      "life_insurance": 1.528,
-      "pc_insurance": 1.04,
-      "closed_end": 0.247,
+      "foreign": 17.738,
+      "mutual_fund": 26.535,
+      "etf": 7.363,
+      "private_pension": 5.926,
+      "state_pension": 5.638,
+      "fed_pension": 0.81,
+      "life_insurance": 1.522,
+      "pc_insurance": 1.036,
+      "closed_end": 0.246,
       "broker_dealer": 0.275,
       "bank_mmf": 0.098,
-      "nonfin_corp": 5.012,
-      "other_holders": 2.022,
-      "household": 25.547
+      "nonfin_corp": 4.995,
+      "other_holders": 2.015,
+      "household": 25.805
     },
     {
       "date": "2019-07-01",
-      "foreign": 17.814,
-      "mutual_fund": 26.259,
-      "etf": 7.444,
-      "private_pension": 5.875,
-      "state_pension": 5.812,
-      "fed_pension": 0.805,
-      "life_insurance": 1.535,
-      "pc_insurance": 1.084,
+      "foreign": 17.754,
+      "mutual_fund": 26.169,
+      "etf": 7.419,
+      "private_pension": 5.855,
+      "state_pension": 5.792,
+      "fed_pension": 0.802,
+      "life_insurance": 1.529,
+      "pc_insurance": 1.08,
       "closed_end": 0.244,
-      "broker_dealer": 0.293,
-      "bank_mmf": 0.096,
-      "nonfin_corp": 5.058,
-      "other_holders": 2.01,
-      "household": 25.67
+      "broker_dealer": 0.292,
+      "bank_mmf": 0.095,
+      "nonfin_corp": 5.041,
+      "other_holders": 2.002,
+      "household": 25.926
     },
     {
       "date": "2019-10-01",
-      "foreign": 17.966,
-      "mutual_fund": 26.377,
-      "etf": 7.683,
-      "private_pension": 5.899,
-      "state_pension": 5.647,
-      "fed_pension": 0.819,
-      "life_insurance": 1.509,
-      "pc_insurance": 1.092,
-      "closed_end": 0.237,
-      "broker_dealer": 0.244,
+      "foreign": 17.902,
+      "mutual_fund": 26.283,
+      "etf": 7.655,
+      "private_pension": 5.878,
+      "state_pension": 5.627,
+      "fed_pension": 0.816,
+      "life_insurance": 1.503,
+      "pc_insurance": 1.088,
+      "closed_end": 0.236,
+      "broker_dealer": 0.243,
       "bank_mmf": 0.096,
-      "nonfin_corp": 5.123,
-      "other_holders": 1.986,
-      "household": 25.321
+      "nonfin_corp": 5.104,
+      "other_holders": 1.978,
+      "household": 25.591
     },
     {
       "date": "2020-01-01",
-      "foreign": 18.833,
-      "mutual_fund": 25.818,
-      "etf": 7.586,
-      "private_pension": 5.717,
-      "state_pension": 6.112,
-      "fed_pension": 0.78,
-      "life_insurance": 1.648,
-      "pc_insurance": 1.109,
+      "foreign": 18.761,
+      "mutual_fund": 25.719,
+      "etf": 7.557,
+      "private_pension": 5.695,
+      "state_pension": 6.088,
+      "fed_pension": 0.777,
+      "life_insurance": 1.641,
+      "pc_insurance": 1.104,
       "closed_end": 0.223,
-      "broker_dealer": 0.222,
-      "bank_mmf": 0.094,
-      "nonfin_corp": 5.14,
-      "other_holders": 2.188,
-      "household": 24.53
+      "broker_dealer": 0.221,
+      "bank_mmf": 0.093,
+      "nonfin_corp": 5.12,
+      "other_holders": 2.182,
+      "household": 24.82
     },
     {
       "date": "2020-04-01",
-      "foreign": 18.756,
-      "mutual_fund": 25.648,
-      "etf": 7.548,
-      "private_pension": 5.72,
-      "state_pension": 5.498,
-      "fed_pension": 0.789,
-      "life_insurance": 1.518,
-      "pc_insurance": 0.99,
-      "closed_end": 0.212,
-      "broker_dealer": 0.252,
-      "bank_mmf": 0.09,
-      "nonfin_corp": 4.989,
-      "other_holders": 2.01,
-      "household": 25.98
+      "foreign": 18.679,
+      "mutual_fund": 25.543,
+      "etf": 7.517,
+      "private_pension": 5.696,
+      "state_pension": 5.475,
+      "fed_pension": 0.786,
+      "life_insurance": 1.511,
+      "pc_insurance": 0.986,
+      "closed_end": 0.211,
+      "broker_dealer": 0.251,
+      "bank_mmf": 0.089,
+      "nonfin_corp": 4.969,
+      "other_holders": 2.002,
+      "household": 26.285
     },
     {
       "date": "2020-07-01",
-      "foreign": 18.948,
-      "mutual_fund": 24.952,
-      "etf": 7.506,
-      "private_pension": 5.651,
-      "state_pension": 5.463,
-      "fed_pension": 0.771,
-      "life_insurance": 1.465,
-      "pc_insurance": 0.974,
+      "foreign": 18.871,
+      "mutual_fund": 24.85,
+      "etf": 7.475,
+      "private_pension": 5.628,
+      "state_pension": 5.441,
+      "fed_pension": 0.768,
+      "life_insurance": 1.458,
+      "pc_insurance": 0.97,
       "closed_end": 0.201,
-      "broker_dealer": 0.295,
-      "bank_mmf": 0.089,
-      "nonfin_corp": 4.872,
-      "other_holders": 1.944,
-      "household": 26.869
+      "broker_dealer": 0.294,
+      "bank_mmf": 0.088,
+      "nonfin_corp": 4.853,
+      "other_holders": 1.935,
+      "household": 27.169
     },
     {
       "date": "2020-10-01",
-      "foreign": 19.142,
-      "mutual_fund": 24.383,
-      "etf": 7.701,
-      "private_pension": 5.581,
-      "state_pension": 5.296,
-      "fed_pension": 0.762,
-      "life_insurance": 1.402,
-      "pc_insurance": 0.943,
-      "closed_end": 0.193,
-      "broker_dealer": 0.25,
+      "foreign": 19.067,
+      "mutual_fund": 24.288,
+      "etf": 7.671,
+      "private_pension": 5.56,
+      "state_pension": 5.275,
+      "fed_pension": 0.759,
+      "life_insurance": 1.395,
+      "pc_insurance": 0.94,
+      "closed_end": 0.192,
+      "broker_dealer": 0.249,
       "bank_mmf": 0.089,
-      "nonfin_corp": 4.631,
-      "other_holders": 1.86,
-      "household": 27.767
+      "nonfin_corp": 4.613,
+      "other_holders": 1.853,
+      "household": 28.049
     },
     {
       "date": "2021-01-01",
-      "foreign": 19.021,
-      "mutual_fund": 23.646,
-      "etf": 7.939,
-      "private_pension": 5.408,
-      "state_pension": 5.029,
-      "fed_pension": 0.76,
-      "life_insurance": 1.339,
-      "pc_insurance": 0.924,
+      "foreign": 18.944,
+      "mutual_fund": 23.551,
+      "etf": 7.907,
+      "private_pension": 5.386,
+      "state_pension": 5.009,
+      "fed_pension": 0.757,
+      "life_insurance": 1.333,
+      "pc_insurance": 0.92,
       "closed_end": 0.194,
-      "broker_dealer": 0.248,
-      "bank_mmf": 0.091,
-      "nonfin_corp": 4.553,
-      "other_holders": 1.832,
-      "household": 29.017
+      "broker_dealer": 0.247,
+      "bank_mmf": 0.09,
+      "nonfin_corp": 4.534,
+      "other_holders": 1.825,
+      "household": 29.303
     },
     {
       "date": "2021-04-01",
-      "foreign": 19.003,
-      "mutual_fund": 23.308,
-      "etf": 8.1,
-      "private_pension": 5.307,
-      "state_pension": 4.864,
-      "fed_pension": 0.762,
-      "life_insurance": 1.272,
-      "pc_insurance": 0.914,
-      "closed_end": 0.189,
+      "foreign": 18.926,
+      "mutual_fund": 23.214,
+      "etf": 8.067,
+      "private_pension": 5.286,
+      "state_pension": 4.844,
+      "fed_pension": 0.759,
+      "life_insurance": 1.266,
+      "pc_insurance": 0.91,
+      "closed_end": 0.188,
       "broker_dealer": 0.227,
       "bank_mmf": 0.09,
-      "nonfin_corp": 4.509,
-      "other_holders": 1.782,
-      "household": 29.672
+      "nonfin_corp": 4.49,
+      "other_holders": 1.775,
+      "household": 29.958
     },
     {
       "date": "2021-07-01",
-      "foreign": 18.968,
-      "mutual_fund": 22.889,
-      "etf": 8.141,
-      "private_pension": 5.146,
-      "state_pension": 4.779,
-      "fed_pension": 0.752,
-      "life_insurance": 1.249,
-      "pc_insurance": 0.917,
-      "closed_end": 0.189,
-      "broker_dealer": 0.179,
+      "foreign": 18.885,
+      "mutual_fund": 22.789,
+      "etf": 8.106,
+      "private_pension": 5.124,
+      "state_pension": 4.758,
+      "fed_pension": 0.749,
+      "life_insurance": 1.242,
+      "pc_insurance": 0.913,
+      "closed_end": 0.188,
+      "broker_dealer": 0.178,
       "bank_mmf": 0.087,
-      "nonfin_corp": 4.46,
-      "other_holders": 1.845,
-      "household": 30.398
+      "nonfin_corp": 4.44,
+      "other_holders": 1.837,
+      "household": 30.704
     },
     {
       "date": "2021-10-01",
-      "foreign": 19.758,
-      "mutual_fund": 22.406,
-      "etf": 8.371,
-      "private_pension": 5.122,
-      "state_pension": 4.85,
-      "fed_pension": 0.756,
-      "life_insurance": 1.167,
-      "pc_insurance": 0.926,
-      "closed_end": 0.177,
+      "foreign": 19.674,
+      "mutual_fund": 22.31,
+      "etf": 8.335,
+      "private_pension": 5.1,
+      "state_pension": 4.83,
+      "fed_pension": 0.753,
+      "life_insurance": 1.162,
+      "pc_insurance": 0.922,
+      "closed_end": 0.176,
       "broker_dealer": 0.152,
       "bank_mmf": 0.087,
-      "nonfin_corp": 4.536,
-      "other_holders": 1.846,
-      "household": 29.846
+      "nonfin_corp": 4.517,
+      "other_holders": 1.849,
+      "household": 30.135
     },
     {
       "date": "2022-01-01",
-      "foreign": 19.416,
-      "mutual_fund": 21.737,
-      "etf": 8.546,
-      "private_pension": 5.046,
-      "state_pension": 4.921,
-      "fed_pension": 0.737,
-      "life_insurance": 1.169,
-      "pc_insurance": 1.022,
-      "closed_end": 0.175,
-      "broker_dealer": 0.115,
+      "foreign": 19.345,
+      "mutual_fund": 21.657,
+      "etf": 8.515,
+      "private_pension": 5.028,
+      "state_pension": 4.903,
+      "fed_pension": 0.734,
+      "life_insurance": 1.163,
+      "pc_insurance": 1.018,
+      "closed_end": 0.176,
+      "broker_dealer": 0.114,
       "bank_mmf": 0.09,
-      "nonfin_corp": 4.47,
-      "other_holders": 1.83,
-      "household": 30.728
-    },
-    {
-      "date": "2022-04-01",
-      "foreign": 19.473,
-      "mutual_fund": 21.61,
-      "etf": 8.725,
-      "private_pension": 5.048,
-      "state_pension": 5.32,
-      "fed_pension": 0.745,
-      "life_insurance": 1.224,
-      "pc_insurance": 1.082,
-      "closed_end": 0.181,
-      "broker_dealer": 0.015,
-      "bank_mmf": 0.09,
-      "nonfin_corp": 4.414,
-      "other_holders": 2.037,
-      "household": 30.035
-    },
-    {
-      "date": "2022-07-01",
-      "foreign": 19.255,
-      "mutual_fund": 21.068,
-      "etf": 8.658,
-      "private_pension": 5.067,
-      "state_pension": 5.295,
-      "fed_pension": 0.732,
-      "life_insurance": 1.198,
-      "pc_insurance": 0.966,
-      "closed_end": 0.177,
-      "broker_dealer": 0.091,
-      "bank_mmf": 0.087,
-      "nonfin_corp": 4.317,
-      "other_holders": 2.086,
-      "household": 31.003
-    },
-    {
-      "date": "2022-10-01",
-      "foreign": 19.171,
-      "mutual_fund": 21.438,
-      "etf": 9.14,
-      "private_pension": 5.236,
-      "state_pension": 5.385,
-      "fed_pension": 0.756,
-      "life_insurance": 1.19,
-      "pc_insurance": 0.963,
-      "closed_end": 0.178,
-      "broker_dealer": 0.086,
-      "bank_mmf": 0.093,
-      "nonfin_corp": 4.331,
-      "other_holders": 2.016,
-      "household": 30.018
-    },
-    {
-      "date": "2023-01-01",
-      "foreign": 19.339,
-      "mutual_fund": 21.363,
-      "etf": 9.162,
-      "private_pension": 5.202,
-      "state_pension": 5.047,
-      "fed_pension": 0.765,
-      "life_insurance": 1.155,
-      "pc_insurance": 0.982,
-      "closed_end": 0.168,
-      "broker_dealer": 0.13,
-      "bank_mmf": 0.088,
-      "nonfin_corp": 4.382,
-      "other_holders": 1.933,
-      "household": 30.286
-    },
-    {
-      "date": "2023-04-01",
-      "foreign": 19.441,
-      "mutual_fund": 21.056,
-      "etf": 9.177,
-      "private_pension": 5.189,
-      "state_pension": 4.971,
-      "fed_pension": 0.772,
-      "life_insurance": 1.094,
-      "pc_insurance": 0.963,
-      "closed_end": 0.161,
-      "broker_dealer": 0.172,
-      "bank_mmf": 0.087,
-      "nonfin_corp": 4.397,
-      "other_holders": 1.86,
-      "household": 30.659
-    },
-    {
-      "date": "2023-07-01",
-      "foreign": 19.594,
-      "mutual_fund": 20.792,
-      "etf": 9.251,
-      "private_pension": 5.076,
-      "state_pension": 4.993,
-      "fed_pension": 0.782,
-      "life_insurance": 1.082,
-      "pc_insurance": 0.919,
-      "closed_end": 0.157,
-      "broker_dealer": 0.14,
-      "bank_mmf": 0.089,
-      "nonfin_corp": 4.356,
-      "other_holders": 1.931,
-      "household": 30.839
-    },
-    {
-      "date": "2023-10-01",
-      "foreign": 19.648,
-      "mutual_fund": 20.662,
-      "etf": 9.576,
-      "private_pension": 5.076,
-      "state_pension": 4.797,
-      "fed_pension": 0.795,
-      "life_insurance": 1.036,
-      "pc_insurance": 0.888,
-      "closed_end": 0.148,
-      "broker_dealer": 0.173,
-      "bank_mmf": 0.089,
-      "nonfin_corp": 4.337,
-      "other_holders": 1.833,
-      "household": 30.942
-    },
-    {
-      "date": "2024-01-01",
-      "foreign": 19.792,
-      "mutual_fund": 20.407,
-      "etf": 9.73,
-      "private_pension": 5.398,
-      "state_pension": 4.622,
-      "fed_pension": 0.797,
-      "life_insurance": 1.008,
-      "pc_insurance": 0.816,
-      "closed_end": 0.142,
-      "broker_dealer": 0.159,
-      "bank_mmf": 0.103,
-      "nonfin_corp": 4.275,
-      "other_holders": 1.782,
+      "nonfin_corp": 4.454,
+      "other_holders": 1.835,
       "household": 30.969
     },
     {
+      "date": "2022-04-01",
+      "foreign": 19.411,
+      "mutual_fund": 21.542,
+      "etf": 8.697,
+      "private_pension": 5.032,
+      "state_pension": 5.303,
+      "fed_pension": 0.743,
+      "life_insurance": 1.22,
+      "pc_insurance": 1.078,
+      "closed_end": 0.183,
+      "broker_dealer": 0.015,
+      "bank_mmf": 0.09,
+      "nonfin_corp": 4.4,
+      "other_holders": 2.043,
+      "household": 30.244
+    },
+    {
+      "date": "2022-07-01",
+      "foreign": 19.196,
+      "mutual_fund": 21.004,
+      "etf": 8.631,
+      "private_pension": 5.052,
+      "state_pension": 5.279,
+      "fed_pension": 0.73,
+      "life_insurance": 1.194,
+      "pc_insurance": 0.963,
+      "closed_end": 0.178,
+      "broker_dealer": 0.09,
+      "bank_mmf": 0.087,
+      "nonfin_corp": 4.304,
+      "other_holders": 2.093,
+      "household": 31.199
+    },
+    {
+      "date": "2022-10-01",
+      "foreign": 19.121,
+      "mutual_fund": 21.382,
+      "etf": 9.116,
+      "private_pension": 5.223,
+      "state_pension": 5.371,
+      "fed_pension": 0.754,
+      "life_insurance": 1.186,
+      "pc_insurance": 0.96,
+      "closed_end": 0.179,
+      "broker_dealer": 0.086,
+      "bank_mmf": 0.093,
+      "nonfin_corp": 4.32,
+      "other_holders": 2.022,
+      "household": 30.187
+    },
+    {
+      "date": "2023-01-01",
+      "foreign": 19.299,
+      "mutual_fund": 21.319,
+      "etf": 9.142,
+      "private_pension": 5.191,
+      "state_pension": 5.036,
+      "fed_pension": 0.763,
+      "life_insurance": 1.152,
+      "pc_insurance": 0.98,
+      "closed_end": 0.169,
+      "broker_dealer": 0.129,
+      "bank_mmf": 0.088,
+      "nonfin_corp": 4.372,
+      "other_holders": 1.94,
+      "household": 30.42
+    },
+    {
+      "date": "2023-04-01",
+      "foreign": 19.415,
+      "mutual_fund": 21.028,
+      "etf": 9.165,
+      "private_pension": 5.182,
+      "state_pension": 4.965,
+      "fed_pension": 0.771,
+      "life_insurance": 1.092,
+      "pc_insurance": 0.962,
+      "closed_end": 0.162,
+      "broker_dealer": 0.171,
+      "bank_mmf": 0.087,
+      "nonfin_corp": 4.391,
+      "other_holders": 1.867,
+      "household": 30.742
+    },
+    {
+      "date": "2023-07-01",
+      "foreign": 19.583,
+      "mutual_fund": 20.781,
+      "etf": 9.245,
+      "private_pension": 5.073,
+      "state_pension": 4.991,
+      "fed_pension": 0.781,
+      "life_insurance": 1.08,
+      "pc_insurance": 0.918,
+      "closed_end": 0.159,
+      "broker_dealer": 0.14,
+      "bank_mmf": 0.089,
+      "nonfin_corp": 4.353,
+      "other_holders": 1.939,
+      "household": 30.868
+    },
+    {
+      "date": "2023-10-01",
+      "foreign": 19.658,
+      "mutual_fund": 20.673,
+      "etf": 9.58,
+      "private_pension": 5.078,
+      "state_pension": 4.8,
+      "fed_pension": 0.796,
+      "life_insurance": 1.036,
+      "pc_insurance": 0.888,
+      "closed_end": 0.15,
+      "broker_dealer": 0.173,
+      "bank_mmf": 0.089,
+      "nonfin_corp": 4.339,
+      "other_holders": 1.844,
+      "household": 30.896
+    },
+    {
+      "date": "2024-01-01",
+      "foreign": 19.794,
+      "mutual_fund": 20.41,
+      "etf": 9.731,
+      "private_pension": 5.018,
+      "state_pension": 4.622,
+      "fed_pension": 0.797,
+      "life_insurance": 1.007,
+      "pc_insurance": 0.816,
+      "closed_end": 0.143,
+      "broker_dealer": 0.159,
+      "bank_mmf": 0.103,
+      "nonfin_corp": 4.276,
+      "other_holders": 1.792,
+      "household": 31.332
+    },
+    {
       "date": "2024-04-01",
-      "foreign": 20.056,
-      "mutual_fund": 20.098,
-      "etf": 9.792,
-      "private_pension": 5.309,
-      "state_pension": 4.478,
+      "foreign": 20.046,
+      "mutual_fund": 20.088,
+      "etf": 9.787,
+      "private_pension": 4.929,
+      "state_pension": 4.476,
       "fed_pension": 0.798,
-      "life_insurance": 1.015,
+      "life_insurance": 1.014,
       "pc_insurance": 0.73,
-      "closed_end": 0.136,
+      "closed_end": 0.137,
       "broker_dealer": 0.174,
       "bank_mmf": 0.1,
-      "nonfin_corp": 4.226,
-      "other_holders": 1.768,
-      "household": 31.319
+      "nonfin_corp": 4.224,
+      "other_holders": 1.78,
+      "household": 31.719
     },
     {
       "date": "2024-07-01",
-      "foreign": 20.035,
-      "mutual_fund": 19.865,
-      "etf": 10.03,
-      "private_pension": 5.19,
-      "state_pension": 4.356,
-      "fed_pension": 0.794,
-      "life_insurance": 1.007,
+      "foreign": 20.027,
+      "mutual_fund": 19.858,
+      "etf": 10.026,
+      "private_pension": 4.831,
+      "state_pension": 4.354,
+      "fed_pension": 0.793,
+      "life_insurance": 1.006,
       "pc_insurance": 0.681,
-      "closed_end": 0.135,
+      "closed_end": 0.136,
       "broker_dealer": 0.195,
       "bank_mmf": 0.102,
-      "nonfin_corp": 4.094,
-      "other_holders": 1.772,
-      "household": 31.745
+      "nonfin_corp": 4.092,
+      "other_holders": 1.783,
+      "household": 32.116
     },
     {
       "date": "2024-10-01",
-      "foreign": 20.275,
-      "mutual_fund": 19.038,
-      "etf": 10.164,
-      "private_pension": 5.101,
-      "state_pension": 4.179,
-      "fed_pension": 0.792,
-      "life_insurance": 0.974,
+      "foreign": 20.268,
+      "mutual_fund": 19.031,
+      "etf": 10.16,
+      "private_pension": 4.76,
+      "state_pension": 4.178,
+      "fed_pension": 0.791,
+      "life_insurance": 0.973,
       "pc_insurance": 0.664,
-      "closed_end": 0.127,
+      "closed_end": 0.128,
       "broker_dealer": 0.174,
       "bank_mmf": 0.097,
-      "nonfin_corp": 3.967,
-      "other_holders": 1.81,
-      "household": 32.639
+      "nonfin_corp": 3.966,
+      "other_holders": 1.824,
+      "household": 32.987
     },
     {
       "date": "2025-01-01",
-      "foreign": 20.182,
-      "mutual_fund": 18.962,
-      "etf": 10.434,
-      "private_pension": 4.723,
-      "state_pension": 4.281,
-      "fed_pension": 0.758,
+      "foreign": 20.185,
+      "mutual_fund": 18.966,
+      "etf": 10.436,
+      "private_pension": 4.656,
+      "state_pension": 4.282,
+      "fed_pension": 0.759,
       "life_insurance": 0.99,
       "pc_insurance": 0.681,
-      "closed_end": 0.13,
+      "closed_end": 0.131,
       "broker_dealer": 0.188,
       "bank_mmf": 0.103,
-      "nonfin_corp": 3.892,
-      "other_holders": 1.86,
-      "household": 32.816
+      "nonfin_corp": 3.894,
+      "other_holders": 1.869,
+      "household": 32.862
     },
     {
       "date": "2025-04-01",
-      "foreign": 20.439,
-      "mutual_fund": 19.013,
-      "etf": 10.71,
-      "private_pension": 4.855,
-      "state_pension": 4.21,
+      "foreign": 20.428,
+      "mutual_fund": 19.003,
+      "etf": 10.704,
+      "private_pension": 4.729,
+      "state_pension": 4.207,
       "fed_pension": 0.768,
-      "life_insurance": 0.96,
-      "pc_insurance": 0.667,
+      "life_insurance": 0.959,
+      "pc_insurance": 0.666,
       "closed_end": 0.124,
       "broker_dealer": 0.21,
       "bank_mmf": 0.098,
-      "nonfin_corp": 3.886,
-      "other_holders": 1.817,
-      "household": 32.242
+      "nonfin_corp": 3.884,
+      "other_holders": 1.829,
+      "household": 32.39
     },
     {
       "date": "2025-07-01",
-      "foreign": 20.56,
-      "mutual_fund": 18.287,
-      "etf": 10.961,
-      "private_pension": 5.102,
-      "state_pension": 4.077,
+      "foreign": 20.535,
+      "mutual_fund": 18.264,
+      "etf": 10.947,
+      "private_pension": 4.995,
+      "state_pension": 4.073,
       "fed_pension": 0.771,
-      "life_insurance": 0.912,
-      "pc_insurance": 0.638,
+      "life_insurance": 0.911,
+      "pc_insurance": 0.637,
       "closed_end": 0.12,
       "broker_dealer": 0.182,
       "bank_mmf": 0.098,
-      "nonfin_corp": 3.841,
-      "other_holders": 1.805,
-      "household": 32.647
+      "nonfin_corp": 3.836,
+      "other_holders": 1.815,
+      "household": 32.817
     },
     {
       "date": "2025-10-01",
-      "foreign": 20.794,
-      "mutual_fund": 17.895,
-      "etf": 11.251,
-      "private_pension": 5.098,
-      "state_pension": 4.031,
-      "fed_pension": 0.767,
-      "life_insurance": 0.862,
-      "pc_insurance": 0.641,
+      "foreign": 20.759,
+      "mutual_fund": 17.866,
+      "etf": 11.232,
+      "private_pension": 4.96,
+      "state_pension": 4.028,
+      "fed_pension": 0.766,
+      "life_insurance": 0.86,
+      "pc_insurance": 0.64,
       "closed_end": 0.117,
       "broker_dealer": 0.147,
-      "bank_mmf": 0.101,
-      "nonfin_corp": 3.779,
-      "other_holders": 1.843,
-      "household": 32.674
+      "bank_mmf": 0.1,
+      "nonfin_corp": 3.773,
+      "other_holders": 1.854,
+      "household": 32.898
     },
     {
       "date": "2026-01-01",
-      "foreign": 20.354,
-      "mutual_fund": 17.636,
-      "etf": 11.558,
-      "private_pension": 4.992,
-      "state_pension": 3.931,
-      "fed_pension": 0.757,
-      "life_insurance": 0.846,
-      "pc_insurance": 0.658,
+      "foreign": 20.343,
+      "mutual_fund": 17.539,
+      "etf": 11.529,
+      "private_pension": 4.884,
+      "state_pension": 3.916,
+      "fed_pension": 0.755,
+      "life_insurance": 0.843,
+      "pc_insurance": 0.66,
       "closed_end": 0.12,
       "broker_dealer": 0.2,
       "bank_mmf": 0.103,
-      "nonfin_corp": 3.658,
-      "other_holders": 1.864,
-      "household": 33.323
+      "nonfin_corp": 3.65,
+      "other_holders": 1.874,
+      "household": 33.585
     },
     {
       "date": "2026-04-01",
-      "foreign": 20.331,
-      "mutual_fund": 17.046,
-      "etf": 11.714,
-      "private_pension": 4.882,
-      "state_pension": 3.722,
-      "fed_pension": 0.714,
-      "life_insurance": 0.789,
-      "pc_insurance": 0.625,
-      "closed_end": 0.112,
-      "broker_dealer": 0.166,
-      "bank_mmf": 0.094,
-      "nonfin_corp": 3.54,
-      "other_holders": 1.777,
-      "household": 34.488
+      "foreign": 19.951,
+      "mutual_fund": 16.731,
+      "etf": 11.579,
+      "private_pension": 4.792,
+      "state_pension": 3.654,
+      "fed_pension": 0.737,
+      "life_insurance": 0.782,
+      "pc_insurance": 0.618,
+      "closed_end": 0.111,
+      "broker_dealer": 0.164,
+      "bank_mmf": 0.093,
+      "nonfin_corp": 3.5,
+      "other_holders": 1.773,
+      "household": 35.516
+    },
+    {
+      "date": "2026-07-01",
+      "foreign": 20.397,
+      "mutual_fund": 16.48,
+      "etf": 11.879,
+      "private_pension": 4.85,
+      "state_pension": 3.672,
+      "fed_pension": 0.736,
+      "life_insurance": 0.761,
+      "pc_insurance": 0.619,
+      "closed_end": 0.107,
+      "broker_dealer": 0.235,
+      "bank_mmf": 0.093,
+      "nonfin_corp": 3.529,
+      "other_holders": 1.778,
+      "household": 34.864
     }
   ]
 }

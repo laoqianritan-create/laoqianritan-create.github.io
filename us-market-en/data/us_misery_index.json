@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T09:49:29+08:00",
-  "latest_date": "2026-10-01",
+  "updated": "2026-12-11T09:45:38+08:00",
+  "latest_date": "2026-11-01",
   "caliber": "Misery Index = CPI YoY (CPIAUCSL, SA, computed 12-month change) + unemployment rate (UNRATE, SA); both are percentages and are added directly. Monthly; dates are the first of the month per FRED's monthly convention.",
   "source": {
     "name": "FRED · CPIAUCSL / UNRATE (computed)",
@@ -8,12 +8,12 @@
     "unrate": "https://fred.stlouisfed.org/series/UNRATE"
   },
   "latest": {
-    "date": "2026-10-01",
-    "cpi_yoy": 4.08,
-    "unrate": 4.1,
-    "misery": 8.18,
-    "year_ago": 7.42,
-    "percentile": 46.7,
+    "date": "2026-11-01",
+    "cpi_yoy": 3.73,
+    "unrate": 4.0,
+    "misery": 7.73,
+    "year_ago": 7.49,
+    "percentile": 40.6,
     "peak": {
       "date": "1980-05-01",
       "value": 21.93
@@ -5690,6 +5690,12 @@
       "cpi_yoy": 4.08,
       "unrate": 4.1,
       "misery": 8.18
+    },
+    {
+      "date": "2026-11-01",
+      "cpi_yoy": 3.73,
+      "unrate": 4.0,
+      "misery": 7.73
     }
   ]
 }

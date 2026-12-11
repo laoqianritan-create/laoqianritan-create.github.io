@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T09:49:24+08:00",
-  "latest_date": "2026-12-03",
+  "updated": "2026-12-11T09:45:31+08:00",
+  "latest_date": "2026-12-10",
   "caliber": "AAII sentiment survey, official methodology: voting runs from Thursday 00:01 ET to the following Wednesday 23:59 ET, asking members for their six-month direction on US equities; results are published Thursday. Values are the share of member votes (%). Bull-bear spread = bullish − bearish (percentage points). Dates are the source table's report date.",
   "source": {
     "name": "AAII Investor Sentiment Survey (full history since 1987)",
@@ -14,13 +14,13 @@
     "spread": 6.11
   },
   "latest": {
-    "date": "2026-12-03",
-    "bull": 42.7,
+    "date": "2026-12-10",
+    "bull": 41.5,
     "neutral": 22.6,
-    "bear": 34.7,
-    "sp500": 7401.26,
-    "spread": 8.0,
-    "spread_ma8": -7.4
+    "bear": 35.8,
+    "sp500": 7258.07,
+    "spread": 5.7,
+    "spread_ma8": -6.4
   },
   "series": [
     {
@@ -18490,6 +18490,15 @@
       "sp500": 7401.26,
       "spread": 8.0,
       "spread_ma8": -7.4
+    },
+    {
+      "date": "2026-12-10",
+      "bull": 41.5,
+      "neutral": 22.6,
+      "bear": 35.8,
+      "sp500": 7258.07,
+      "spread": 5.7,
+      "spread_ma8": -6.4
     }
   ]
 }

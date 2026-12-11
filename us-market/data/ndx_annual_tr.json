@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "ticker": "^NDX",
   "source": "ndx_daily.json 年末点位（价格回报口径，不含股息）",
   "latestYear": 2026,
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "latestIsYtd": true,
-  "average": 17.99,
+  "average": 17.9,
   "positiveYears": 34,
   "totalYears": 41,
   "withinAvgPlusMinus2": 4,
@@ -302,7 +302,7 @@
     },
     {
       "year": 2026,
-      "value": 6.35
+      "value": 2.89
     }
   ]
 }

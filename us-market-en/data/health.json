@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-10 22:09:05",
-  "today": "2026-12-10",
+  "generated_at": "2026-12-11 09:45:51",
+  "today": "2026-12-11",
   "overall": "warn",
   "stale_count": 3,
   "sources": [
     {
       "file": "sp500_price.json",
       "label": "S&P 500 Daily",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "days_old": 1,
+      "status": "fresh",
+      "series_end": {
+        "series": "2026-12-10"
+      }
+    },
+    {
+      "file": "sp500_century.json",
+      "label": "S&P 500 Monthly (Century)",
+      "updated": "2026-12-09",
+      "days_old": 2,
       "status": "fresh",
       "series_end": {
         "series": "2026-12-09"
       }
     },
     {
-      "file": "sp500_century.json",
-      "label": "S&P 500 Monthly (Century)",
-      "updated": "2026-12-08",
-      "days_old": 2,
-      "status": "fresh",
-      "series_end": {
-        "series": "2026-12-08"
-      }
-    },
-    {
       "file": "sp500_pe.json",
       "label": "Shiller PE",
       "updated": "2026-11-20",
-      "days_old": 20,
+      "days_old": 21,
       "status": "stale",
       "series_end": {
         "pe": "2026-11-20",
@@ -39,23 +39,23 @@
       "file": "sp500_eps.json",
       "label": "S&P 500 EPS",
       "updated": "2026-06-30",
-      "days_old": 163,
+      "days_old": 164,
       "status": "dead"
     },
     {
       "file": "sp500_vix.json",
       "label": "VIX",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "days_old": 2,
       "status": "fresh",
       "series_end": {
-        "series": "2026-12-08"
+        "series": "2026-12-09"
       }
     },
     {
       "file": "sp500_annual_returns_long.json",
       "label": "S&P 500 Annual Returns",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "days_old": 0,
       "status": "fresh",
       "series_end": {
@@ -66,7 +66,7 @@
       "file": "sp500_cagr_paths.json",
       "label": "Growth paths (TR vs price)",
       "updated": "2026-12-01T09:50:25",
-      "days_old": 9,
+      "days_old": 10,
       "status": "stale",
       "series_end": {
         "series": "2026-11-30"
@@ -75,7 +75,7 @@
     {
       "file": "sp500_bull_markets.json",
       "label": "Bull markets since 1966",
-      "updated": "2026-12-10T09:48:51",
+      "updated": "2026-12-11T09:44:59",
       "days_old": 0,
       "status": "fresh"
     },
@@ -83,7 +83,7 @@
       "file": "us_asset_ladder.json",
       "label": "Long-Run Gains of Major USD Asset Classes",
       "updated": "2026-09-28",
-      "days_old": 73,
+      "days_old": 74,
       "status": "recent",
       "series_end": {
         "series": "2026-09-28"
@@ -92,55 +92,55 @@
     {
       "file": "buffett.json",
       "label": "Buffett Indicator",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "days_old": 2,
       "status": "fresh",
       "series_end": {
-        "series": "2026-12-08"
+        "series": "2026-12-09"
       }
     },
     {
       "file": "aiae.json",
       "label": "AIAE Allocation",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "days_old": 0,
       "status": "fresh"
     },
     {
       "file": "ndx_daily.json",
       "label": "Nasdaq 100 Daily",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "days_old": 0,
       "status": "fresh",
       "series_end": {
-        "series": "2026-12-09"
+        "series": "2026-12-10"
       }
     },
     {
       "file": "nasdaq100_panels.json",
       "label": "Nasdaq 100 Constituents",
       "updated": "2026-12-09",
-      "days_old": 1,
+      "days_old": 2,
       "status": "fresh"
     },
     {
       "file": "nasdaq_composite.json",
       "label": "Nasdaq Composite Monthly",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "days_old": 0,
       "status": "fresh",
       "series_end": {
-        "series": "2026-12-09"
+        "series": "2026-12-10"
       }
     },
     {
       "file": "dow_jones_century.json",
       "label": "Dow Jones Century",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "days_old": 2,
       "status": "fresh",
       "series_end": {
-        "series": "2026-12-08"
+        "series": "2026-12-09"
       }
     },
     {
@@ -158,20 +158,20 @@
             "end": "2026-12-02",
             "age_days": 8,
             "max_age_days": 21,
-            "last_successful_fetch": "2026-12-10T01:49:06+00:00",
+            "last_successful_fetch": "2026-12-11T01:45:15+00:00",
             "status": "OK"
           },
           "monthly": {
             "end": "2026-10-31",
             "age_days": 40,
             "max_age_days": 90,
-            "last_successful_fetch": "2026-12-10T01:49:06+00:00",
+            "last_successful_fetch": "2026-12-11T01:45:15+00:00",
             "status": "OK"
           }
         },
-        "last_successful_fetch": "2026-12-10T01:49:06+00:00",
+        "last_successful_fetch": "2026-12-11T01:45:15+00:00",
         "source_release_date": null,
-        "fetch_age_days": 1,
+        "fetch_age_days": 0,
         "status": "OK",
         "problems": []
       },
@@ -179,71 +179,71 @@
         "weekly": "2026-12-02",
         "monthly": "2026-10-31"
       },
-      "last_successful_fetch": "2026-12-10T01:49:06+00:00"
+      "last_successful_fetch": "2026-12-11T01:45:15+00:00"
     },
     {
       "file": "ici_mmf.json",
       "label": "ICI money market fund cash pool",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "days_old": 0,
       "status": "fresh"
     },
     {
       "file": "ici_active_index.json",
       "label": "ICI active vs. index",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "days_old": 0,
       "status": "fresh"
     },
     {
       "file": "ownership.json",
       "label": "US ownership structure (Fed Z.1)",
-      "updated": "2026-06-30",
-      "days_old": 163,
+      "updated": "2026-09-30",
+      "days_old": 72,
       "status": "fresh",
       "ownership_details": {
-        "as_of": "2026-12-10",
-        "latest_quarter": "2026Q2",
-        "quarter_end": "2026-06-30",
-        "quarter_end_age_days": 163,
+        "as_of": "2026-12-11",
+        "latest_quarter": "2026Q3",
+        "quarter_end": "2026-09-30",
+        "quarter_end_age_days": 72,
         "max_quarter_end_age_days": 165,
-        "source_release_date": "2026-09-11",
+        "source_release_date": "2026-12-10",
         "next_release_date": null,
-        "last_successful_fetch": "2026-12-10T01:49:20+00:00",
+        "last_successful_fetch": "2026-12-11T01:45:28+00:00",
         "fetch_age_days": 0,
         "last_fetch_failure": null,
         "status": "OK",
         "problems": []
       },
       "series_end": {
-        "ownership_pct": "2026-06-30"
+        "ownership_pct": "2026-09-30"
       },
-      "last_successful_fetch": "2026-12-10T01:49:20+00:00"
+      "last_successful_fetch": "2026-12-11T01:45:28+00:00"
     },
     {
       "file": "cnn_fear_greed.json",
       "label": "CNN Fear & Greed Index",
-      "updated": "2026-12-10T09:49:22+08:00",
+      "updated": "2026-12-11T09:45:29+08:00",
       "days_old": 0,
       "status": "fresh",
       "series_end": {
-        "history": "2026-12-09"
+        "history": "2026-12-10"
       }
     },
     {
       "file": "aaii_sentiment.json",
       "label": "AAII Individual Investor Sentiment",
-      "updated": "2026-12-10T09:49:24+08:00",
+      "updated": "2026-12-11T09:45:31+08:00",
       "days_old": 0,
       "status": "fresh",
       "series_end": {
-        "series": "2026-12-03"
+        "series": "2026-12-10"
       }
     },
     {
       "file": "naaim_exposure.json",
       "label": "NAAIM Exposure Index",
-      "updated": "2026-12-10T09:49:24+08:00",
+      "updated": "2026-12-11T09:45:32+08:00",
       "days_old": 0,
       "status": "upstream_frozen",
       "upstream_note": "NAAIM went subscription-only on 2026-08-01 and the public feed was retired; the series is frozen at 2026-07-29. Upstream froze, this is not a local fetch failure. Continuing the series would require a Professional Partner subscription (600 USD/year), not purchased.",
@@ -254,11 +254,11 @@
     {
       "file": "us_misery_index.json",
       "label": "US Misery Index",
-      "updated": "2026-10-01",
-      "days_old": 70,
+      "updated": "2026-11-01",
+      "days_old": 40,
       "status": "recent",
       "series_end": {
-        "series": "2026-10-01"
+        "series": "2026-11-01"
       }
     }
   ]
