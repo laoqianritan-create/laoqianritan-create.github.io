@@ -2,11 +2,11 @@
   "series_id": "WRESBAL",
   "friendly": "bank_reserves",
   "source": "FRED",
-  "fetched": "2026-12-10",
-  "count": 1251,
+  "fetched": "2026-12-11",
+  "count": 1252,
   "latest": {
-    "date": "2026-12-02",
-    "value": 2905422.0
+    "date": "2026-12-09",
+    "value": 2992295.0
   },
   "data": [
     {
@@ -5012,6 +5012,10 @@
     {
       "date": "2026-12-02",
       "value": 2905422.0
+    },
+    {
+      "date": "2026-12-09",
+      "value": 2992295.0
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:58:51Z",
+  "updated": "2026-12-11T03:40:25Z",
   "sources": [
     {
       "name": "debt-total",
@@ -9,8 +9,8 @@
         "panel-debt-total"
       ],
       "latest_data": "2026-12-09",
-      "elapsed_sec": 3.6,
-      "started_at": "2026-12-11T01:40:05Z",
+      "elapsed_sec": 4.1,
+      "started_at": "2026-12-11T03:22:36Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -28,18 +28,18 @@
       "panels": [
         "panel-global-debt"
       ],
-      "latest_data": "2026-12-08",
-      "elapsed_sec": 223.9,
-      "started_at": "2026-12-11T01:40:05Z",
-      "error": "exit 1",
-      "degraded": true,
-      "degraded_reason": "取数失败（exit 1）：❌ FRED 汇率未取全（缺 ['eur_usd', 'jpy_usd', 'cny_usd']）→ 不用固定快照汇率，保留现有输出不动；exit 1（update_data 标 degraded），已恢复上一份好数据",
+      "latest_data": "2026-12-09",
+      "elapsed_sec": 45.4,
+      "started_at": "2026-12-11T03:22:36Z",
+      "error": null,
+      "degraded": false,
+      "degraded_reason": null,
       "stale": false,
-      "lag_days": 3,
+      "lag_days": 2,
       "cadence_days": 14,
       "freshness_reason": "ok",
-      "degraded_since": "2026-12-11",
-      "degraded_days": 1
+      "degraded_since": null,
+      "degraded_days": 0
     },
     {
       "name": "auction",
@@ -49,8 +49,8 @@
         "panel-auction"
       ],
       "latest_data": "2026-12-07",
-      "elapsed_sec": 22.4,
-      "started_at": "2026-12-11T01:40:05Z",
+      "elapsed_sec": 23.0,
+      "started_at": "2026-12-11T03:22:36Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -69,8 +69,8 @@
         "panel-rate-by-type"
       ],
       "latest_data": "2026-11-01",
-      "elapsed_sec": 3.0,
-      "started_at": "2026-12-11T01:40:05Z",
+      "elapsed_sec": 3.4,
+      "started_at": "2026-12-11T03:22:36Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -88,18 +88,18 @@
       "panels": [
         "panel-yield-curve"
       ],
-      "latest_data": "2026-12-08",
-      "elapsed_sec": 151.4,
-      "started_at": "2026-12-11T01:40:05Z",
-      "error": "exit 1",
-      "degraded": true,
-      "degraded_reason": "取数失败（exit 1）：; JSON=FredCsvError: DGS1MO: JSON 3 次重试均失败 — FredCsvError: DGS1MO: FRED API 错误 400 — Bad Request.  The value for variable api_key is not registered.  Read https://fred.stlouisfed.org/docs/api/api_key.，已恢复上一份好数据",
+      "latest_data": "2026-12-09",
+      "elapsed_sec": 170.7,
+      "started_at": "2026-12-11T03:22:36Z",
+      "error": null,
+      "degraded": false,
+      "degraded_reason": null,
       "stale": false,
-      "lag_days": 3,
+      "lag_days": 2,
       "cadence_days": 5,
       "freshness_reason": "ok",
-      "degraded_since": "2026-12-11",
-      "degraded_days": 1
+      "degraded_since": null,
+      "degraded_days": 0
     },
     {
       "name": "macro-annual",
@@ -113,17 +113,17 @@
         "panel-debt-gdp"
       ],
       "latest_data": "2026-09-30",
-      "elapsed_sec": 227.0,
-      "started_at": "2026-12-11T01:40:05Z",
+      "elapsed_sec": 79.6,
+      "started_at": "2026-12-11T03:22:36Z",
       "error": null,
-      "degraded": true,
-      "degraded_reason": "非关键 series 本次拉取失败，沿用上一份同名序列: net_interest",
+      "degraded": false,
+      "degraded_reason": null,
       "stale": false,
       "lag_days": 72,
       "cadence_days": 400,
       "freshness_reason": "ok",
-      "degraded_since": "2026-12-11",
-      "degraded_days": 1
+      "degraded_since": null,
+      "degraded_days": 0
     },
     {
       "name": "tic-holders",
@@ -133,15 +133,15 @@
         "panel-holders-foreign"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 20.9,
-      "started_at": "2026-12-11T01:40:08Z",
+      "elapsed_sec": 22.4,
+      "started_at": "2026-12-11T03:22:39Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
-      "stale": true,
+      "stale": false,
       "lag_days": 101,
-      "cadence_days": 100,
-      "freshness_reason": "lag 101d > cadence 100d",
+      "cadence_days": 120,
+      "freshness_reason": "ok",
       "degraded_since": null,
       "degraded_days": 0
     },
@@ -153,8 +153,8 @@
         "panel-mandatory"
       ],
       "latest_data": "2026-01-01",
-      "elapsed_sec": 3.0,
-      "started_at": "2026-12-11T01:40:09Z",
+      "elapsed_sec": 3.2,
+      "started_at": "2026-12-11T03:22:40Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -173,8 +173,8 @@
         "panel-reserve-currency"
       ],
       "latest_data": "2026-06-01",
-      "elapsed_sec": 21.0,
-      "started_at": "2026-12-11T01:40:12Z",
+      "elapsed_sec": 107.5,
+      "started_at": "2026-12-11T03:22:43Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -195,8 +195,8 @@
         "panel-sankey"
       ],
       "latest_data": "2026-01-01",
-      "elapsed_sec": 67.6,
-      "started_at": "2026-12-11T01:40:27Z",
+      "elapsed_sec": 92.0,
+      "started_at": "2026-12-11T03:22:59Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -215,8 +215,8 @@
         "panel-gold-reserves"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 195.9,
-      "started_at": "2026-12-11T01:54:10Z",
+      "elapsed_sec": 51.2,
+      "started_at": "2026-12-11T03:30:57Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -237,8 +237,8 @@
         "panel-maturity-schedule"
       ],
       "latest_data": "2026-11-30",
-      "elapsed_sec": 10.4,
-      "started_at": "2026-12-11T01:40:29Z",
+      "elapsed_sec": 13.3,
+      "started_at": "2026-12-11T03:23:02Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -257,8 +257,8 @@
         "panel-holders-domestic"
       ],
       "latest_data": "2026-09-01",
-      "elapsed_sec": 3.7,
-      "started_at": "2026-12-11T01:40:33Z",
+      "elapsed_sec": 5.3,
+      "started_at": "2026-12-11T03:23:15Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -278,17 +278,17 @@
         "P29-P37"
       ],
       "latest_data": null,
-      "elapsed_sec": 813.9,
-      "started_at": "2026-12-11T01:40:36Z",
-      "error": "exit 1",
-      "degraded": true,
-      "degraded_reason": "取数失败（exit 1）：FAIL: ['bank_reserves', 'tga', 'on_rrp', 'sofr', 'iorb', 'ioer', 'real_10y', 'term_premium_10y', 'nominal_10y', 'us_pop', 'fed_net_interest']，已恢复上一份好数据",
+      "elapsed_sec": 175.1,
+      "started_at": "2026-12-11T03:23:20Z",
+      "error": null,
+      "degraded": false,
+      "degraded_reason": null,
       "stale": true,
       "lag_days": null,
       "cadence_days": 5,
       "freshness_reason": "no-data-date",
-      "degraded_since": "2026-12-11",
-      "degraded_days": 1
+      "degraded_since": null,
+      "degraded_days": 0
     },
     {
       "name": "bills-coupons",
@@ -298,8 +298,8 @@
         "lab-bills-coupons"
       ],
       "latest_data": "2026-09-30",
-      "elapsed_sec": 404.6,
-      "started_at": "2026-12-11T01:40:39Z",
+      "elapsed_sec": 455.9,
+      "started_at": "2026-12-11T03:23:21Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -317,18 +317,18 @@
       "panels": [
         "lab-g7-yields"
       ],
-      "latest_data": "2026-12-08",
-      "elapsed_sec": 170.9,
-      "started_at": "2026-12-11T01:41:35Z",
-      "error": "exit 1",
-      "degraded": true,
-      "degraded_reason": "取数失败（exit 1）：; JSON=FredCsvError: IRLTLT01DEM156N: JSON 3 次重试均失败 — FredCsvError: IRLTLT01DEM156N: FRED API 错误 400 — Bad Request.  The value for variable api_key is not registered.  Read https://fred.stlouisfed.org，已恢复上一份好数据",
+      "latest_data": "2026-12-09",
+      "elapsed_sec": 370.8,
+      "started_at": "2026-12-11T03:23:55Z",
+      "error": null,
+      "degraded": false,
+      "degraded_reason": null,
       "stale": false,
-      "lag_days": 3,
+      "lag_days": 2,
       "cadence_days": 5,
       "freshness_reason": "ok",
-      "degraded_since": "2026-12-11",
-      "degraded_days": 1
+      "degraded_since": null,
+      "degraded_days": 0
     },
     {
       "name": "treasury-issuance",
@@ -338,8 +338,8 @@
         "panel-treasury-issuance"
       ],
       "latest_data": "2026-10-01",
-      "elapsed_sec": 115.5,
-      "started_at": "2026-12-11T01:42:36Z",
+      "elapsed_sec": 44.2,
+      "started_at": "2026-12-11T03:24:31Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -358,18 +358,18 @@
         "panel-us10y-price-return",
         "panel-us30y-price-return"
       ],
-      "latest_data": "2026-12-08",
-      "elapsed_sec": 170.9,
-      "started_at": "2026-12-11T01:43:49Z",
-      "error": "exit 1",
-      "degraded": true,
-      "degraded_reason": "取数失败（exit 1）：; JSON=FredCsvError: DGS30: JSON 3 次重试均失败 — FredCsvError: DGS30: FRED API 错误 400 — Bad Request.  The value for variable api_key is not registered.  Read https://fred.stlouisfed.org/docs/api/api_key.ht，已恢复上一份好数据",
+      "latest_data": "2026-12-09",
+      "elapsed_sec": 26.2,
+      "started_at": "2026-12-11T03:24:31Z",
+      "error": null,
+      "degraded": false,
+      "degraded_reason": null,
       "stale": false,
-      "lag_days": 3,
+      "lag_days": 2,
       "cadence_days": 5,
       "freshness_reason": "ok",
-      "degraded_since": "2026-12-11",
-      "degraded_days": 1
+      "degraded_since": null,
+      "degraded_days": 0
     },
     {
       "name": "fed-core",
@@ -379,8 +379,8 @@
         "fed-*"
       ],
       "latest_data": "2026-12-11",
-      "elapsed_sec": 63.9,
-      "started_at": "2026-12-11T01:43:52Z",
+      "elapsed_sec": 64.5,
+      "started_at": "2026-12-11T03:24:57Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -398,7 +398,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-11T01:57:26Z",
+      "started_at": "2026-12-11T03:31:48Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -416,7 +416,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-11T01:57:26Z",
+      "started_at": "2026-12-11T03:31:49Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -434,7 +434,7 @@
       "panels": [],
       "latest_data": null,
       "elapsed_sec": 0.1,
-      "started_at": "2026-12-11T01:57:26Z",
+      "started_at": "2026-12-11T03:31:49Z",
       "error": null,
       "degraded": false,
       "degraded_reason": null,
@@ -451,7 +451,7 @@
       "critical": false,
       "panels": [],
       "latest_data": null,
-      "elapsed_sec": 84.5,
+      "elapsed_sec": 516.3,
       "started_at": null,
       "error": null,
       "degraded": false,
@@ -468,7 +468,7 @@
     "ok": 23,
     "fail": 0,
     "total": 23,
-    "degraded": 6,
-    "stale": 2
+    "degraded": 0,
+    "stale": 1
   }
 }

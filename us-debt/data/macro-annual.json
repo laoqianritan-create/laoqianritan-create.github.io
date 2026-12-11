@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:43:52Z",
+  "updated": "2026-12-11T03:23:55Z",
   "source": "FRED",
   "series": {
     "revenue": {
@@ -494,7 +494,7 @@
         },
         {
           "date": "2021-09-30",
-          "value": 4045978.8587274095
+          "value": 4045978.85872741
         },
         {
           "date": "2022-09-30",
@@ -506,7 +506,7 @@
         },
         {
           "date": "2024-09-30",
-          "value": 4918735.6447382495
+          "value": 4918735.64473825
         },
         {
           "date": "2025-09-30",
@@ -525,7 +525,7 @@
       "count": 126,
       "latest": {
         "date": "2026-09-30",
-        "value": 7395799.983313232
+        "value": 7395799.983313231
       },
       "data": [
         {
@@ -990,7 +990,7 @@
         },
         {
           "date": "2016-09-30",
-          "value": 3854100.1406096495
+          "value": 3854100.14060965
         },
         {
           "date": "2017-09-30",
@@ -1030,7 +1030,7 @@
         },
         {
           "date": "2026-09-30",
-          "value": 7395799.983313232
+          "value": 7395799.983313231
         }
       ]
     },
@@ -2823,13 +2823,5 @@
       ]
     }
   },
-  "failed": [
-    {
-      "sid": "FYOINT",
-      "name": "net_interest",
-      "error": "FredCsvError: FYOINT: CSV 与 JSON 两路均失败 — CSV=FredCsvError: FYOINT: CSV 1 次重试均失败 — FredCsvError: FYOINT: curl exit 28: curl: (28) Operation timed out after 10148 milliseconds with 0 bytes received\n; JSON=FredCsvError: FYOINT: JSON 3 次重试均失败 — FredCsvError: FYOINT: FRED API 错误 400 — Bad Request.  The value for variable api_key is not registered.  Read https://fred.stlouisfed.org/docs/api/api_key.html for more information.",
-      "action": "kept_previous",
-      "kept_rows": 87
-    }
-  ]
+  "failed": []
 }
