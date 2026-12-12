@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T09:45:29+08:00",
-  "latest_date": "2026-12-10",
+  "updated": "2026-12-12T09:44:14+08:00",
+  "latest_date": "2026-12-11",
   "caliber": "CNN Fear & Greed Index, official methodology: seven equal-weighted z-scored components mapped linearly to 0—100. 0—24 Extreme Fear / 25—44 Fear / 45—55 Neutral / 56—75 Greed / 76—100 Extreme Greed. Daily; the data date is updated after the US close. History starts 2011-01-03; before 2021-02-01 CNN used the legacy methodology (integer scores, old weights), so comparisons across that date should note the regime change — after it, the current seven-component equal-weighted method applies.",
   "source": {
     "name": "CNN Business · Fear and Greed Index",
@@ -10,29 +10,29 @@
   },
   "coverage": {
     "start": "2011-01-03",
-    "end": "2026-12-10",
-    "days": 4009,
+    "end": "2026-12-11",
+    "days": 4010,
     "caliber_break": "2021-02-01",
     "pre_break_days": 2536,
-    "post_break_days": 1473,
-    "archive_rows": 3987,
-    "prior_local_rows": 4008,
+    "post_break_days": 1474,
+    "archive_rows": 3988,
+    "prior_local_rows": 4009,
     "official_window": 251,
     "gapfilled": 0
   },
   "current": {
-    "score": 24.11,
+    "score": 24.46,
     "rating": "Extreme Fear",
-    "timestamp": "2026-12-10T23:59:49+00:00"
+    "timestamp": "2026-12-11T23:59:50+00:00"
   },
   "compare": {
-    "previous_close": 28.83,
-    "previous_1_week": 41.94,
-    "previous_1_month": 37.37,
-    "previous_1_year": 36.37
+    "previous_close": 24.11,
+    "previous_1_week": 33.66,
+    "previous_1_month": 35.94,
+    "previous_1_year": 43.74
   },
-  "percentile": 14.6,
-  "percentile_scope": "4009 trading days since 2011-01-03",
+  "percentile": 14.8,
+  "percentile_scope": "4010 trading days since 2011-01-03",
   "history": [
     {
       "date": "2011-01-03",
@@ -20098,7 +20098,12 @@
     },
     {
       "date": "2026-12-10",
-      "score": 24.11,
+      "score": 24.49,
+      "rating": "Extreme Fear"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 24.46,
       "rating": "Extreme Fear"
     }
   ],
@@ -20107,13 +20112,9 @@
       "key": "market_momentum_sp500",
       "short": "Stock price momentum",
       "name": "S&P 500 deviation from its 125-day moving average",
-      "score": 1.6,
+      "score": 2.4,
       "rating": "Extreme Fear",
       "history": [
-        {
-          "date": "2025-12-11",
-          "raw": 6901.0
-        },
         {
           "date": "2025-12-12",
           "raw": 6827.41
@@ -21109,6 +21110,10 @@
         {
           "date": "2026-12-10",
           "raw": 7046.57
+        },
+        {
+          "date": "2026-12-11",
+          "raw": 7066.17
         }
       ]
     },
@@ -21116,13 +21121,9 @@
       "key": "stock_price_strength",
       "short": "Stock price strength",
       "name": "52-week highs vs. number of new highs",
-      "score": 30.8,
+      "score": 32.2,
       "rating": "Fear",
       "history": [
-        {
-          "date": "2025-12-11",
-          "raw": 1.13
-        },
         {
           "date": "2025-12-12",
           "raw": 1.38
@@ -22122,6 +22123,10 @@
         {
           "date": "2026-12-10",
           "raw": -7.2
+        },
+        {
+          "date": "2026-12-11",
+          "raw": -7.14
         }
       ]
     },
@@ -22129,13 +22134,9 @@
       "key": "stock_price_breadth",
       "short": "Market breadth",
       "name": "McClellan Volume Summation Index",
-      "score": 57.4,
-      "rating": "Greed",
+      "score": 53.4,
+      "rating": "Neutral",
       "history": [
-        {
-          "date": "2025-12-11",
-          "raw": 1138.88
-        },
         {
           "date": "2025-12-12",
           "raw": 1161.56
@@ -23135,6 +23136,10 @@
         {
           "date": "2026-12-10",
           "raw": 587.2
+        },
+        {
+          "date": "2026-12-11",
+          "raw": 559.35
         }
       ]
     },
@@ -23142,13 +23147,9 @@
       "key": "put_call_options",
       "short": "Put/call ratio",
       "name": "Put/call volume ratio",
-      "score": 18.8,
+      "score": 17.4,
       "rating": "Extreme Fear",
       "history": [
-        {
-          "date": "2025-12-11",
-          "raw": 0.64
-        },
         {
           "date": "2025-12-12",
           "raw": 0.64
@@ -24144,6 +24145,10 @@
         {
           "date": "2026-12-10",
           "raw": 0.86
+        },
+        {
+          "date": "2026-12-11",
+          "raw": 0.87
         }
       ]
     },
@@ -24154,10 +24159,6 @@
       "score": 50.0,
       "rating": "Neutral",
       "history": [
-        {
-          "date": "2025-12-11",
-          "raw": 14.85
-        },
         {
           "date": "2025-12-12",
           "raw": 15.74
@@ -25153,6 +25154,10 @@
         {
           "date": "2026-12-10",
           "raw": 26.23
+        },
+        {
+          "date": "2026-12-11",
+          "raw": 23.25
         }
       ]
     },
@@ -25160,13 +25165,9 @@
       "key": "junk_bond_demand",
       "short": "Junk bond demand",
       "name": "High-yield vs. Treasury spread",
-      "score": 5.6,
+      "score": 9.6,
       "rating": "Extreme Fear",
       "history": [
-        {
-          "date": "2025-12-11",
-          "raw": 1.36
-        },
         {
           "date": "2025-12-12",
           "raw": 1.35
@@ -26166,6 +26167,10 @@
         {
           "date": "2026-12-10",
           "raw": 1.31
+        },
+        {
+          "date": "2026-12-11",
+          "raw": 1.3
         }
       ]
     },
@@ -26173,13 +26178,9 @@
       "key": "safe_haven_demand",
       "short": "Safe-haven demand",
       "name": "Stock vs. Treasury yield spread",
-      "score": 4.6,
+      "score": 6.2,
       "rating": "Extreme Fear",
       "history": [
-        {
-          "date": "2025-12-11",
-          "raw": 2.69
-        },
         {
           "date": "2025-12-12",
           "raw": 1.72
@@ -27175,6 +27176,10 @@
         {
           "date": "2026-12-10",
           "raw": -8.56
+        },
+        {
+          "date": "2026-12-11",
+          "raw": -8.36
         }
       ]
     }
