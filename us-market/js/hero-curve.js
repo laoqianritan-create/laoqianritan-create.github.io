@@ -27,7 +27,7 @@ import { fetchJSON } from './utils.js?v=187f93bb7f';
 
   Promise.all([
     fetchJSON('data/sp500_century.json?v=50a9536686').catch(() => null),
-    fetchJSON('data/sp500_pe.json?v=1001ace78d').catch(() => null),
+    fetchJSON('data/sp500_pe.json?v=40dae3af7e').catch(() => null),
   ])
     .then(([centuryPayload, pePayload]) => {
       const series = (centuryPayload?.series || [])
