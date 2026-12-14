@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:44:14+08:00",
+  "updated": "2026-12-14T09:49:04+08:00",
   "latest_date": "2026-12-11",
   "caliber": "CNN Fear & Greed Index, official methodology: seven equal-weighted z-scored components mapped linearly to 0—100. 0—24 Extreme Fear / 25—44 Fear / 45—55 Neutral / 56—75 Greed / 76—100 Extreme Greed. Daily; the data date is updated after the US close. History starts 2011-01-03; before 2021-02-01 CNN used the legacy methodology (integer scores, old weights), so comparisons across that date should note the regime change — after it, the current seven-component equal-weighted method applies.",
   "source": {
@@ -16,8 +16,8 @@
     "pre_break_days": 2536,
     "post_break_days": 1474,
     "archive_rows": 3988,
-    "prior_local_rows": 4009,
-    "official_window": 251,
+    "prior_local_rows": 4010,
+    "official_window": 250,
     "gapfilled": 0
   },
   "current": {
@@ -20116,10 +20116,6 @@
       "rating": "Extreme Fear",
       "history": [
         {
-          "date": "2025-12-12",
-          "raw": 6827.41
-        },
-        {
           "date": "2025-12-15",
           "raw": 6816.51
         },
@@ -21124,10 +21120,6 @@
       "score": 32.2,
       "rating": "Fear",
       "history": [
-        {
-          "date": "2025-12-12",
-          "raw": 1.38
-        },
         {
           "date": "2025-12-15",
           "raw": 1.68
@@ -22138,10 +22130,6 @@
       "rating": "Neutral",
       "history": [
         {
-          "date": "2025-12-12",
-          "raw": 1161.56
-        },
-        {
           "date": "2025-12-15",
           "raw": 1173.39
         },
@@ -23151,10 +23139,6 @@
       "rating": "Extreme Fear",
       "history": [
         {
-          "date": "2025-12-12",
-          "raw": 0.64
-        },
-        {
           "date": "2025-12-15",
           "raw": 0.6
         },
@@ -24160,10 +24144,6 @@
       "rating": "Neutral",
       "history": [
         {
-          "date": "2025-12-12",
-          "raw": 15.74
-        },
-        {
           "date": "2025-12-15",
           "raw": 16.5
         },
@@ -25168,10 +25148,6 @@
       "score": 9.6,
       "rating": "Extreme Fear",
       "history": [
-        {
-          "date": "2025-12-12",
-          "raw": 1.35
-        },
         {
           "date": "2025-12-15",
           "raw": 1.33
@@ -26181,10 +26157,6 @@
       "score": 6.2,
       "rating": "Extreme Fear",
       "history": [
-        {
-          "date": "2025-12-12",
-          "raw": 1.72
-        },
         {
           "date": "2025-12-15",
           "raw": 2.56
