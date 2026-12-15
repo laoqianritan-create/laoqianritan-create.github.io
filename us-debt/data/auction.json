@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "source": "Treasury Fiscal Data auctions_query（历史）+ treasury_securities_auctions_v2（2026-11-14 起，老表停更）",
   "weekly": [
     {
@@ -8437,6 +8437,12 @@
       "date": "2026-12-07",
       "avg_btc": 2.72,
       "amount_billion": 703.1
+    },
+    {
+      "week": "2026-W51",
+      "date": "2026-12-14",
+      "avg_btc": 2.74,
+      "amount_billion": 190.9
     }
   ]
 }

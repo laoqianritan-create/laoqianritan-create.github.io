@@ -2,11 +2,11 @@
   "series_id": "SOFR",
   "friendly": "sofr",
   "source": "FRED",
-  "fetched": "2026-12-14",
-  "count": 2170,
+  "fetched": "2026-12-15",
+  "count": 2171,
   "latest": {
-    "date": "2026-12-10",
-    "value": 4.15
+    "date": "2026-12-11",
+    "value": 4.13
   },
   "data": [
     {
@@ -8688,6 +8688,10 @@
     {
       "date": "2026-12-10",
       "value": 4.15
+    },
+    {
+      "date": "2026-12-11",
+      "value": 4.13
     }
   ]
 }

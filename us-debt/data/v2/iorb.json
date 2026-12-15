@@ -2,10 +2,10 @@
   "series_id": "IORB",
   "friendly": "iorb",
   "source": "FRED",
-  "fetched": "2026-12-14",
-  "count": 1965,
+  "fetched": "2026-12-15",
+  "count": 1966,
   "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "value": 4.15
   },
   "data": [
@@ -7867,6 +7867,10 @@
     },
     {
       "date": "2026-12-14",
+      "value": 4.15
+    },
+    {
+      "date": "2026-12-15",
       "value": 4.15
     }
   ]
