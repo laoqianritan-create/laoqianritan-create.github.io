@@ -140,7 +140,7 @@ const FILES = {
   cagrPaths:      'data/sp500_cagr_paths.json?v=4f5209121a',
   // Cross / NDX
   nasdaqComp:     'data/nasdaq_composite.json?v=1b718359c0',
-  nasdaq100:      'data/nasdaq100_panels.json?v=89169c8e8b',
+  nasdaq100:      'data/nasdaq100_panels.json?v=ca858a7226',
   dowCentury:     'data/dow_jones_century.json?v=8d1b2558d8',
   ndxAnnualLong:  'data/ndx_annual_returns_long.json?v=886703f929',
   ndxAnnualTr:    'data/ndx_annual_tr.json?v=160acbde95',
@@ -152,7 +152,7 @@ const FILES = {
   ndxRolling5y:   'data/ndx_rolling5y.json?v=041f2f70b6',
   ndxIntrayearDd: 'data/ndx_intrayear_dd.json?v=039f6bdf49',
   ndxVxn:         'data/ndx_vxn.json?v=b36ce78f9b',
-  qqqDetails:     'data/qqq_return_details.json?v=e4ea53e1ec',
+  qqqDetails:     'data/qqq_return_details.json?v=9b3146e2f3',
   equalWeight:    'data/sp500_equal_weight.json?v=696199016f',
   ndxBreadth:     'data/ndx_breadth.json?v=c1b8e33a3a',
   // Style ETF
