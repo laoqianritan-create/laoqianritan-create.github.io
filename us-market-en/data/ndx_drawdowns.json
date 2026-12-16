@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "ticker": "^NDX",
   "caliber": "Close-to-close, peak to trough; the peak is the prior high within the range and recovery is the first close back at that peak. Each trough-to-recovery stretch is rescanned, so a fresh decline inside a long unrecovered drawdown (e.g. Oct 2007 → Nov 2008) counts as its own event. Events ≥5% are recorded; the panel shows ≥10%.",
   "drawdowns": [
@@ -1294,6 +1294,21 @@
       "depth": 2
     },
     {
+      "period": "2026: Dec 3 - ?",
+      "peak_date": "2026-12-03",
+      "trough_date": "2026-12-15",
+      "days": 12,
+      "high": 27610.99,
+      "low": 25728.48,
+      "decline": -0.0682,
+      "category": "mechanical_scare",
+      "cause": "",
+      "active": true,
+      "recovery_days": null,
+      "recovery_date": null,
+      "depth": 1
+    },
+    {
       "period": "2003: Mar 21 – Mar 31",
       "peak_date": "2003-03-21",
       "trough_date": "2003-03-31",
@@ -1561,21 +1576,6 @@
       "active": false,
       "recovery_days": 11,
       "recovery_date": "1998-01-20",
-      "depth": 1
-    },
-    {
-      "period": "2026: Dec 3 - ?",
-      "peak_date": "2026-12-03",
-      "trough_date": "2026-12-14",
-      "days": 11,
-      "high": 27610.99,
-      "low": 25951.63,
-      "decline": -0.0601,
-      "category": "mechanical_scare",
-      "cause": "",
-      "active": true,
-      "recovery_days": null,
-      "recovery_date": null,
       "depth": 1
     },
     {
