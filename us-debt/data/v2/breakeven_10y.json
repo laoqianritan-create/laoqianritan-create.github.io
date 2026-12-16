@@ -2,11 +2,11 @@
   "series_id": "T10YIE",
   "friendly": "breakeven_10y",
   "source": "FRED",
-  "fetched": "2026-12-15",
-  "count": 5991,
+  "fetched": "2026-12-16",
+  "count": 5992,
   "latest": {
-    "date": "2026-12-14",
-    "value": 2.08
+    "date": "2026-12-15",
+    "value": 2.07
   },
   "data": [
     {
@@ -23972,6 +23972,10 @@
     {
       "date": "2026-12-14",
       "value": 2.08
+    },
+    {
+      "date": "2026-12-15",
+      "value": 2.07
     }
   ]
 }
