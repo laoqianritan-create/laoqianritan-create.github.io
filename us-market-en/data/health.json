@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 09:54:17",
+  "generated_at": "2026-12-17 10:16:56",
   "today": "2026-12-17",
   "overall": "warn",
   "stale_count": 3,
@@ -7,11 +7,11 @@
     {
       "file": "sp500_price.json",
       "label": "S&P 500 Daily",
-      "updated": "2026-12-15",
-      "days_old": 2,
+      "updated": "2026-12-16",
+      "days_old": 1,
       "status": "fresh",
       "series_end": {
-        "series": "2026-12-15"
+        "series": "2026-12-16"
       }
     },
     {
@@ -75,7 +75,7 @@
     {
       "file": "sp500_bull_markets.json",
       "label": "Bull markets since 1966",
-      "updated": "2026-12-17T09:51:28",
+      "updated": "2026-12-17T10:16:12",
       "days_old": 0,
       "status": "fresh"
     },
@@ -158,18 +158,18 @@
             "end": "2026-12-09",
             "age_days": 7,
             "max_age_days": 21,
-            "last_successful_fetch": "2026-12-17T01:51:43+00:00",
+            "last_successful_fetch": "2026-12-17T02:16:25+00:00",
             "status": "OK"
           },
           "monthly": {
             "end": "2026-10-31",
             "age_days": 46,
             "max_age_days": 90,
-            "last_successful_fetch": "2026-12-17T01:51:43+00:00",
+            "last_successful_fetch": "2026-12-17T02:16:25+00:00",
             "status": "OK"
           }
         },
-        "last_successful_fetch": "2026-12-17T01:51:43+00:00",
+        "last_successful_fetch": "2026-12-17T02:16:25+00:00",
         "source_release_date": null,
         "fetch_age_days": 0,
         "status": "OK",
@@ -179,7 +179,7 @@
         "weekly": "2026-12-09",
         "monthly": "2026-10-31"
       },
-      "last_successful_fetch": "2026-12-17T01:51:43+00:00"
+      "last_successful_fetch": "2026-12-17T02:16:25+00:00"
     },
     {
       "file": "ici_mmf.json",
@@ -209,7 +209,7 @@
         "max_quarter_end_age_days": 165,
         "source_release_date": "2026-12-10",
         "next_release_date": null,
-        "last_successful_fetch": "2026-12-17T01:51:57+00:00",
+        "last_successful_fetch": "2026-12-17T02:16:37+00:00",
         "fetch_age_days": 0,
         "last_fetch_failure": null,
         "status": "OK",
@@ -218,12 +218,12 @@
       "series_end": {
         "ownership_pct": "2026-09-30"
       },
-      "last_successful_fetch": "2026-12-17T01:51:57+00:00"
+      "last_successful_fetch": "2026-12-17T02:16:37+00:00"
     },
     {
       "file": "cnn_fear_greed.json",
       "label": "CNN Fear & Greed Index",
-      "updated": "2026-12-17T09:51:59+08:00",
+      "updated": "2026-12-17T10:16:39+08:00",
       "days_old": 0,
       "status": "fresh",
       "series_end": {
@@ -233,7 +233,7 @@
     {
       "file": "aaii_sentiment.json",
       "label": "AAII Individual Investor Sentiment",
-      "updated": "2026-12-17T09:54:01+08:00",
+      "updated": "2026-12-17T10:16:42+08:00",
       "days_old": 0,
       "status": "fresh",
       "series_end": {
@@ -243,7 +243,7 @@
     {
       "file": "naaim_exposure.json",
       "label": "NAAIM Exposure Index",
-      "updated": "2026-12-17T09:54:01+08:00",
+      "updated": "2026-12-17T10:16:42+08:00",
       "days_old": 0,
       "status": "upstream_frozen",
       "upstream_note": "NAAIM went subscription-only on 2026-08-01 and the public feed was retired; the series is frozen at 2026-07-29. Upstream froze, this is not a local fetch failure. Continuing the series would require a Professional Partner subscription (600 USD/year), not purchased.",
