@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "overview": {
     "symbol": "QQQ",
     "name": "Invesco QQQ Trust Series I",
     "count": 104,
-    "top10Weight": 44.76,
+    "top10Weight": 44.75,
     "top25Weight": 0,
     "otherWeight": 100,
     "aum": 446462030000.0,
-    "peRatio": 24.61,
-    "holdingsDate": "Dec 14, 2026",
+    "peRatio": 24.53,
+    "holdingsDate": "Dec 16, 2026",
     "quote": {}
   },
   "source": {
@@ -41,12 +41,12 @@
       "subsector": "Technology",
       "price": 326.57,
       "marketCap": null,
-      "dividendYield": 0.32,
-      "return1y": 20.96,
-      "ytdReturn": 21.33,
+      "dividendYield": 0.33,
+      "return1y": 20.55,
+      "ytdReturn": 20.92,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           270.9,
           271.25,
@@ -297,7 +297,8 @@
           341.43,
           338.65,
           332.67,
-          327.68
+          327.68,
+          326.57
         ]
       },
       "qqqWeight": null,
@@ -312,11 +313,11 @@
       "price": 182.21,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 34.64,
-      "ytdReturn": 35.42,
+      "return1y": 36.2,
+      "ytdReturn": 36.99,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           133.78,
           133.99,
@@ -567,7 +568,8 @@
           184.07,
           189.61,
           185.78,
-          180.12
+          180.12,
+          182.21
         ]
       },
       "qqqWeight": null,
@@ -582,11 +584,11 @@
       "price": 201.28,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -44.14,
-      "ytdReturn": -40.56,
+      "return1y": -43.25,
+      "ytdReturn": -39.61,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           354.66,
           355.81,
@@ -837,7 +839,8 @@
           204.02,
           207.89,
           204.93,
-          198.12
+          198.12,
+          201.28
         ]
       },
       "qqqWeight": null,
@@ -851,12 +854,12 @@
       "subsector": "Technology",
       "price": 339.24,
       "marketCap": null,
-      "dividendYield": 1.35,
-      "return1y": 20.69,
-      "ytdReturn": 19.5,
+      "dividendYield": 1.3,
+      "return1y": 26.68,
+      "ytdReturn": 25.43,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           267.79,
           271.63,
@@ -1107,7 +1110,8 @@
           327.89,
           338.61,
           326.83,
-          323.19
+          323.19,
+          339.24
         ]
       },
       "qqqWeight": null,
@@ -1121,12 +1125,12 @@
       "subsector": "Industrials",
       "price": 304.89,
       "marketCap": null,
-      "dividendYield": 2.46,
-      "return1y": 16.51,
-      "ytdReturn": 22.31,
+      "dividendYield": 2.49,
+      "return1y": 18.13,
+      "ytdReturn": 24.01,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           258.09,
           253.72,
@@ -1377,7 +1381,8 @@
           314.48,
           311.3,
           308.4,
-          300.71
+          300.71,
+          304.89
         ]
       },
       "qqqWeight": null,
@@ -1392,11 +1397,11 @@
       "price": 216.81,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -25.97,
-      "ytdReturn": -24.36,
+      "return1y": -26.0,
+      "ytdReturn": -24.39,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           292.97,
           299.24,
@@ -1647,7 +1652,8 @@
           230.95,
           229.44,
           225.81,
-          216.88
+          216.88,
+          216.81
         ]
       },
       "qqqWeight": null,
@@ -1661,12 +1667,12 @@
       "subsector": "Utilities",
       "price": 121.53,
       "marketCap": null,
-      "dividendYield": 3.16,
-      "return1y": 8.74,
-      "ytdReturn": 7.71,
+      "dividendYield": 3.19,
+      "return1y": 9.2,
+      "ytdReturn": 8.17,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           111.29,
           112.13,
@@ -1917,7 +1923,8 @@
           124.07,
           121.17,
           122.81,
-          121.02
+          121.02,
+          121.53
         ]
       },
       "qqqWeight": null,
@@ -1932,11 +1939,11 @@
       "price": 207.41,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 33.91,
-      "ytdReturn": 4.59,
+      "return1y": 47.9,
+      "ytdReturn": 15.51,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           140.24,
           145.88,
@@ -2187,7 +2194,8 @@
           179.5,
           187.07,
           184.34,
-          187.8
+          187.8,
+          207.41
         ]
       },
       "qqqWeight": null,
@@ -2202,11 +2210,11 @@
       "price": 170.12,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -57.57,
-      "ytdReturn": -58.43,
+      "return1y": -56.61,
+      "ytdReturn": -57.49,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           392.1,
           396.04,
@@ -2457,7 +2465,8 @@
           173.52,
           170.96,
           168.07,
-          166.35
+          166.35,
+          170.12
         ]
       },
       "qqqWeight": null,
@@ -2471,12 +2480,12 @@
       "subsector": "Technology",
       "price": 304.9,
       "marketCap": null,
-      "dividendYield": 0.71,
-      "return1y": 17.45,
-      "ytdReturn": 8.45,
+      "dividendYield": 0.7,
+      "return1y": 23.43,
+      "ytdReturn": 13.98,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           247.02,
           252.22,
@@ -2727,7 +2736,8 @@
           296.9,
           309.87,
           297.27,
-          290.13
+          290.13,
+          304.9
         ]
       },
       "qqqWeight": null,
@@ -2742,11 +2752,11 @@
       "price": 454.45,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 109.88,
-      "ytdReturn": 86.06,
+      "return1y": 129.39,
+      "ytdReturn": 103.36,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           198.11,
           201.06,
@@ -2997,7 +3007,8 @@
           407.45,
           420.28,
           408.5,
-          415.79
+          415.79,
+          454.45
         ]
       },
       "qqqWeight": null,
@@ -3011,12 +3022,12 @@
       "subsector": "Health Care",
       "price": 466.91,
       "marketCap": null,
-      "dividendYield": 2.22,
-      "return1y": 46.1,
-      "ytdReturn": 45.38,
+      "dividendYield": 2.26,
+      "return1y": 46.99,
+      "ytdReturn": 46.26,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           317.64,
           316.09,
@@ -3267,7 +3278,8 @@
           471.67,
           472.32,
           474.83,
-          464.08
+          464.08,
+          466.91
         ]
       },
       "qqqWeight": null,
@@ -3282,11 +3294,11 @@
       "price": 250.29,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 13.38,
-      "ytdReturn": 10.76,
+      "return1y": 13.12,
+      "ytdReturn": 10.5,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           221.27,
           226.76,
@@ -3537,7 +3549,8 @@
           249.89,
           252.39,
           253.28,
-          250.87
+          250.87,
+          250.29
         ]
       },
       "qqqWeight": null,
@@ -3552,11 +3565,11 @@
       "price": 448.21,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -34.18,
-      "ytdReturn": -30.05,
+      "return1y": -31.79,
+      "ytdReturn": -27.51,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           657.13,
           694.37,
@@ -3807,7 +3820,8 @@
           438.37,
           448.53,
           431.93,
-          432.54
+          432.54,
+          448.21
         ]
       },
       "qqqWeight": null,
@@ -3822,11 +3836,11 @@
       "price": 170.79,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 36.53,
-      "ytdReturn": 36.35,
+      "return1y": 49.06,
+      "ytdReturn": 48.86,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           114.58,
           113.51,
@@ -4077,7 +4091,8 @@
           152.12,
           156.95,
           151.9,
-          156.44
+          156.44,
+          170.79
         ]
       },
       "qqqWeight": null,
@@ -4091,12 +4106,12 @@
       "subsector": "Technology",
       "price": 1329.46,
       "marketCap": null,
-      "dividendYield": 0.73,
-      "return1y": 26.03,
-      "ytdReturn": 9.97,
+      "dividendYield": 0.7,
+      "return1y": 31.73,
+      "ytdReturn": 14.94,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           1009.24,
           1030.0,
@@ -4126,7 +4141,7 @@
           1404.74,
           1445.73,
           1414.25,
-          1446.3,
+          1446.29,
           1414.33,
           1432.61,
           1387.38,
@@ -4347,7 +4362,8 @@
           1247.01,
           1313.11,
           1271.57,
-          1271.99
+          1271.99,
+          1329.46
         ]
       },
       "qqqWeight": null,
@@ -4361,12 +4377,12 @@
       "subsector": "Technology",
       "price": 360.68,
       "marketCap": null,
-      "dividendYield": 0.83,
-      "return1y": 8.14,
-      "ytdReturn": 1.23,
+      "dividendYield": 0.8,
+      "return1y": 11.45,
+      "ytdReturn": 4.33,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           323.61,
           327.45,
@@ -4375,7 +4391,7 @@
           347.41,
           348.3,
           350.2,
-          347.48,
+          347.47,
           347.93,
           344.2,
           345.71,
@@ -4617,7 +4633,8 @@
           322.66,
           350.8,
           348.12,
-          349.95
+          349.95,
+          360.68
         ]
       },
       "qqqWeight": null,
@@ -4632,11 +4649,11 @@
       "price": 391.28,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -28.74,
-      "ytdReturn": -30.44,
+      "return1y": -28.86,
+      "ytdReturn": -30.56,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           550.0,
           563.28,
@@ -4887,7 +4904,8 @@
           385.31,
           394.08,
           392.09,
-          391.94
+          391.94,
+          391.28
         ]
       },
       "qqqWeight": null,
@@ -4901,12 +4919,12 @@
       "subsector": "Consumer Discretionary",
       "price": 146.09,
       "marketCap": null,
-      "dividendYield": 1.11,
-      "return1y": -30.73,
-      "ytdReturn": -30.5,
+      "dividendYield": 1.15,
+      "return1y": -30.93,
+      "ytdReturn": -30.7,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           211.52,
           211.7,
@@ -5157,7 +5175,8 @@
           151.16,
           155.47,
           151.4,
-          146.51
+          146.51,
+          146.09
         ]
       },
       "qqqWeight": null,
@@ -5171,12 +5190,12 @@
       "subsector": "Energy",
       "price": 44.39,
       "marketCap": null,
-      "dividendYield": 2.06,
-      "return1y": -2.18,
-      "ytdReturn": -6.02,
+      "dividendYield": 2.07,
+      "return1y": -0.45,
+      "ytdReturn": -4.36,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           44.59,
           43.78,
@@ -5427,7 +5446,8 @@
           46.72,
           46.39,
           44.62,
-          43.62
+          43.62,
+          44.39
         ]
       },
       "qqqWeight": null,
@@ -5441,12 +5461,12 @@
       "subsector": "Consumer Staples",
       "price": 117.29,
       "marketCap": null,
-      "dividendYield": 2.14,
+      "dividendYield": 2.13,
       "return1y": 30.4,
       "ytdReturn": 36.25,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           89.95,
           89.46,
@@ -5697,6 +5717,7 @@
           119.29,
           117.3,
           116.65,
+          117.29,
           117.29
         ]
       },
@@ -5712,11 +5733,11 @@
       "price": 307.23,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -3.44,
-      "ytdReturn": -2.62,
+      "return1y": -1.85,
+      "ytdReturn": -1.02,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           313.02,
           315.1,
@@ -5967,7 +5988,8 @@
           297.33,
           300.29,
           305.74,
-          302.26
+          302.26,
+          307.23
         ]
       },
       "qqqWeight": null,
@@ -5981,12 +6003,12 @@
       "subsector": "Utilities",
       "price": 252.0,
       "marketCap": null,
-      "dividendYield": 0.72,
-      "return1y": -28.52,
-      "ytdReturn": -33.45,
+      "dividendYield": 0.68,
+      "return1y": -25.65,
+      "ytdReturn": -30.78,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           338.95,
           358.91,
@@ -6007,7 +6029,7 @@
           333.87,
           331.55,
           328.42,
-          339.18,
+          339.17,
           305.88,
           293.65,
           292.62,
@@ -6237,7 +6259,8 @@
           233.16,
           225.93,
           235.7,
-          242.28
+          242.28,
+          252.0
         ]
       },
       "qqqWeight": null,
@@ -6251,12 +6274,12 @@
       "subsector": "Telecommunications",
       "price": 25.59,
       "marketCap": null,
-      "dividendYield": 5.06,
-      "return1y": -4.38,
-      "ytdReturn": -1.86,
+      "dividendYield": 5.16,
+      "return1y": -5.12,
+      "ytdReturn": -2.62,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           26.97,
           26.93,
@@ -6507,7 +6530,8 @@
           26.28,
           26.38,
           26.11,
-          25.79
+          25.79,
+          25.59
         ]
       },
       "qqqWeight": null,
@@ -6521,12 +6545,12 @@
       "subsector": "Consumer Discretionary",
       "price": 1013.51,
       "marketCap": null,
-      "dividendYield": 0.57,
-      "return1y": 21.3,
-      "ytdReturn": 22.45,
+      "dividendYield": 0.58,
+      "return1y": 21.5,
+      "ytdReturn": 22.66,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           834.16,
           829.27,
@@ -6777,7 +6801,8 @@
           1066.32,
           1048.88,
           1036.56,
-          1011.81
+          1011.81,
+          1013.51
         ]
       },
       "qqqWeight": null,
@@ -6792,11 +6817,11 @@
       "price": 32.84,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -16.31,
-      "ytdReturn": -13.34,
+      "return1y": -16.03,
+      "ytdReturn": -13.05,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           39.11,
           39.22,
@@ -7047,7 +7072,8 @@
           31.95,
           32.02,
           32.72,
-          32.73
+          32.73,
+          32.84
         ]
       },
       "qqqWeight": null,
@@ -7062,11 +7088,11 @@
       "price": 235.13,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 97.23,
-      "ytdReturn": 104.37,
+      "return1y": 100.1,
+      "ytdReturn": 107.35,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           117.5,
           119.31,
@@ -7317,7 +7343,8 @@
           234.57,
           231.4,
           227.34,
-          231.75
+          231.75,
+          235.13
         ]
       },
       "qqqWeight": null,
@@ -7332,11 +7359,11 @@
       "price": 47.16,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -36.11,
-      "ytdReturn": -48.01,
+      "return1y": -26.94,
+      "ytdReturn": -40.54,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           64.55,
           67.68,
@@ -7587,7 +7614,8 @@
           43.93,
           40.75,
           39.55,
-          41.24
+          41.24,
+          47.16
         ]
       },
       "qqqWeight": null,
@@ -7601,12 +7629,12 @@
       "subsector": "Telecommunications",
       "price": 120.15,
       "marketCap": null,
-      "dividendYield": 1.41,
-      "return1y": 58.73,
-      "ytdReturn": 57.8,
+      "dividendYield": 1.4,
+      "return1y": 61.02,
+      "ytdReturn": 60.08,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           74.62,
           75.55,
@@ -7673,7 +7701,7 @@
           77.5,
           76.65,
           77.8,
-          79.82,
+          79.81,
           80.77,
           81.1,
           78.89,
@@ -7857,7 +7885,8 @@
           116.08,
           117.58,
           119.01,
-          118.44
+          118.44,
+          120.15
         ]
       },
       "qqqWeight": null,
@@ -7871,12 +7900,12 @@
       "subsector": "Industrials",
       "price": 46.82,
       "marketCap": null,
-      "dividendYield": 1.17,
-      "return1y": 30.32,
-      "ytdReturn": 31.15,
+      "dividendYield": 1.2,
+      "return1y": 29.8,
+      "ytdReturn": 30.62,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           36.07,
           36.18,
@@ -8127,7 +8156,8 @@
           48.21,
           48.37,
           47.87,
-          47.01
+          47.01,
+          46.82
         ]
       },
       "qqqWeight": null,
@@ -8141,12 +8171,12 @@
       "subsector": "Industrials",
       "price": 217.59,
       "marketCap": null,
-      "dividendYield": 0.94,
-      "return1y": 16.71,
-      "ytdReturn": 18.28,
+      "dividendYield": 0.96,
+      "return1y": 17.28,
+      "ytdReturn": 18.86,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           185.53,
           188.02,
@@ -8287,7 +8317,7 @@
           180.94,
           179.29,
           176.82,
-          178.77,
+          178.76,
           182.85,
           183.43,
           191.43,
@@ -8397,7 +8427,8 @@
           220.3,
           223.09,
           220.56,
-          216.53
+          216.53,
+          217.59
         ]
       },
       "qqqWeight": null,
@@ -8412,11 +8443,11 @@
       "price": 166.06,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -24.14,
-      "ytdReturn": -23.62,
+      "return1y": -24.96,
+      "ytdReturn": -24.45,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           221.3,
           230.94,
@@ -8667,7 +8698,8 @@
           166.38,
           172.37,
           172.4,
-          167.88
+          167.88,
+          166.06
         ]
       },
       "qqqWeight": null,
@@ -8682,11 +8714,11 @@
       "price": 186.3,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 36.81,
-      "ytdReturn": 39.81,
+      "return1y": 36.27,
+      "ytdReturn": 39.27,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           136.71,
           138.29,
@@ -8937,7 +8969,8 @@
           174.41,
           165.35,
           176.0,
-          187.03
+          187.03,
+          186.3
         ]
       },
       "qqqWeight": null,
@@ -8952,11 +8985,11 @@
       "price": 77.87,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 16.75,
-      "ytdReturn": 15.36,
+      "return1y": 18.43,
+      "ytdReturn": 17.03,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           65.75,
           65.91,
@@ -9207,7 +9240,8 @@
           76.08,
           77.64,
           77.54,
-          76.76
+          76.76,
+          77.87
         ]
       },
       "qqqWeight": null,
@@ -9221,12 +9255,12 @@
       "subsector": "Utilities",
       "price": 42.79,
       "marketCap": null,
-      "dividendYield": 3.88,
-      "return1y": 0.39,
-      "ytdReturn": 1.07,
+      "dividendYield": 3.93,
+      "return1y": 0.36,
+      "ytdReturn": 1.05,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           42.64,
           42.69,
@@ -9477,7 +9511,8 @@
           44.44,
           43.6,
           43.26,
-          42.8
+          42.8,
+          42.79
         ]
       },
       "qqqWeight": null,
@@ -9491,12 +9526,12 @@
       "subsector": "Energy",
       "price": 162.59,
       "marketCap": null,
-      "dividendYield": 2.85,
-      "return1y": 8.21,
-      "ytdReturn": 9.44,
+      "dividendYield": 2.9,
+      "return1y": 8.04,
+      "ytdReturn": 9.26,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           150.49,
           143.59,
@@ -9747,7 +9782,8 @@
           180.5,
           170.04,
           165.83,
-          162.85
+          162.85,
+          162.59
         ]
       },
       "qqqWeight": null,
@@ -9761,12 +9797,12 @@
       "subsector": "Industrials",
       "price": 51.24,
       "marketCap": null,
-      "dividendYield": 2.01,
-      "return1y": 25.22,
-      "ytdReturn": 29.64,
+      "dividendYield": 2.03,
+      "return1y": 25.02,
+      "ytdReturn": 29.44,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           40.99,
           41.45,
@@ -10017,7 +10053,8 @@
           51.69,
           52.41,
           51.83,
-          51.32
+          51.32,
+          51.24
         ]
       },
       "qqqWeight": null,
@@ -10031,12 +10068,12 @@
       "subsector": "Industrials",
       "price": 61.58,
       "marketCap": null,
-      "dividendYield": 2.68,
-      "return1y": -5.17,
-      "ytdReturn": -2.79,
+      "dividendYield": 2.67,
+      "return1y": -4.51,
+      "ytdReturn": -2.11,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           64.49,
           64.79,
@@ -10287,7 +10324,8 @@
           59.03,
           60.77,
           61.35,
-          61.15
+          61.15,
+          61.58
         ]
       },
       "qqqWeight": null,
@@ -10302,11 +10340,11 @@
       "price": 174.13,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 116.18,
-      "ytdReturn": 120.34,
+      "return1y": 119.36,
+      "ytdReturn": 123.59,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           79.38,
           79.75,
@@ -10557,7 +10595,8 @@
           171.39,
           173.11,
           168.37,
-          171.6
+          171.6,
+          174.13
         ]
       },
       "qqqWeight": null,
@@ -10572,11 +10611,11 @@
       "price": 77.18,
       "marketCap": null,
       "dividendYield": 0.21,
-      "return1y": -7.66,
-      "ytdReturn": -8.15,
+      "return1y": -6.12,
+      "ytdReturn": -6.62,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           82.21,
           82.35,
@@ -10827,7 +10866,8 @@
           77.84,
           78.41,
           76.54,
-          75.92
+          75.92,
+          77.18
         ]
       },
       "qqqWeight": null,
@@ -10841,12 +10881,12 @@
       "subsector": "Health Care",
       "price": 155.24,
       "marketCap": null,
-      "dividendYield": 2.05,
-      "return1y": 30.21,
-      "ytdReturn": 29.95,
+      "dividendYield": 2.11,
+      "return1y": 30.89,
+      "ytdReturn": 30.63,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           118.6,
           118.71,
@@ -11097,7 +11137,8 @@
           168.52,
           165.38,
           158.8,
-          154.43
+          154.43,
+          155.24
         ]
       },
       "qqqWeight": null,
@@ -11111,12 +11152,12 @@
       "subsector": "Technology",
       "price": 261.96,
       "marketCap": null,
-      "dividendYield": 0.33,
-      "return1y": -12.89,
-      "ytdReturn": -17.66,
+      "dividendYield": 0.34,
+      "return1y": -11.87,
+      "ytdReturn": -16.69,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           297.25,
           302.92,
@@ -11367,7 +11408,8 @@
           268.34,
           264.8,
           263.04,
-          258.92
+          258.92,
+          261.96
         ]
       },
       "qqqWeight": null,
@@ -11382,11 +11424,11 @@
       "price": 266.0,
       "marketCap": null,
       "dividendYield": 0.33,
-      "return1y": -11.27,
-      "ytdReturn": -16.46,
+      "return1y": -10.11,
+      "ytdReturn": -15.37,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           295.92,
           301.64,
@@ -11637,7 +11679,8 @@
           271.98,
           268.85,
           266.59,
-          262.57
+          262.57,
+          266.0
         ]
       },
       "qqqWeight": null,
@@ -11651,12 +11694,12 @@
       "subsector": "Industrials",
       "price": 215.94,
       "marketCap": null,
-      "dividendYield": 1.25,
-      "return1y": 5.38,
-      "ytdReturn": 7.53,
+      "dividendYield": 1.3,
+      "return1y": 4.73,
+      "ytdReturn": 6.87,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           206.19,
           204.33,
@@ -11722,7 +11765,7 @@
           238.35,
           237.43,
           229.62,
-          231.19,
+          231.18,
           229.69,
           234.07,
           233.42,
@@ -11907,7 +11950,8 @@
           227.16,
           227.76,
           224.17,
-          217.28
+          217.28,
+          215.94
         ]
       },
       "qqqWeight": null,
@@ -11921,12 +11965,12 @@
       "subsector": "Industrials",
       "price": 166.48,
       "marketCap": null,
-      "dividendYield": 0.99,
-      "return1y": -18.24,
-      "ytdReturn": -18.24,
+      "dividendYield": 0.96,
+      "return1y": -16.56,
+      "ytdReturn": -16.56,
       "history": {
         "start": "2026-06-15",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           199.52,
           269.3,
@@ -12055,7 +12099,8 @@
           163.62,
           162.01,
           162.15,
-          163.12
+          163.12,
+          166.48
         ]
       },
       "qqqWeight": null,
@@ -12070,11 +12115,11 @@
       "price": 699.07,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -0.73,
-      "ytdReturn": 3.07,
+      "return1y": 0.5,
+      "ytdReturn": 4.34,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           695.6,
           697.1,
@@ -12325,7 +12370,8 @@
           707.59,
           710.58,
           692.53,
-          690.55
+          690.55,
+          699.07
         ]
       },
       "qqqWeight": null,
@@ -12340,11 +12386,11 @@
       "price": 53.65,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 42.36,
-      "ytdReturn": 30.32,
+      "return1y": 48.82,
+      "ytdReturn": 36.24,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           36.05,
           36.28,
@@ -12595,7 +12641,8 @@
           53.28,
           54.65,
           51.86,
-          51.32
+          51.32,
+          53.65
         ]
       },
       "qqqWeight": null,
@@ -12609,12 +12656,12 @@
       "subsector": "Technology",
       "price": 269.89,
       "marketCap": null,
-      "dividendYield": 2.0,
-      "return1y": -58.1,
-      "ytdReturn": -56.02,
+      "dividendYield": 2.05,
+      "return1y": -58.58,
+      "ytdReturn": -56.52,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           651.59,
           659.58,
@@ -12865,7 +12912,8 @@
           279.31,
           277.49,
           276.06,
-          273.0
+          273.0,
+          269.89
         ]
       },
       "qqqWeight": null,
@@ -12880,11 +12928,11 @@
       "price": 407.17,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -27.85,
-      "ytdReturn": -28.5,
+      "return1y": -26.88,
+      "ytdReturn": -27.55,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           556.86,
           561.89,
@@ -13135,7 +13183,8 @@
           395.64,
           402.67,
           410.35,
-          401.79
+          401.79,
+          407.17
         ]
       },
       "qqqWeight": null,
@@ -13149,12 +13198,12 @@
       "subsector": "Consumer Staples",
       "price": 32.33,
       "marketCap": null,
-      "dividendYield": 2.79,
-      "return1y": 18.82,
-      "ytdReturn": 19.2,
+      "dividendYield": 2.85,
+      "return1y": 18.93,
+      "ytdReturn": 19.32,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           27.18,
           27.23,
@@ -13405,7 +13454,8 @@
           33.09,
           32.94,
           32.97,
-          32.3
+          32.3,
+          32.33
         ]
       },
       "qqqWeight": null,
@@ -13419,12 +13469,12 @@
       "subsector": "Technology",
       "price": 140.91,
       "marketCap": null,
-      "dividendYield": 0.68,
-      "return1y": 13.82,
-      "ytdReturn": 4.67,
+      "dividendYield": 0.65,
+      "return1y": 20.86,
+      "ytdReturn": 11.14,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           116.59,
           121.6,
@@ -13675,7 +13725,8 @@
           136.25,
           142.1,
           135.3,
-          132.71
+          132.71,
+          140.91
         ]
       },
       "qqqWeight": null,
@@ -13689,12 +13740,12 @@
       "subsector": "Basic Materials",
       "price": 487.91,
       "marketCap": null,
-      "dividendYield": 1.28,
-      "return1y": 17.01,
+      "dividendYield": 1.31,
+      "return1y": 17.02,
       "ytdReturn": 15.17,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           416.94,
           413.64,
@@ -13945,7 +13996,8 @@
           507.98,
           504.56,
           500.69,
-          487.88
+          487.88,
+          487.91
         ]
       },
       "qqqWeight": null,
@@ -13960,11 +14012,11 @@
       "price": 630.44,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 82.76,
-      "ytdReturn": 51.58,
+      "return1y": 96.86,
+      "ytdReturn": 63.28,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           320.25,
           337.13,
@@ -14215,7 +14267,8 @@
           552.6,
           574.78,
           575.05,
-          585.28
+          585.28,
+          630.44
         ]
       },
       "qqqWeight": null,
@@ -14229,12 +14282,12 @@
       "subsector": "Technology",
       "price": 184.87,
       "marketCap": null,
-      "dividendYield": 0.76,
-      "return1y": 11.02,
-      "ytdReturn": -7.03,
+      "dividendYield": 0.71,
+      "return1y": 19.83,
+      "ytdReturn": 0.35,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           154.28,
           163.95,
@@ -14327,7 +14380,7 @@
           258.6,
           250.39,
           247.92,
-          257.0,
+          256.99,
           255.86,
           257.7,
           274.87,
@@ -14485,7 +14538,8 @@
           177.87,
           182.15,
           174.49,
-          171.27
+          171.27,
+          184.87
         ]
       },
       "qqqWeight": null,
@@ -14499,12 +14553,12 @@
       "subsector": "Consumer Discretionary",
       "price": 395.77,
       "marketCap": null,
-      "dividendYield": 0.71,
-      "return1y": 29.35,
-      "ytdReturn": 27.97,
+      "dividendYield": 0.74,
+      "return1y": 28.62,
+      "ytdReturn": 27.25,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           307.71,
           304.48,
@@ -14755,7 +14809,8 @@
           421.29,
           417.82,
           409.43,
-          398.01
+          398.01,
+          395.77
         ]
       },
       "qqqWeight": null,
@@ -14769,12 +14824,12 @@
       "subsector": "Technology",
       "price": 59.3,
       "marketCap": null,
-      "dividendYield": 3.21,
-      "return1y": -9.04,
-      "ytdReturn": -10.5,
+      "dividendYield": 3.07,
+      "return1y": -4.97,
+      "ytdReturn": -6.49,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           62.4,
           62.47,
@@ -15025,7 +15080,8 @@
           57.2,
           59.5,
           56.66,
-          56.76
+          56.76,
+          59.3
         ]
       },
       "qqqWeight": null,
@@ -15039,12 +15095,12 @@
       "subsector": "Consumer Staples",
       "price": 62.59,
       "marketCap": null,
-      "dividendYield": 3.3,
-      "return1y": 21.83,
-      "ytdReturn": 21.11,
+      "dividendYield": 3.32,
+      "return1y": 20.43,
+      "ytdReturn": 19.71,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           51.97,
           52.9,
@@ -15295,7 +15351,8 @@
           65.34,
           64.59,
           62.98,
-          63.32
+          63.32,
+          62.59
         ]
       },
       "qqqWeight": null,
@@ -15310,11 +15367,11 @@
       "price": 1418.38,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -27.2,
-      "ytdReturn": -29.32,
+      "return1y": -25.98,
+      "ytdReturn": -28.14,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           1916.28,
           1964.46,
@@ -15565,7 +15622,8 @@
           1420.0,
           1456.27,
           1424.0,
-          1394.98
+          1394.98,
+          1418.38
         ]
       },
       "qqqWeight": null,
@@ -15579,12 +15637,12 @@
       "subsector": "Technology",
       "price": 677.91,
       "marketCap": null,
-      "dividendYield": 0.32,
-      "return1y": 1.6,
-      "ytdReturn": 1.46,
+      "dividendYield": 0.31,
+      "return1y": 4.72,
+      "ytdReturn": 4.58,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           647.34,
           662.24,
@@ -15835,7 +15893,8 @@
           648.84,
           686.82,
           659.14,
-          657.72
+          657.72,
+          677.91
         ]
       },
       "qqqWeight": null,
@@ -15850,11 +15909,11 @@
       "price": 43.94,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 16.76,
-      "ytdReturn": 13.97,
+      "return1y": 18.21,
+      "ytdReturn": 15.39,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           37.17,
           37.73,
@@ -16105,7 +16164,8 @@
           42.82,
           42.74,
           42.93,
-          43.4
+          43.4,
+          43.94
         ]
       },
       "qqqWeight": null,
@@ -16119,12 +16179,12 @@
       "subsector": "Technology",
       "price": 1382.66,
       "marketCap": null,
-      "dividendYield": 0.62,
-      "return1y": 41.29,
-      "ytdReturn": 37.43,
+      "dividendYield": 0.58,
+      "return1y": 52.58,
+      "ytdReturn": 48.41,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           906.17,
           923.28,
@@ -16375,7 +16435,8 @@
           1289.46,
           1361.21,
           1288.3,
-          1280.33
+          1280.33,
+          1382.66
         ]
       },
       "qqqWeight": null,
@@ -16390,11 +16451,11 @@
       "price": 220.83,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 616.58,
-      "ytdReturn": 608.46,
+      "return1y": 623.8,
+      "ytdReturn": 615.59,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           30.51,
           30.95,
@@ -16645,7 +16706,8 @@
           238.7,
           235.11,
           227.18,
-          218.63
+          218.63,
+          220.83
         ]
       },
       "qqqWeight": null,
@@ -16659,12 +16721,12 @@
       "subsector": "Technology",
       "price": 159.15,
       "marketCap": null,
-      "dividendYield": 0.16,
-      "return1y": 82.88,
-      "ytdReturn": 67.15,
+      "dividendYield": 0.15,
+      "return1y": 95.13,
+      "ytdReturn": 78.34,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           81.56,
           84.33,
@@ -16915,7 +16977,8 @@
           145.17,
           148.86,
           147.51,
-          149.16
+          149.16,
+          159.15
         ]
       },
       "qqqWeight": null,
@@ -16929,12 +16992,12 @@
       "subsector": "Technology",
       "price": 422.29,
       "marketCap": null,
-      "dividendYield": 0.92,
+      "dividendYield": 0.93,
       "return1y": -10.57,
       "ytdReturn": -9.97,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           472.21,
           480.0,
@@ -17185,7 +17248,8 @@
           441.6,
           439.91,
           428.19,
-          422.28
+          422.28,
+          422.29
         ]
       },
       "qqqWeight": null,
@@ -17200,11 +17264,11 @@
       "price": 53.63,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -64.61,
-      "ytdReturn": -63.88,
+      "return1y": -66.56,
+      "ytdReturn": -65.88,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           160.38,
           158.24,
@@ -17455,7 +17519,8 @@
           64.33,
           60.16,
           59.05,
-          56.76
+          56.76,
+          53.63
         ]
       },
       "qqqWeight": null,
@@ -17469,12 +17534,12 @@
       "subsector": "Technology",
       "price": 801.79,
       "marketCap": null,
-      "dividendYield": 0.08,
-      "return1y": 229.95,
-      "ytdReturn": 135.81,
+      "dividendYield": 0.07,
+      "return1y": 255.93,
+      "ytdReturn": 154.38,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           225.26,
           248.27,
@@ -17725,7 +17790,8 @@
           709.77,
           756.75,
           739.65,
-          743.26
+          743.26,
+          801.79
         ]
       },
       "qqqWeight": null,
@@ -17740,11 +17806,11 @@
       "price": 93.4,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 13.41,
-      "ytdReturn": -4.87,
+      "return1y": 23.79,
+      "ytdReturn": 3.84,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           75.45,
           78.09,
@@ -17995,7 +18061,8 @@
           90.23,
           84.29,
           84.4,
-          85.57
+          85.57,
+          93.4
         ]
       },
       "qqqWeight": null,
@@ -18010,11 +18077,11 @@
       "price": 59.6,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -38.21,
-      "ytdReturn": -35.63,
+      "return1y": -37.12,
+      "ytdReturn": -34.5,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           94.79,
           94.0,
@@ -18265,7 +18332,8 @@
           59.99,
           61.89,
           59.41,
-          58.57
+          58.57,
+          59.6
         ]
       },
       "qqqWeight": null,
@@ -18280,11 +18348,11 @@
       "price": 123.28,
       "marketCap": null,
       "dividendYield": 0.81,
-      "return1y": -29.98,
-      "ytdReturn": -36.62,
+      "return1y": -27.6,
+      "ytdReturn": -34.46,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           170.27,
           173.46,
@@ -18535,7 +18603,8 @@
           125.57,
           127.53,
           123.62,
-          119.22
+          119.22,
+          123.28
         ]
       },
       "qqqWeight": null,
@@ -18549,12 +18618,12 @@
       "subsector": "Technology",
       "price": 252.66,
       "marketCap": null,
-      "dividendYield": 1.69,
-      "return1y": 10.12,
-      "ytdReturn": 11.09,
+      "dividendYield": 1.61,
+      "return1y": 15.13,
+      "ytdReturn": 16.14,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           219.46,
           218.33,
@@ -18805,7 +18874,8 @@
           251.26,
           252.0,
           240.55,
-          241.66
+          241.66,
+          252.66
         ]
       },
       "qqqWeight": null,
@@ -18819,12 +18889,12 @@
       "subsector": "Industrials",
       "price": 162.42,
       "marketCap": null,
-      "dividendYield": 0.7,
-      "return1y": 5.49,
-      "ytdReturn": 3.2,
+      "dividendYield": 0.71,
+      "return1y": 4.9,
+      "ytdReturn": 2.62,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           154.83,
           157.63,
@@ -19075,7 +19145,8 @@
           168.76,
           169.13,
           166.1,
-          163.33
+          163.33,
+          162.42
         ]
       },
       "qqqWeight": null,
@@ -19090,11 +19161,11 @@
       "price": 85.93,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -7.56,
-      "ytdReturn": -4.99,
+      "return1y": -7.45,
+      "ytdReturn": -4.88,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           92.85,
           91.79,
@@ -19345,7 +19416,8 @@
           90.95,
           90.59,
           89.97,
-          85.83
+          85.83,
+          85.93
         ]
       },
       "qqqWeight": null,
@@ -19360,11 +19432,11 @@
       "price": 455.27,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 139.66,
-      "ytdReturn": 145.1,
+      "return1y": 148.18,
+      "ytdReturn": 153.82,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           183.44,
           185.88,
@@ -19615,7 +19687,8 @@
           439.12,
           439.82,
           430.13,
-          439.64
+          439.64,
+          455.27
         ]
       },
       "qqqWeight": null,
@@ -19629,12 +19702,12 @@
       "subsector": "Industrials",
       "price": 107.13,
       "marketCap": null,
-      "dividendYield": 4.36,
-      "return1y": -4.78,
-      "ytdReturn": 2.32,
+      "dividendYield": 4.44,
+      "return1y": -4.11,
+      "ytdReturn": 3.04,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           111.72,
           109.36,
@@ -19885,7 +19958,8 @@
           112.68,
           110.62,
           109.28,
-          106.38
+          106.38,
+          107.13
         ]
       },
       "qqqWeight": null,
@@ -19899,12 +19973,12 @@
       "subsector": "Consumer Discretionary",
       "price": 103.07,
       "marketCap": null,
-      "dividendYield": 1.32,
-      "return1y": -4.97,
-      "ytdReturn": -6.1,
+      "dividendYield": 1.36,
+      "return1y": -5.4,
+      "ytdReturn": -6.53,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           108.95,
           108.82,
@@ -20155,7 +20229,8 @@
           106.75,
           107.06,
           106.37,
-          103.54
+          103.54,
+          103.07
         ]
       },
       "qqqWeight": null,
@@ -20170,11 +20245,11 @@
       "price": 86.53,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -16.71,
-      "ytdReturn": -24.45,
+      "return1y": -17.59,
+      "ytdReturn": -25.24,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           105.0,
           105.79,
@@ -20425,7 +20500,8 @@
           87.46,
           91.52,
           86.08,
-          87.45
+          87.45,
+          86.53
         ]
       },
       "qqqWeight": null,
@@ -20439,12 +20515,12 @@
       "subsector": "Consumer Staples",
       "price": 136.1,
       "marketCap": null,
-      "dividendYield": 4.26,
-      "return1y": -4.68,
-      "ytdReturn": 0.58,
+      "dividendYield": 4.35,
+      "return1y": -5.55,
+      "ytdReturn": -0.34,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           144.1,
           143.42,
@@ -20695,7 +20771,8 @@
           134.17,
           133.97,
           138.81,
-          137.36
+          137.36,
+          136.1
         ]
       },
       "qqqWeight": null,
@@ -20710,11 +20787,11 @@
       "price": 182.96,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 0.38,
-      "ytdReturn": 6.02,
+      "return1y": 3.2,
+      "ytdReturn": 9.0,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           177.29,
           185.69,
@@ -20965,7 +21042,8 @@
           180.87,
           179.83,
           175.89,
-          177.96
+          177.96,
+          182.96
         ]
       },
       "qqqWeight": null,
@@ -20979,12 +21057,12 @@
       "subsector": "Industrials",
       "price": 53.67,
       "marketCap": null,
-      "dividendYield": 1.03,
-      "return1y": -10.86,
-      "ytdReturn": -7.73,
+      "dividendYield": 1.04,
+      "return1y": -9.81,
+      "ytdReturn": -6.65,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           59.51,
           58.78,
@@ -21235,7 +21313,8 @@
           54.56,
           55.49,
           54.39,
-          53.05
+          53.05,
+          53.67
         ]
       },
       "qqqWeight": null,
@@ -21249,12 +21328,12 @@
       "subsector": "Technology",
       "price": 157.21,
       "marketCap": null,
-      "dividendYield": 2.48,
-      "return1y": -13.49,
-      "ytdReturn": -13.81,
+      "dividendYield": 2.34,
+      "return1y": -6.84,
+      "ytdReturn": -7.18,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           168.75,
           170.56,
@@ -21505,7 +21584,8 @@
           151.96,
           155.65,
           148.35,
-          145.98
+          145.98,
+          157.21
         ]
       },
       "qqqWeight": null,
@@ -21519,12 +21599,12 @@
       "subsector": "Health Care",
       "price": 1022.52,
       "marketCap": null,
-      "dividendYield": 0.36,
-      "return1y": 35.43,
-      "ytdReturn": 30.8,
+      "dividendYield": 0.37,
+      "return1y": 37.04,
+      "ytdReturn": 32.36,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           746.14,
           745.07,
@@ -21775,7 +21855,8 @@
           1035.6,
           1041.1,
           1034.47,
-          1010.46
+          1010.46,
+          1022.52
         ]
       },
       "qqqWeight": null,
@@ -21790,11 +21871,11 @@
       "price": 53.79,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 5.67,
-      "ytdReturn": -24.96,
+      "return1y": -0.32,
+      "ytdReturn": -29.21,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           53.96,
           59.92,
@@ -22045,7 +22126,8 @@
           56.67,
           55.84,
           56.92,
-          57.02
+          57.02,
+          53.79
         ]
       },
       "qqqWeight": null,
@@ -22059,12 +22141,12 @@
       "subsector": "Technology",
       "price": 445.35,
       "marketCap": null,
-      "dividendYield": 0.88,
-      "return1y": -0.29,
-      "ytdReturn": 3.56,
+      "dividendYield": 0.9,
+      "return1y": -0.57,
+      "ytdReturn": 3.27,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           447.91,
           446.2,
@@ -22315,7 +22397,8 @@
           472.56,
           467.47,
           456.88,
-          446.61
+          446.61,
+          445.35
         ]
       },
       "qqqWeight": null,
@@ -22329,12 +22412,12 @@
       "subsector": "Consumer Discretionary",
       "price": 197.99,
       "marketCap": null,
-      "dividendYield": 0.92,
-      "return1y": 6.22,
-      "ytdReturn": 6.22,
+      "dividendYield": 0.9,
+      "return1y": 9.25,
+      "ytdReturn": 9.25,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           181.23,
           181.07,
@@ -22384,7 +22467,7 @@
           198.9,
           199.87,
           201.82,
-          203.95,
+          203.94,
           200.63,
           196.01,
           211.76,
@@ -22585,7 +22668,8 @@
           189.96,
           190.33,
           192.96,
-          192.51
+          192.51,
+          197.99
         ]
       },
       "qqqWeight": null,
@@ -22599,12 +22683,12 @@
       "subsector": "Consumer Discretionary",
       "price": 100.61,
       "marketCap": null,
-      "dividendYield": 2.41,
-      "return1y": 23.68,
-      "ytdReturn": 25.51,
+      "dividendYield": 2.5,
+      "return1y": 20.93,
+      "ytdReturn": 22.71,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           83.2,
           87.31,
@@ -22855,7 +22939,8 @@
           104.19,
           102.76,
           104.43,
-          102.9
+          102.9,
+          100.61
         ]
       },
       "qqqWeight": null,
@@ -22870,11 +22955,11 @@
       "price": 168.26,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 4.2,
-      "ytdReturn": 7.2,
+      "return1y": 4.04,
+      "ytdReturn": 7.04,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           161.73,
           166.8,
@@ -23125,7 +23210,8 @@
           146.2,
           161.28,
           164.23,
-          168.52
+          168.52,
+          168.26
         ]
       },
       "qqqWeight": null,
@@ -23140,11 +23226,11 @@
       "price": 92.01,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 218.14,
-      "ytdReturn": 139.06,
+      "return1y": 255.89,
+      "ytdReturn": 167.43,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           25.85,
           27.43,
@@ -23395,7 +23481,8 @@
           85.43,
           85.59,
           86.2,
-          82.25
+          82.25,
+          92.01
         ]
       },
       "qqqWeight": null,
@@ -23410,11 +23497,11 @@
       "price": 451.12,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -1.29,
-      "ytdReturn": -6.91,
+      "return1y": -0.43,
+      "ytdReturn": -6.1,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           453.07,
           458.13,
@@ -23665,7 +23752,8 @@
           442.37,
           435.0,
           453.55,
-          447.22
+          447.22,
+          451.12
         ]
       },
       "qqqWeight": null,
@@ -23680,11 +23768,11 @@
       "price": 147.21,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -7.27,
-      "ytdReturn": -7.27,
+      "return1y": -8.54,
+      "ytdReturn": -8.54,
       "history": {
         "start": "2026-06-12",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           160.95,
           192.5,
@@ -23814,7 +23902,8 @@
           139.22,
           144.76,
           146.95,
-          149.25
+          149.25,
+          147.21
         ]
       },
       "qqqWeight": null,
@@ -23828,12 +23917,12 @@
       "subsector": "Technology",
       "price": 567.56,
       "marketCap": null,
-      "dividendYield": 0.58,
-      "return1y": 85.02,
-      "ytdReturn": 78.19,
+      "dividendYield": 0.54,
+      "return1y": 105.62,
+      "ytdReturn": 98.03,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           276.02,
           290.29,
@@ -24084,7 +24173,8 @@
           504.57,
           509.54,
           525.71,
-          510.69
+          510.69,
+          567.56
         ]
       },
       "qqqWeight": null,
@@ -24098,12 +24188,12 @@
       "subsector": "Technology",
       "price": 237.69,
       "marketCap": null,
-      "dividendYield": 0.24,
-      "return1y": 17.87,
-      "ytdReturn": 5.18,
+      "dividendYield": 0.22,
+      "return1y": 28.57,
+      "ytdReturn": 14.72,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           184.87,
           190.1,
@@ -24354,7 +24444,8 @@
           211.44,
           225.77,
           220.03,
-          217.92
+          217.92,
+          237.69
         ]
       },
       "qqqWeight": null,
@@ -24368,12 +24459,12 @@
       "subsector": "Telecommunications",
       "price": 154.07,
       "marketCap": null,
-      "dividendYield": 2.97,
-      "return1y": -20.01,
-      "ytdReturn": -20.09,
+      "dividendYield": 3.04,
+      "return1y": -20.93,
+      "ytdReturn": -21.01,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           194.85,
           195.72,
@@ -24624,7 +24715,8 @@
           161.43,
           158.27,
           157.69,
-          155.86
+          155.86,
+          154.07
         ]
       },
       "qqqWeight": null,
@@ -24638,12 +24730,12 @@
       "subsector": "Technology",
       "price": 98.95,
       "marketCap": null,
-      "dividendYield": 2.51,
-      "return1y": -21.15,
-      "ytdReturn": -17.58,
+      "dividendYield": 2.65,
+      "return1y": -21.77,
+      "ytdReturn": -18.23,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           126.49,
           125.91,
@@ -24894,7 +24986,8 @@
           106.39,
           105.0,
           104.2,
-          99.74
+          99.74,
+          98.95
         ]
       },
       "qqqWeight": null,
@@ -24909,11 +25002,11 @@
       "price": 363.56,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -21.63,
-      "ytdReturn": -16.41,
+      "return1y": -22.19,
+      "ytdReturn": -17.01,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           467.26,
           483.37,
@@ -25164,7 +25257,8 @@
           347.87,
           349.17,
           362.57,
-          366.18
+          366.18,
+          363.56
         ]
       },
       "qqqWeight": null,
@@ -25179,11 +25273,11 @@
       "price": 201.58,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -13.66,
-      "ytdReturn": -17.46,
+      "return1y": -16.2,
+      "ytdReturn": -19.88,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           240.55,
           246.65,
@@ -25434,7 +25528,8 @@
           225.8,
           231.96,
           210.15,
-          207.68
+          207.68,
+          201.58
         ]
       },
       "qqqWeight": null,
@@ -25448,12 +25543,12 @@
       "subsector": "Technology",
       "price": 273.26,
       "marketCap": null,
-      "dividendYield": 2.32,
-      "return1y": 51.69,
-      "ytdReturn": 49.1,
+      "dividendYield": 2.23,
+      "return1y": 60.02,
+      "ytdReturn": 57.29,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           170.77,
           172.43,
@@ -25518,7 +25613,7 @@
           191.55,
           187.93,
           185.48,
-          184.39,
+          184.4,
           185.81,
           191.72,
           193.83,
@@ -25704,7 +25799,8 @@
           269.79,
           275.85,
           261.85,
-          259.04
+          259.04,
+          273.26
         ]
       },
       "qqqWeight": null,
@@ -25719,11 +25815,11 @@
       "price": 516.94,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 15.65,
-      "ytdReturn": 14.98,
+      "return1y": 15.0,
+      "ytdReturn": 14.33,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           449.52,
           447.38,
@@ -25974,7 +26070,8 @@
           524.58,
           521.38,
           529.5,
-          519.85
+          519.85,
+          516.94
         ]
       },
       "qqqWeight": null,
@@ -25989,11 +26086,11 @@
       "price": 160.31,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -25.36,
-      "ytdReturn": -21.66,
+      "return1y": -25.78,
+      "ytdReturn": -22.1,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           216.0,
           218.08,
@@ -26244,7 +26341,8 @@
           166.35,
           163.99,
           163.14,
-          161.22
+          161.22,
+          160.31
         ]
       },
       "qqqWeight": null,
@@ -26258,12 +26356,12 @@
       "subsector": "Technology",
       "price": 347.8,
       "marketCap": null,
-      "dividendYield": 0.22,
-      "return1y": 88.66,
-      "ytdReturn": 67.11,
+      "dividendYield": 0.2,
+      "return1y": 109.52,
+      "ytdReturn": 85.59,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           166.0,
           174.73,
@@ -26514,7 +26612,8 @@
           296.74,
           303.89,
           315.35,
-          313.16
+          313.16,
+          347.8
         ]
       },
       "qqqWeight": null,
@@ -26528,12 +26627,12 @@
       "subsector": "Consumer Discretionary",
       "price": 119.43,
       "marketCap": null,
-      "dividendYield": 0.81,
-      "return1y": 4.94,
-      "ytdReturn": 7.63,
+      "dividendYield": 0.83,
+      "return1y": 4.12,
+      "ytdReturn": 6.8,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           114.7,
           113.88,
@@ -26784,7 +26883,8 @@
           124.37,
           124.17,
           122.6,
-          120.36
+          120.36,
+          119.43
         ]
       },
       "qqqWeight": null,
@@ -26798,12 +26898,12 @@
       "subsector": "Utilities",
       "price": 76.7,
       "marketCap": null,
-      "dividendYield": 3.08,
-      "return1y": 8.73,
-      "ytdReturn": 5.67,
+      "dividendYield": 3.09,
+      "return1y": 8.13,
+      "ytdReturn": 5.08,
       "history": {
         "start": "2025-12-17",
-        "end": "2026-12-15",
+        "end": "2026-12-16",
         "values": [
           70.94,
           71.39,
@@ -27054,7 +27154,8 @@
           77.9,
           75.51,
           76.98,
-          77.13
+          77.13,
+          76.7
         ]
       },
       "qqqWeight": null,
@@ -27073,8 +27174,8 @@
     }
   ],
   "annualReturns": {
-    "updated": "2026-12-15",
-    "average": 14.48,
+    "updated": "2026-12-16",
+    "average": 14.55,
     "positiveYears": 22,
     "negativeYears": 6,
     "best": {
@@ -27225,8 +27326,8 @@
       },
       {
         "year": 2026,
-        "date": "2026-12-15",
-        "value": 2.34
+        "date": "2026-12-16",
+        "value": 4.36
       }
     ],
     "proxy": {
