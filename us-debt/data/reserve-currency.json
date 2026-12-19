@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T01:40:18Z",
+  "updated": "2026-12-19T01:40:18Z",
   "source": "IMF COFER (Currency Composition of Official Foreign Exchange Reserves)",
   "source_url": "https://data.imf.org/COFER",
   "source_mode": "api",
   "methodology": "IMF COFER 7.x（BPM7 重述口径，非报告国估算计入）",
   "manual_maintenance": false,
-  "months_since_last_snapshot": 6,
+  "months_since_last_snapshot": 3,
   "stale_warning": false,
   "note": "季度发布，发布滞后约 3 个月；API 路径每日自动拉取",
   "periods": [
@@ -118,15 +118,16 @@
     "2025-Q3",
     "2025-Q4",
     "2026-Q1",
-    "2026-Q2"
+    "2026-Q2",
+    "2026-Q3"
   ],
-  "latest_period": "2026-Q2",
+  "latest_period": "2026-Q3",
   "latest": {
-    "usd": 56.7,
+    "usd": 56.3,
     "eur": 20.6,
-    "jpy": 5.0,
-    "gbp": 4.6,
-    "other": 13.2,
+    "jpy": 5.5,
+    "gbp": 4.7,
+    "other": 12.9,
     "cny": 2.1
   },
   "series": {
@@ -569,7 +570,11 @@
       },
       {
         "period": "2026-Q2",
-        "value": 56.7
+        "value": 56.8
+      },
+      {
+        "period": "2026-Q3",
+        "value": 56.3
       }
     ],
     "eur": [
@@ -959,7 +964,7 @@
       },
       {
         "period": "2023-Q1",
-        "value": 18.7
+        "value": 18.8
       },
       {
         "period": "2023-Q2",
@@ -1003,7 +1008,7 @@
       },
       {
         "period": "2025-Q4",
-        "value": 20.3
+        "value": 20.4
       },
       {
         "period": "2026-Q1",
@@ -1011,6 +1016,10 @@
       },
       {
         "period": "2026-Q2",
+        "value": 20.6
+      },
+      {
+        "period": "2026-Q3",
         "value": 20.6
       }
     ],
@@ -1449,11 +1458,15 @@
       },
       {
         "period": "2026-Q1",
-        "value": 5.4
+        "value": 5.5
       },
       {
         "period": "2026-Q2",
-        "value": 5.0
+        "value": 5.2
+      },
+      {
+        "period": "2026-Q3",
+        "value": 5.5
       }
     ],
     "gbp": [
@@ -1895,7 +1908,11 @@
       },
       {
         "period": "2026-Q2",
-        "value": 4.6
+        "value": 4.5
+      },
+      {
+        "period": "2026-Q3",
+        "value": 4.7
       }
     ],
     "other": [
@@ -2333,11 +2350,15 @@
       },
       {
         "period": "2026-Q1",
-        "value": 12.9
+        "value": 12.8
       },
       {
         "period": "2026-Q2",
-        "value": 13.2
+        "value": 12.8
+      },
+      {
+        "period": "2026-Q3",
+        "value": 12.9
       }
     ]
   }
