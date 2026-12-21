@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:13:05+08:00",
+  "updated": "2026-12-21T09:44:37+08:00",
   "latest_date": "2026-12-18",
   "caliber": "CNN Fear & Greed Index, official methodology: seven equal-weighted z-scored components mapped linearly to 0—100. 0—24 Extreme Fear / 25—44 Fear / 45—55 Neutral / 56—75 Greed / 76—100 Extreme Greed. Daily; the data date is updated after the US close. History starts 2011-01-03; before 2021-02-01 CNN used the legacy methodology (integer scores, old weights), so comparisons across that date should note the regime change — after it, the current seven-component equal-weighted method applies.",
   "source": {
@@ -17,7 +17,7 @@
     "post_break_days": 1479,
     "archive_rows": 3993,
     "prior_local_rows": 4015,
-    "official_window": 251,
+    "official_window": 250,
     "gapfilled": 0
   },
   "current": {
@@ -20141,10 +20141,6 @@
       "rating": "Extreme Fear",
       "history": [
         {
-          "date": "2025-12-19",
-          "raw": 6834.5
-        },
-        {
           "date": "2025-12-22",
           "raw": 6878.49
         },
@@ -21149,10 +21145,6 @@
       "score": 41.8,
       "rating": "Fear",
       "history": [
-        {
-          "date": "2025-12-19",
-          "raw": 2.87
-        },
         {
           "date": "2025-12-22",
           "raw": 3.2
@@ -22163,10 +22155,6 @@
       "rating": "Fear",
       "history": [
         {
-          "date": "2025-12-19",
-          "raw": 1143.16
-        },
-        {
           "date": "2025-12-22",
           "raw": 1162.14
         },
@@ -23176,10 +23164,6 @@
       "rating": "Fear",
       "history": [
         {
-          "date": "2025-12-19",
-          "raw": 0.67
-        },
-        {
           "date": "2025-12-22",
           "raw": 0.71
         },
@@ -24185,10 +24169,6 @@
       "rating": "Neutral",
       "history": [
         {
-          "date": "2025-12-19",
-          "raw": 14.91
-        },
-        {
           "date": "2025-12-22",
           "raw": 14.08
         },
@@ -25193,10 +25173,6 @@
       "score": 13.4,
       "rating": "Extreme Fear",
       "history": [
-        {
-          "date": "2025-12-19",
-          "raw": 1.34
-        },
         {
           "date": "2025-12-22",
           "raw": 1.26
@@ -26206,10 +26182,6 @@
       "score": 93.6,
       "rating": "Extreme Greed",
       "history": [
-        {
-          "date": "2025-12-19",
-          "raw": 4.18
-        },
         {
           "date": "2025-12-22",
           "raw": 3.58
