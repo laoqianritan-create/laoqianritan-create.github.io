@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "stocks": [
     {
       "ticker": "AAPL",
@@ -10,9 +10,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 0.2012,
-      "ytdReturn": 0.213,
-      "weight": 6.9886
+      "return1y": 0.2465,
+      "ytdReturn": 0.2463,
+      "weight": 6.9883
     },
     {
       "ticker": "GOOGL",
@@ -23,9 +23,9 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Interactive Media & Services",
-      "return1y": -0.0887,
-      "ytdReturn": -0.1118,
-      "weight": 4.939
+      "return1y": -0.0881,
+      "ytdReturn": -0.1036,
+      "weight": 4.9387
     },
     {
       "ticker": "GOOG",
@@ -36,9 +36,9 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Interactive Media & Services",
-      "return1y": -0.108,
-      "ytdReturn": -0.127,
-      "weight": 4.9105
+      "return1y": -0.1051,
+      "ytdReturn": -0.1164,
+      "weight": 4.9103
     },
     {
       "ticker": "NVDA",
@@ -49,9 +49,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": -0.2388,
-      "ytdReturn": -0.2705,
-      "weight": 4.8394
+      "return1y": -0.2312,
+      "ytdReturn": -0.2522,
+      "weight": 4.8391
     },
     {
       "ticker": "MSFT",
@@ -62,9 +62,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Systems Software",
-      "return1y": -0.0961,
-      "ytdReturn": -0.0713,
-      "weight": 4.7824
+      "return1y": -0.0676,
+      "ytdReturn": -0.044,
+      "weight": 4.7822
     },
     {
       "ticker": "AMZN",
@@ -75,9 +75,9 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Broadline Retail",
-      "return1y": 0.1411,
-      "ytdReturn": 0.1454,
-      "weight": 4.0708
+      "return1y": 0.1574,
+      "ytdReturn": 0.1672,
+      "weight": 4.0706
     },
     {
       "ticker": "AVGO",
@@ -88,9 +88,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 0.1431,
-      "ytdReturn": 0.1192,
-      "weight": 2.6616
+      "return1y": 0.1453,
+      "ytdReturn": 0.1249,
+      "weight": 2.6615
     },
     {
       "ticker": "META",
@@ -101,9 +101,9 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Interactive Media & Services",
-      "return1y": 0.0684,
-      "ytdReturn": 0.0821,
-      "weight": 2.5905
+      "return1y": 0.077,
+      "ytdReturn": 0.0954,
+      "weight": 2.5904
     },
     {
       "ticker": "TSLA",
@@ -114,9 +114,9 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Automobile Manufacturers",
-      "return1y": -0.2186,
-      "ytdReturn": -0.1416,
-      "weight": 2.2062
+      "return1y": -0.1952,
+      "ytdReturn": -0.1021,
+      "weight": 2.2061
     },
     {
       "ticker": "BRK.B",
@@ -127,9 +127,9 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Multi-Sector Holdings",
-      "return1y": 0.1458,
-      "ytdReturn": 0.1404,
-      "weight": 1.7365
+      "return1y": 0.1525,
+      "ytdReturn": 0.1596,
+      "weight": 1.7364
     },
     {
       "ticker": "LLY",
@@ -140,9 +140,9 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Pharmaceuticals",
-      "return1y": 0.2367,
-      "ytdReturn": 0.2264,
-      "weight": 1.6653
+      "return1y": 0.2216,
+      "ytdReturn": 0.2172,
+      "weight": 1.6652
     },
     {
       "ticker": "WMT",
@@ -153,22 +153,22 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Consumer Staples Merchandise Retail",
-      "return1y": 0.0504,
-      "ytdReturn": 0.0653,
+      "return1y": 0.0815,
+      "ytdReturn": 0.08,
       "weight": 1.3725
     },
     {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "nameEn": "Micron Technology, Inc.",
-      "marketCap": 915180000000.0,
+      "marketCap": 911730000000.0,
       "price": 806.37,
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 2.2333,
-      "ytdReturn": 1.7259,
-      "weight": 1.3026
+      "return1y": 1.9154,
+      "ytdReturn": 1.5565,
+      "weight": 1.2976
     },
     {
       "ticker": "AMD",
@@ -179,8 +179,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 1.3763,
-      "ytdReturn": 1.2696,
+      "return1y": 1.3859,
+      "ytdReturn": 1.2949,
       "weight": 1.209
     },
     {
@@ -192,8 +192,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Diversified Banks",
-      "return1y": -0.0514,
-      "ytdReturn": -0.0755,
+      "return1y": -0.0584,
+      "ytdReturn": -0.0653,
       "weight": 1.1499
     },
     {
@@ -205,9 +205,9 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": 0.213,
-      "ytdReturn": 0.2227,
-      "weight": 1.1488
+      "return1y": 0.2162,
+      "ytdReturn": 0.2359,
+      "weight": 1.1487
     },
     {
       "ticker": "XOM",
@@ -218,8 +218,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Integrated Oil & Gas",
-      "return1y": 0.2866,
-      "ytdReturn": 0.2241,
+      "return1y": 0.3061,
+      "ytdReturn": 0.2581,
       "weight": 0.8959
     },
     {
@@ -231,9 +231,9 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Pharmaceuticals",
-      "return1y": 0.2256,
-      "ytdReturn": 0.2198,
-      "weight": 0.8707
+      "return1y": 0.2257,
+      "ytdReturn": 0.2255,
+      "weight": 0.8706
     },
     {
       "ticker": "MA",
@@ -244,8 +244,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": 0.1285,
-      "ytdReturn": 0.1468,
+      "return1y": 0.1374,
+      "ytdReturn": 0.1628,
       "weight": 0.8119
     },
     {
@@ -257,8 +257,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Communications Equipment",
-      "return1y": 0.5968,
-      "ytdReturn": 0.6468,
+      "return1y": 0.6767,
+      "ytdReturn": 0.7224,
       "weight": 0.7349
     },
     {
@@ -270,9 +270,9 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Biotechnology",
-      "return1y": 0.256,
-      "ytdReturn": 0.2423,
-      "weight": 0.7175
+      "return1y": 0.2512,
+      "ytdReturn": 0.2436,
+      "weight": 0.7174
     },
     {
       "ticker": "PLTR",
@@ -283,8 +283,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": 0.0073,
-      "ytdReturn": 0.1605,
+      "return1y": 0.053,
+      "ytdReturn": 0.2168,
       "weight": 0.7005
     },
     {
@@ -296,9 +296,9 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Consumer Staples Merchandise Retail",
-      "return1y": 0.1918,
-      "ytdReturn": 0.1933,
-      "weight": 0.6576
+      "return1y": 0.2247,
+      "ytdReturn": 0.2183,
+      "weight": 0.6575
     },
     {
       "ticker": "PG",
@@ -309,8 +309,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Personal Care Products",
-      "return1y": 0.1899,
-      "ytdReturn": 0.2124,
+      "return1y": 0.2214,
+      "ytdReturn": 0.2291,
       "weight": 0.5749
     },
     {
@@ -322,9 +322,9 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Soft Drinks & Non-alcoholic Beverages",
-      "return1y": 0.3244,
-      "ytdReturn": 0.3424,
-      "weight": 0.5718
+      "return1y": 0.33,
+      "ytdReturn": 0.351,
+      "weight": 0.5717
     },
     {
       "ticker": "PANW",
@@ -335,8 +335,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Systems Software",
-      "return1y": 1.4935,
-      "ytdReturn": 1.5979,
+      "return1y": 1.5724,
+      "ytdReturn": 1.7176,
       "weight": 0.5696
     },
     {
@@ -348,8 +348,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Integrated Oil & Gas",
-      "return1y": 0.3316,
-      "ytdReturn": 0.262,
+      "return1y": 0.3389,
+      "ytdReturn": 0.2865,
       "weight": 0.557
     },
     {
@@ -361,8 +361,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.3749,
-      "ytdReturn": -0.3868,
+      "return1y": -0.3928,
+      "ytdReturn": -0.3845,
       "weight": 0.5383
     },
     {
@@ -374,9 +374,9 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": 0.0802,
-      "ytdReturn": 0.0346,
-      "weight": 0.4993
+      "return1y": 0.0785,
+      "ytdReturn": 0.0583,
+      "weight": 0.4992
     },
     {
       "ticker": "MRK",
@@ -387,8 +387,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Pharmaceuticals",
-      "return1y": 0.364,
-      "ytdReturn": 0.2953,
+      "return1y": 0.2989,
+      "ytdReturn": 0.2778,
       "weight": 0.4773
     },
     {
@@ -400,8 +400,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Home Improvement Retail",
-      "return1y": -0.0432,
-      "ytdReturn": -0.0454,
+      "return1y": -0.041,
+      "ytdReturn": -0.0394,
       "weight": 0.4718
     },
     {
@@ -413,8 +413,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Diversified Banks",
-      "return1y": -0.1657,
-      "ytdReturn": -0.1759,
+      "return1y": -0.1668,
+      "ytdReturn": -0.1678,
       "weight": 0.4573
     },
     {
@@ -426,8 +426,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 0.5913,
-      "ytdReturn": 0.4878,
+      "return1y": 0.6167,
+      "ytdReturn": 0.4931,
       "weight": 0.4448
     },
     {
@@ -439,8 +439,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Managed Health Care",
-      "return1y": 0.0664,
-      "ytdReturn": 0.0379,
+      "return1y": 0.068,
+      "ytdReturn": 0.0323,
       "weight": 0.4429
     },
     {
@@ -452,9 +452,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Communications Equipment",
-      "return1y": 0.6753,
-      "ytdReturn": 0.6442,
-      "weight": 0.4068
+      "return1y": 0.7303,
+      "ytdReturn": 0.6931,
+      "weight": 0.4067
     },
     {
       "ticker": "PM",
@@ -465,8 +465,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Tobacco",
-      "return1y": 0.1408,
-      "ytdReturn": 0.1162,
+      "return1y": 0.133,
+      "ytdReturn": 0.1288,
       "weight": 0.4014
     },
     {
@@ -478,9 +478,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 0.65,
-      "ytdReturn": 0.6386,
-      "weight": 0.3901
+      "return1y": 0.6771,
+      "ytdReturn": 0.6894,
+      "weight": 0.39
     },
     {
       "ticker": "RTX",
@@ -491,8 +491,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": 0.0801,
-      "ytdReturn": 0.0499,
+      "return1y": 0.0863,
+      "ytdReturn": 0.0772,
       "weight": 0.3874
     },
     {
@@ -504,8 +504,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.254,
-      "ytdReturn": 0.2018,
+      "return1y": 0.2374,
+      "ytdReturn": 0.2023,
       "weight": 0.3757
     },
     {
@@ -517,9 +517,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Systems Software",
-      "return1y": 1.0038,
-      "ytdReturn": 1.1262,
-      "weight": 0.3743
+      "return1y": 1.1123,
+      "ytdReturn": 1.25,
+      "weight": 0.3742
     },
     {
       "ticker": "MS",
@@ -530,8 +530,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Investment Banking & Brokerage",
-      "return1y": -0.0519,
-      "ytdReturn": -0.0775,
+      "return1y": -0.0643,
+      "ytdReturn": -0.0753,
       "weight": 0.3742
     },
     {
@@ -543,9 +543,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "IT Consulting & Other Services",
-      "return1y": -0.1002,
-      "ytdReturn": -0.0709,
-      "weight": 0.3721
+      "return1y": -0.0866,
+      "ytdReturn": -0.0512,
+      "weight": 0.372
     },
     {
       "ticker": "CAT",
@@ -556,8 +556,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Construction Machinery & Heavy Transportation Equipment",
-      "return1y": -0.0114,
-      "ytdReturn": -0.0481,
+      "return1y": -0.0194,
+      "ytdReturn": -0.0456,
       "weight": 0.3716
     },
     {
@@ -569,9 +569,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductor Materials & Equipment",
-      "return1y": 0.2736,
-      "ytdReturn": 0.2146,
-      "weight": 0.3678
+      "return1y": 0.2674,
+      "ytdReturn": 0.2209,
+      "weight": 0.3677
     },
     {
       "ticker": "AMGN",
@@ -582,8 +582,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Biotechnology",
-      "return1y": 0.4416,
-      "ytdReturn": 0.4405,
+      "return1y": 0.435,
+      "ytdReturn": 0.4514,
       "weight": 0.3661
     },
     {
@@ -595,8 +595,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Movies & Entertainment",
-      "return1y": -0.3593,
-      "ytdReturn": -0.3353,
+      "return1y": -0.34,
+      "ytdReturn": -0.3238,
       "weight": 0.3596
     },
     {
@@ -608,8 +608,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Investment Banking & Brokerage",
-      "return1y": -0.0884,
-      "ytdReturn": -0.1092,
+      "return1y": -0.0846,
+      "ytdReturn": -0.1,
       "weight": 0.3514
     },
     {
@@ -621,8 +621,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductor Materials & Equipment",
-      "return1y": 0.1589,
-      "ytdReturn": 0.0788,
+      "return1y": 0.1251,
+      "ytdReturn": 0.0655,
       "weight": 0.3506
     },
     {
@@ -634,8 +634,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Diversified Banks",
-      "return1y": -0.1727,
-      "ytdReturn": -0.1917,
+      "return1y": -0.1684,
+      "ytdReturn": -0.1765,
       "weight": 0.335
     },
     {
@@ -647,8 +647,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Industrial Gases",
-      "return1y": 0.168,
-      "ytdReturn": 0.1471,
+      "return1y": 0.1668,
+      "ytdReturn": 0.1516,
       "weight": 0.3229
     },
     {
@@ -660,8 +660,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 1.7667,
-      "ytdReturn": 1.7368,
+      "return1y": 1.798,
+      "ytdReturn": 1.7719,
       "weight": 0.3144
     },
     {
@@ -673,8 +673,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Movies & Entertainment",
-      "return1y": 0.136,
-      "ytdReturn": 0.1298,
+      "return1y": 0.149,
+      "ytdReturn": 0.1544,
       "weight": 0.3139
     },
     {
@@ -686,8 +686,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Heavy Electrical Equipment",
-      "return1y": 0.2232,
-      "ytdReturn": 0.1849,
+      "return1y": 0.2355,
+      "ytdReturn": 0.2032,
       "weight": 0.3064
     },
     {
@@ -699,8 +699,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Integrated Telecommunication Services",
-      "return1y": 0.2172,
-      "ytdReturn": 0.1962,
+      "return1y": 0.2534,
+      "ytdReturn": 0.2367,
       "weight": 0.2956
     },
     {
@@ -712,8 +712,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Consumer Finance",
-      "return1y": -0.2082,
-      "ytdReturn": -0.2002,
+      "return1y": -0.2065,
+      "ytdReturn": -0.1892,
       "weight": 0.2884
     },
     {
@@ -725,8 +725,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Restaurants",
-      "return1y": -0.1145,
-      "ytdReturn": -0.0778,
+      "return1y": -0.1063,
+      "ytdReturn": -0.0681,
       "weight": 0.2839
     },
     {
@@ -738,8 +738,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductor Materials & Equipment",
-      "return1y": 0.2146,
-      "ytdReturn": 0.1872,
+      "return1y": 0.2074,
+      "ytdReturn": 0.1991,
       "weight": 0.2834
     },
     {
@@ -751,8 +751,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Biotechnology",
-      "return1y": 0.2435,
-      "ytdReturn": 0.2711,
+      "return1y": 0.261,
+      "ytdReturn": 0.2875,
       "weight": 0.2764
     },
     {
@@ -764,8 +764,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Components",
-      "return1y": 0.1442,
-      "ytdReturn": 0.108,
+      "return1y": 0.1635,
+      "ytdReturn": 0.1255,
       "weight": 0.2763
     },
     {
@@ -777,9 +777,9 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Soft Drinks & Non-alcoholic Beverages",
-      "return1y": -0.0789,
-      "ytdReturn": -0.0405,
-      "weight": 0.2735
+      "return1y": -0.0522,
+      "ytdReturn": -0.0201,
+      "weight": 0.2734
     },
     {
       "ticker": "WELL",
@@ -790,8 +790,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Health Care REITs",
-      "return1y": 0.3679,
-      "ytdReturn": 0.3611,
+      "return1y": 0.3596,
+      "ytdReturn": 0.3559,
       "weight": 0.2647
     },
     {
@@ -803,8 +803,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Diversified Banks",
-      "return1y": -0.0574,
-      "ytdReturn": -0.0879,
+      "return1y": -0.0648,
+      "ytdReturn": -0.0696,
       "weight": 0.2602
     },
     {
@@ -816,8 +816,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.1735,
-      "ytdReturn": -0.1651,
+      "return1y": -0.1619,
+      "ytdReturn": -0.1551,
       "weight": 0.2587
     },
     {
@@ -829,9 +829,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": -0.0413,
-      "ytdReturn": -0.0287,
-      "weight": 0.2572
+      "return1y": -0.0308,
+      "ytdReturn": -0.0239,
+      "weight": 0.2571
     },
     {
       "ticker": "BLK",
@@ -842,8 +842,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": 0.031,
-      "ytdReturn": 0.0074,
+      "return1y": 0.0166,
+      "ytdReturn": 0.0196,
       "weight": 0.2551
     },
     {
@@ -855,8 +855,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 0.3222,
-      "ytdReturn": 0.3256,
+      "return1y": 0.3311,
+      "ytdReturn": 0.3412,
       "weight": 0.2522
     },
     {
@@ -868,8 +868,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Wireless Telecommunication Services",
-      "return1y": -0.2046,
-      "ytdReturn": -0.216,
+      "return1y": -0.1573,
+      "ytdReturn": -0.1735,
       "weight": 0.2487
     },
     {
@@ -881,8 +881,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.0225,
-      "ytdReturn": 0.0049,
+      "return1y": 0.0275,
+      "ytdReturn": 0.0162,
       "weight": 0.2455
     },
     {
@@ -894,8 +894,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Agricultural & Farm Machinery",
-      "return1y": 0.3038,
-      "ytdReturn": 0.3143,
+      "return1y": 0.3284,
+      "ytdReturn": 0.334,
       "weight": 0.239
     },
     {
@@ -907,9 +907,9 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Rail Transportation",
-      "return1y": 0.1902,
-      "ytdReturn": 0.2021,
-      "weight": 0.2385
+      "return1y": 0.2017,
+      "ytdReturn": 0.2156,
+      "weight": 0.2384
     },
     {
       "ticker": "DHR",
@@ -920,8 +920,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.0415,
-      "ytdReturn": 0.0163,
+      "return1y": 0.0226,
+      "ytdReturn": 0.012,
       "weight": 0.2335
     },
     {
@@ -933,8 +933,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Advertising",
-      "return1y": -0.3761,
-      "ytdReturn": -0.2721,
+      "return1y": -0.3297,
+      "ytdReturn": -0.2048,
       "weight": 0.2319
     },
     {
@@ -946,8 +946,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Investment Banking & Brokerage",
-      "return1y": -0.0694,
-      "ytdReturn": -0.0946,
+      "return1y": -0.0851,
+      "ytdReturn": -0.0865,
       "weight": 0.2279
     },
     {
@@ -959,8 +959,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Integrated Telecommunication Services",
-      "return1y": -0.0576,
-      "ytdReturn": -0.0733,
+      "return1y": -0.028,
+      "ytdReturn": -0.0383,
       "weight": 0.2265
     },
     {
@@ -972,8 +972,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 1.1012,
-      "ytdReturn": 0.9766,
+      "return1y": 1.066,
+      "ytdReturn": 0.96,
       "weight": 0.219
     },
     {
@@ -985,9 +985,9 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": 0.3821,
-      "ytdReturn": 0.3141,
-      "weight": 0.2185
+      "return1y": 0.3912,
+      "ytdReturn": 0.3424,
+      "weight": 0.2184
     },
     {
       "ticker": "TJX",
@@ -998,8 +998,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Apparel Retail",
-      "return1y": -0.1022,
-      "ytdReturn": -0.1003,
+      "return1y": -0.1058,
+      "ytdReturn": -0.0925,
       "weight": 0.218
     },
     {
@@ -1011,8 +1011,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Pharmaceuticals",
-      "return1y": 0.0326,
-      "ytdReturn": 0.033,
+      "return1y": 0.023,
+      "ytdReturn": 0.0242,
       "weight": 0.2092
     },
     {
@@ -1024,8 +1024,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.2834,
-      "ytdReturn": -0.27,
+      "return1y": -0.28,
+      "ytdReturn": -0.2571,
       "weight": 0.206
     },
     {
@@ -1037,8 +1037,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": -0.2632,
-      "ytdReturn": -0.2967,
+      "return1y": -0.2706,
+      "ytdReturn": -0.2842,
       "weight": 0.2012
     },
     {
@@ -1050,8 +1050,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 1.1284,
-      "ytdReturn": 1.1937,
+      "return1y": 1.1692,
+      "ytdReturn": 1.1339,
       "weight": 0.2005
     },
     {
@@ -1063,8 +1063,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Systems Software",
-      "return1y": 1.2368,
-      "ytdReturn": 1.3046,
+      "return1y": 1.3222,
+      "ytdReturn": 1.4373,
       "weight": 0.1985
     },
     {
@@ -1076,9 +1076,9 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": 0.2289,
-      "ytdReturn": 0.1722,
-      "weight": 0.1977
+      "return1y": 0.2432,
+      "ytdReturn": 0.2094,
+      "weight": 0.1976
     },
     {
       "ticker": "WDC",
@@ -1089,8 +1089,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 1.0987,
-      "ytdReturn": 1.0247,
+      "return1y": 1.0655,
+      "ytdReturn": 0.9451,
       "weight": 0.1945
     },
     {
@@ -1102,8 +1102,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Property & Casualty Insurance",
-      "return1y": 0.1359,
-      "ytdReturn": 0.1379,
+      "return1y": 0.1402,
+      "ytdReturn": 0.1435,
       "weight": 0.1928
     },
     {
@@ -1115,9 +1115,9 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": -0.0639,
-      "ytdReturn": -0.064,
-      "weight": 0.1904
+      "return1y": -0.0657,
+      "ytdReturn": -0.0488,
+      "weight": 0.1903
     },
     {
       "ticker": "VRTX",
@@ -1128,8 +1128,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Biotechnology",
-      "return1y": 0.1582,
-      "ytdReturn": 0.1686,
+      "return1y": 0.1404,
+      "ytdReturn": 0.1611,
       "weight": 0.1894
     },
     {
@@ -1141,8 +1141,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "IT Consulting & Other Services",
-      "return1y": -0.214,
-      "ytdReturn": -0.1768,
+      "return1y": -0.1793,
+      "ytdReturn": -0.1454,
       "weight": 0.1865
     },
     {
@@ -1154,8 +1154,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Property & Casualty Insurance",
-      "return1y": 0.0068,
-      "ytdReturn": 0.0645,
+      "return1y": -0.0056,
+      "ytdReturn": 0.0658,
       "weight": 0.1864
     },
     {
@@ -1167,8 +1167,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Electrical Components & Equipment",
-      "return1y": 0.0437,
-      "ytdReturn": 0.0134,
+      "return1y": 0.0467,
+      "ytdReturn": 0.0245,
       "weight": 0.1854
     },
     {
@@ -1180,8 +1180,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Tobacco",
-      "return1y": 0.3046,
-      "ytdReturn": 0.3219,
+      "return1y": 0.3034,
+      "ytdReturn": 0.3329,
       "weight": 0.1809
     },
     {
@@ -1193,8 +1193,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.3873,
-      "ytdReturn": -0.3721,
+      "return1y": -0.4042,
+      "ytdReturn": -0.3784,
       "weight": 0.1786
     },
     {
@@ -1206,8 +1206,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Industrial REITs",
-      "return1y": 0.0144,
-      "ytdReturn": 0.0001,
+      "return1y": 0.01,
+      "ytdReturn": -0.0015,
       "weight": 0.1779
     },
     {
@@ -1219,8 +1219,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": -0.2891,
-      "ytdReturn": -0.3318,
+      "return1y": -0.279,
+      "ytdReturn": -0.3136,
       "weight": 0.1763
     },
     {
@@ -1232,9 +1232,9 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Human Resource & Employment Services",
-      "return1y": 0.1883,
-      "ytdReturn": 0.2121,
-      "weight": 0.1748
+      "return1y": 0.1974,
+      "ytdReturn": 0.2299,
+      "weight": 0.1747
     },
     {
       "ticker": "LOW",
@@ -1245,8 +1245,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Home Improvement Retail",
-      "return1y": -0.1031,
-      "ytdReturn": -0.1266,
+      "return1y": -0.0986,
+      "ytdReturn": -0.1162,
       "weight": 0.1742
     },
     {
@@ -1258,8 +1258,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Distributors",
-      "return1y": 0.2568,
-      "ytdReturn": 0.2519,
+      "return1y": 0.294,
+      "ytdReturn": 0.286,
       "weight": 0.174
     },
     {
@@ -1271,8 +1271,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Passenger Ground Transportation",
-      "return1y": -0.257,
-      "ytdReturn": -0.2888,
+      "return1y": -0.2637,
+      "ytdReturn": -0.2779,
       "weight": 0.1739
     },
     {
@@ -1284,8 +1284,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Restaurants",
-      "return1y": 0.1636,
-      "ytdReturn": 0.224,
+      "return1y": 0.2171,
+      "ytdReturn": 0.249,
       "weight": 0.1702
     },
     {
@@ -1297,9 +1297,9 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.0616,
-      "ytdReturn": 0.0388,
-      "weight": 0.1687
+      "return1y": 0.06,
+      "ytdReturn": 0.0511,
+      "weight": 0.1686
     },
     {
       "ticker": "MDT",
@@ -1310,8 +1310,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.0531,
-      "ytdReturn": -0.0277,
+      "return1y": -0.0461,
+      "ytdReturn": -0.0296,
       "weight": 0.1627
     },
     {
@@ -1323,8 +1323,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Hotels, Resorts & Cruise Lines",
-      "return1y": -0.313,
-      "ytdReturn": -0.3039,
+      "return1y": -0.2916,
+      "ytdReturn": -0.2804,
       "weight": 0.1622
     },
     {
@@ -1336,9 +1336,9 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Pharmaceuticals",
-      "return1y": -0.0048,
-      "ytdReturn": 0.0088,
-      "weight": 0.16
+      "return1y": 0.0059,
+      "ytdReturn": 0.0284,
+      "weight": 0.1599
     },
     {
       "ticker": "CME",
@@ -1349,8 +1349,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": 0.1396,
-      "ytdReturn": 0.1371,
+      "return1y": 0.143,
+      "ytdReturn": 0.158,
       "weight": 0.1591
     },
     {
@@ -1362,8 +1362,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.0753,
-      "ytdReturn": 0.0518,
+      "return1y": 0.0707,
+      "ytdReturn": 0.0528,
       "weight": 0.1573
     },
     {
@@ -1375,8 +1375,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.1811,
-      "ytdReturn": -0.1646,
+      "return1y": -0.1856,
+      "ytdReturn": -0.1661,
       "weight": 0.1573
     },
     {
@@ -1388,8 +1388,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Gold",
-      "return1y": 0.0338,
-      "ytdReturn": 0.0345,
+      "return1y": 0.0118,
+      "ytdReturn": 0.0484,
       "weight": 0.1559
     },
     {
@@ -1401,8 +1401,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Hotels, Resorts & Cruise Lines",
-      "return1y": 0.3487,
-      "ytdReturn": 0.3717,
+      "return1y": 0.3463,
+      "ytdReturn": 0.3861,
       "weight": 0.1542
     },
     {
@@ -1414,8 +1414,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 2.2507,
-      "ytdReturn": 1.8063,
+      "return1y": 2.0639,
+      "ytdReturn": 1.6833,
       "weight": 0.1496
     },
     {
@@ -1427,8 +1427,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Data Center REITs",
-      "return1y": 0.3837,
-      "ytdReturn": 0.3736,
+      "return1y": 0.3911,
+      "ytdReturn": 0.3798,
       "weight": 0.1485
     },
     {
@@ -1440,8 +1440,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Hotels, Resorts & Cruise Lines",
-      "return1y": 0.2839,
-      "ytdReturn": 0.2706,
+      "return1y": 0.2844,
+      "ytdReturn": 0.2858,
       "weight": 0.1477
     },
     {
@@ -1453,8 +1453,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Biotechnology",
-      "return1y": 0.333,
-      "ytdReturn": 0.3187,
+      "return1y": 0.3215,
+      "ytdReturn": 0.3267,
       "weight": 0.1471
     },
     {
@@ -1466,8 +1466,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Consumer Finance",
-      "return1y": -0.3055,
-      "ytdReturn": -0.3173,
+      "return1y": -0.3072,
+      "ytdReturn": -0.3105,
       "weight": 0.1464
     },
     {
@@ -1479,8 +1479,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Facilities",
-      "return1y": 0.0227,
-      "ytdReturn": 0.0283,
+      "return1y": 0.0386,
+      "ytdReturn": 0.0422,
       "weight": 0.1458
     },
     {
@@ -1492,8 +1492,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Services",
-      "return1y": 0.0071,
-      "ytdReturn": -0.0232,
+      "return1y": 0.0083,
+      "ytdReturn": -0.014,
       "weight": 0.1439
     },
     {
@@ -1505,9 +1505,9 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Refining & Marketing",
-      "return1y": 1.1356,
-      "ytdReturn": 1.1021,
-      "weight": 0.1419
+      "return1y": 1.185,
+      "ytdReturn": 1.1618,
+      "weight": 0.1418
     },
     {
       "ticker": "PWR",
@@ -1518,8 +1518,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Construction & Engineering",
-      "return1y": 0.5293,
-      "ytdReturn": 0.4841,
+      "return1y": 0.5195,
+      "ytdReturn": 0.4966,
       "weight": 0.1411
     },
     {
@@ -1531,8 +1531,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": 0.0587,
-      "ytdReturn": 0.0462,
+      "return1y": 0.0644,
+      "ytdReturn": 0.0699,
       "weight": 0.1411
     },
     {
@@ -1544,8 +1544,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Insurance Brokers",
-      "return1y": 0.1134,
-      "ytdReturn": 0.127,
+      "return1y": 0.1185,
+      "ytdReturn": 0.1371,
       "weight": 0.1404
     },
     {
@@ -1557,8 +1557,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": 0.0853,
-      "ytdReturn": 0.0874,
+      "return1y": 0.092,
+      "ytdReturn": 0.102,
       "weight": 0.1402
     },
     {
@@ -1570,8 +1570,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Refining & Marketing",
-      "return1y": 1.0972,
-      "ytdReturn": 1.1376,
+      "return1y": 1.1837,
+      "ytdReturn": 1.1788,
       "weight": 0.1394
     },
     {
@@ -1583,8 +1583,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.0841,
-      "ytdReturn": 0.0668,
+      "return1y": 0.0789,
+      "ytdReturn": 0.0685,
       "weight": 0.1393
     },
     {
@@ -1596,8 +1596,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Biotechnology",
-      "return1y": 6.1612,
-      "ytdReturn": 6.8435,
+      "return1y": 5.8986,
+      "ytdReturn": 6.8017,
       "weight": 0.1387
     },
     {
@@ -1609,21 +1609,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": -0.2458,
-      "ytdReturn": -0.2682,
-      "weight": 0.137
-    },
-    {
-      "ticker": "GLW",
-      "name": "Corning Incorporated",
-      "nameEn": "Corning Incorporated",
-      "marketCap": 96150000000.0,
-      "price": 111.62,
-      "sector": "Information Technology",
-      "sectorEn": "Information Technology",
-      "subsector": "Electronic Components",
-      "return1y": 0.2746,
-      "ytdReturn": 0.2351,
+      "return1y": -0.2352,
+      "ytdReturn": -0.2528,
       "weight": 0.1369
     },
     {
@@ -1635,8 +1622,21 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Refining & Marketing",
-      "return1y": 0.8732,
-      "ytdReturn": 0.8491,
+      "return1y": 0.9108,
+      "ytdReturn": 0.8876,
+      "weight": 0.1368
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning Incorporated",
+      "nameEn": "Corning Incorporated",
+      "marketCap": 96150000000.0,
+      "price": 111.62,
+      "sector": "Information Technology",
+      "sectorEn": "Information Technology",
+      "subsector": "Electronic Components",
+      "return1y": 0.2627,
+      "ytdReturn": 0.2311,
       "weight": 0.1368
     },
     {
@@ -1648,8 +1648,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Conglomerates",
-      "return1y": 0.1216,
-      "ytdReturn": 0.1225,
+      "return1y": 0.1589,
+      "ytdReturn": 0.1459,
       "weight": 0.1364
     },
     {
@@ -1661,8 +1661,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": 0.1839,
-      "ytdReturn": 0.138,
+      "return1y": 0.1547,
+      "ytdReturn": 0.1354,
       "weight": 0.1361
     },
     {
@@ -1674,8 +1674,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": 0.2027,
-      "ytdReturn": 0.1904,
+      "return1y": 0.1991,
+      "ytdReturn": 0.2014,
       "weight": 0.1347
     },
     {
@@ -1687,8 +1687,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Cable & Satellite",
-      "return1y": -0.0784,
-      "ytdReturn": -0.0775,
+      "return1y": -0.0293,
+      "ytdReturn": -0.0385,
       "weight": 0.1345
     },
     {
@@ -1700,8 +1700,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Environmental & Facilities Services",
-      "return1y": 0.0872,
-      "ytdReturn": 0.0769,
+      "return1y": 0.0761,
+      "ytdReturn": 0.0823,
       "weight": 0.1338
     },
     {
@@ -1713,8 +1713,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Air Freight & Logistics",
-      "return1y": 0.071,
-      "ytdReturn": 0.0806,
+      "return1y": 0.091,
+      "ytdReturn": 0.0879,
       "weight": 0.1332
     },
     {
@@ -1726,8 +1726,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Communications Equipment",
-      "return1y": 0.4946,
-      "ytdReturn": 0.4513,
+      "return1y": 0.4982,
+      "ytdReturn": 0.4655,
       "weight": 0.1314
     },
     {
@@ -1739,22 +1739,22 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Telecom Tower REITs",
-      "return1y": 0.1376,
-      "ytdReturn": 0.122,
+      "return1y": 0.1491,
+      "ytdReturn": 0.1342,
       "weight": 0.1309
     },
     {
       "ticker": "SNPS",
       "name": "Synopsys, Inc.",
       "nameEn": "Synopsys, Inc.",
-      "marketCap": 91620000000.0,
+      "marketCap": 91510000000.0,
       "price": 480.88,
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": 0.0228,
-      "ytdReturn": -0.0127,
-      "weight": 0.1304
+      "return1y": -0.0007,
+      "ytdReturn": 0.001,
+      "weight": 0.1302
     },
     {
       "ticker": "WMB",
@@ -1765,8 +1765,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Storage & Transportation",
-      "return1y": 0.2079,
-      "ytdReturn": 0.1565,
+      "return1y": 0.2239,
+      "ytdReturn": 0.185,
       "weight": 0.1283
     },
     {
@@ -1778,21 +1778,21 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Electrical Components & Equipment",
-      "return1y": 0.1979,
-      "ytdReturn": 0.1729,
+      "return1y": 0.2039,
+      "ytdReturn": 0.1966,
       "weight": 0.127
     },
     {
       "ticker": "CTAS",
       "name": "Cintas Corporation",
       "nameEn": "Cintas Corporation",
-      "marketCap": 89140000000.0,
+      "marketCap": 89170000000.0,
       "price": 224.49,
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Diversified Support Services",
-      "return1y": 0.2016,
-      "ytdReturn": 0.2191,
+      "return1y": 0.1693,
+      "ytdReturn": 0.2142,
       "weight": 0.1269
     },
     {
@@ -1804,8 +1804,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": 0.023,
-      "ytdReturn": 0.0379,
+      "return1y": 0.0213,
+      "ytdReturn": 0.0449,
       "weight": 0.1267
     },
     {
@@ -1817,8 +1817,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Automotive Retail",
-      "return1y": -0.1408,
-      "ytdReturn": -0.0335,
+      "return1y": -0.0814,
+      "ytdReturn": -0.0049,
       "weight": 0.1265
     },
     {
@@ -1830,8 +1830,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Rail Transportation",
-      "return1y": 0.2932,
-      "ytdReturn": 0.3014,
+      "return1y": 0.3172,
+      "ytdReturn": 0.327,
       "weight": 0.1262
     },
     {
@@ -1843,8 +1843,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Hotels, Resorts & Cruise Lines",
-      "return1y": 0.0459,
-      "ytdReturn": 0.0841,
+      "return1y": 0.0815,
+      "ytdReturn": 0.1482,
       "weight": 0.1238
     },
     {
@@ -1856,8 +1856,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Building Products",
-      "return1y": -0.0001,
-      "ytdReturn": -0.0206,
+      "return1y": 0.0165,
+      "ytdReturn": -0.0043,
       "weight": 0.1235
     },
     {
@@ -1869,8 +1869,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Soft Drinks & Non-alcoholic Beverages",
-      "return1y": 0.149,
-      "ytdReturn": 0.1505,
+      "return1y": 0.1409,
+      "ytdReturn": 0.1633,
       "weight": 0.1234
     },
     {
@@ -1882,8 +1882,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Building Products",
-      "return1y": 0.1755,
-      "ytdReturn": 0.1488,
+      "return1y": 0.187,
+      "ytdReturn": 0.1642,
       "weight": 0.1216
     },
     {
@@ -1895,8 +1895,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Specialty Chemicals",
-      "return1y": 0.1336,
-      "ytdReturn": 0.1377,
+      "return1y": 0.1296,
+      "ytdReturn": 0.1499,
       "weight": 0.1206
     },
     {
@@ -1908,8 +1908,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Retail REITs",
-      "return1y": 0.2001,
-      "ytdReturn": 0.2064,
+      "return1y": 0.1875,
+      "ytdReturn": 0.2048,
       "weight": 0.1193
     },
     {
@@ -1921,8 +1921,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Systems Software",
-      "return1y": -0.4904,
-      "ytdReturn": -0.4633,
+      "return1y": -0.4927,
+      "ytdReturn": -0.4609,
       "weight": 0.1174
     },
     {
@@ -1934,8 +1934,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": -0.3152,
-      "ytdReturn": -0.3061,
+      "return1y": -0.2981,
+      "ytdReturn": -0.2844,
       "weight": 0.1171
     },
     {
@@ -1947,8 +1947,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Specialty Chemicals",
-      "return1y": 0.0487,
-      "ytdReturn": 0.0264,
+      "return1y": 0.0523,
+      "ytdReturn": 0.0394,
       "weight": 0.1165
     },
     {
@@ -1960,8 +1960,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Diversified Banks",
-      "return1y": -0.043,
-      "ytdReturn": -0.0389,
+      "return1y": -0.045,
+      "ytdReturn": -0.0284,
       "weight": 0.1162
     },
     {
@@ -1973,8 +1973,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": -0.0741,
-      "ytdReturn": -0.0665,
+      "return1y": -0.0753,
+      "ytdReturn": -0.0555,
       "weight": 0.1157
     },
     {
@@ -1986,8 +1986,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Managed Health Care",
-      "return1y": 0.0771,
-      "ytdReturn": 0.0359,
+      "return1y": 0.077,
+      "ytdReturn": 0.0467,
       "weight": 0.114
     },
     {
@@ -1999,8 +1999,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Packaged Foods & Meats",
-      "return1y": 0.149,
-      "ytdReturn": 0.1672,
+      "return1y": 0.162,
+      "ytdReturn": 0.1763,
       "weight": 0.1137
     },
     {
@@ -2012,8 +2012,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.4311,
-      "ytdReturn": -0.3926,
+      "return1y": -0.4264,
+      "ytdReturn": -0.3847,
       "weight": 0.1136
     },
     {
@@ -2025,8 +2025,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": -0.0383,
-      "ytdReturn": -0.0665,
+      "return1y": -0.041,
+      "ytdReturn": -0.0427,
       "weight": 0.1134
     },
     {
@@ -2038,8 +2038,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Diversified Banks",
-      "return1y": -0.0675,
-      "ytdReturn": -0.0731,
+      "return1y": -0.0649,
+      "ytdReturn": -0.0585,
       "weight": 0.1124
     },
     {
@@ -2051,8 +2051,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Hotels, Resorts & Cruise Lines",
-      "return1y": 0.1993,
-      "ytdReturn": 0.1964,
+      "return1y": 0.1984,
+      "ytdReturn": 0.1966,
       "weight": 0.111
     },
     {
@@ -2064,8 +2064,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Property & Casualty Insurance",
-      "return1y": 0.2888,
-      "ytdReturn": 0.3237,
+      "return1y": 0.3039,
+      "ytdReturn": 0.3334,
       "weight": 0.1109
     },
     {
@@ -2077,8 +2077,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.0844,
-      "ytdReturn": 0.0871,
+      "return1y": 0.0878,
+      "ytdReturn": 0.0969,
       "weight": 0.1107
     },
     {
@@ -2090,8 +2090,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Household Products",
-      "return1y": 0.2028,
-      "ytdReturn": 0.2132,
+      "return1y": 0.2045,
+      "ytdReturn": 0.2254,
       "weight": 0.1077
     },
     {
@@ -2103,8 +2103,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Consumer Staples Merchandise Retail",
-      "return1y": 0.665,
-      "ytdReturn": 0.6236,
+      "return1y": 0.7524,
+      "ytdReturn": 0.6598,
       "weight": 0.1075
     },
     {
@@ -2116,8 +2116,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 0.6433,
-      "ytdReturn": 0.6447,
+      "return1y": 0.6269,
+      "ytdReturn": 0.6423,
       "weight": 0.1067
     },
     {
@@ -2129,8 +2129,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Specialized Consumer Services",
-      "return1y": -0.2745,
-      "ytdReturn": -0.2268,
+      "return1y": -0.2691,
+      "ytdReturn": -0.2189,
       "weight": 0.1065
     },
     {
@@ -2142,8 +2142,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Environmental & Facilities Services",
-      "return1y": 0.1301,
-      "ytdReturn": 0.1459,
+      "return1y": 0.1401,
+      "ytdReturn": 0.1549,
       "weight": 0.1053
     },
     {
@@ -2155,8 +2155,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Electrical Components & Equipment",
-      "return1y": 0.1909,
-      "ytdReturn": 0.0838,
+      "return1y": 0.1537,
+      "ytdReturn": 0.0922,
       "weight": 0.1051
     },
     {
@@ -2168,8 +2168,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": 0.3598,
-      "ytdReturn": 0.2921,
+      "return1y": 0.3676,
+      "ytdReturn": 0.3185,
       "weight": 0.1044
     },
     {
@@ -2181,8 +2181,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": 0.4334,
-      "ytdReturn": 0.5043,
+      "return1y": 0.432,
+      "ytdReturn": 0.5184,
       "weight": 0.1044
     },
     {
@@ -2194,8 +2194,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.5918,
-      "ytdReturn": -0.5647,
+      "return1y": -0.5886,
+      "ytdReturn": -0.5587,
       "weight": 0.1042
     },
     {
@@ -2207,8 +2207,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Copper",
-      "return1y": 0.0273,
-      "ytdReturn": -0.0277,
+      "return1y": 0.0049,
+      "ytdReturn": -0.02,
       "weight": 0.1039
     },
     {
@@ -2220,8 +2220,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Storage & Transportation",
-      "return1y": 0.2001,
-      "ytdReturn": 0.1472,
+      "return1y": 0.2097,
+      "ytdReturn": 0.1739,
       "weight": 0.1031
     },
     {
@@ -2233,8 +2233,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Conglomerates",
-      "return1y": 0.0589,
-      "ytdReturn": 0.0763,
+      "return1y": 0.107,
+      "ytdReturn": 0.1074,
       "weight": 0.1028
     },
     {
@@ -2246,8 +2246,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Insurance Brokers",
-      "return1y": 0.0865,
-      "ytdReturn": 0.0754,
+      "return1y": 0.0861,
+      "ytdReturn": 0.0957,
       "weight": 0.1024
     },
     {
@@ -2259,8 +2259,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Automobile Manufacturers",
-      "return1y": 0.0124,
-      "ytdReturn": 0.0295,
+      "return1y": 0.0249,
+      "ytdReturn": 0.0509,
       "weight": 0.1022
     },
     {
@@ -2272,8 +2272,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Rail Transportation",
-      "return1y": 0.0769,
-      "ytdReturn": 0.0904,
+      "return1y": 0.0886,
+      "ytdReturn": 0.1029,
       "weight": 0.1015
     },
     {
@@ -2285,8 +2285,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Air Freight & Logistics",
-      "return1y": 0.2877,
-      "ytdReturn": 0.2686,
+      "return1y": 0.2765,
+      "ytdReturn": 0.275,
       "weight": 0.1004
     },
     {
@@ -2298,8 +2298,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": -0.0195,
-      "ytdReturn": -0.0785,
+      "return1y": -0.0256,
+      "ytdReturn": -0.0663,
       "weight": 0.0986
     },
     {
@@ -2311,8 +2311,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Automotive Retail",
-      "return1y": -0.0429,
-      "ytdReturn": -0.0359,
+      "return1y": -0.0602,
+      "ytdReturn": -0.0455,
       "weight": 0.0984
     },
     {
@@ -2324,9 +2324,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 0.2055,
-      "ytdReturn": 0.2326,
-      "weight": 0.0982
+      "return1y": 0.195,
+      "ytdReturn": 0.2364,
+      "weight": 0.0981
     },
     {
       "ticker": "URI",
@@ -2337,8 +2337,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Trading Companies & Distributors",
-      "return1y": 0.3195,
-      "ytdReturn": 0.2685,
+      "return1y": 0.3514,
+      "ytdReturn": 0.3061,
       "weight": 0.0973
     },
     {
@@ -2350,8 +2350,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Insurance Brokers",
-      "return1y": -0.0958,
-      "ytdReturn": -0.0807,
+      "return1y": -0.0997,
+      "ytdReturn": -0.0705,
       "weight": 0.0966
     },
     {
@@ -2363,8 +2363,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.079,
-      "ytdReturn": 0.0667,
+      "return1y": 0.0818,
+      "ytdReturn": 0.0707,
       "weight": 0.0961
     },
     {
@@ -2376,8 +2376,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": -0.2255,
-      "ytdReturn": -0.2269,
+      "return1y": -0.2335,
+      "ytdReturn": -0.2216,
       "weight": 0.0959
     },
     {
@@ -2389,8 +2389,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Services",
-      "return1y": -0.0667,
-      "ytdReturn": -0.0909,
+      "return1y": -0.0758,
+      "ytdReturn": -0.0874,
       "weight": 0.0955
     },
     {
@@ -2402,8 +2402,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Distributors",
-      "return1y": 0.0247,
-      "ytdReturn": 0.031,
+      "return1y": 0.035,
+      "ytdReturn": 0.0385,
       "weight": 0.0954
     },
     {
@@ -2415,8 +2415,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.367,
-      "ytdReturn": 0.3959,
+      "return1y": 0.3791,
+      "ytdReturn": 0.4218,
       "weight": 0.0951
     },
     {
@@ -2428,8 +2428,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Data Center REITs",
-      "return1y": 0.1477,
-      "ytdReturn": 0.1104,
+      "return1y": 0.126,
+      "ytdReturn": 0.1149,
       "weight": 0.0947
     },
     {
@@ -2441,8 +2441,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Equipment & Services",
-      "return1y": 0.14,
-      "ytdReturn": 0.0799,
+      "return1y": 0.1693,
+      "ytdReturn": 0.1149,
       "weight": 0.0942
     },
     {
@@ -2454,8 +2454,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Investment Banking & Brokerage",
-      "return1y": -0.4031,
-      "ytdReturn": -0.3713,
+      "return1y": -0.4023,
+      "ytdReturn": -0.3652,
       "weight": 0.0937
     },
     {
@@ -2467,8 +2467,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Storage & Transportation",
-      "return1y": 0.6706,
-      "ytdReturn": 0.6005,
+      "return1y": 0.6734,
+      "ytdReturn": 0.6366,
       "weight": 0.0933
     },
     {
@@ -2480,8 +2480,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.5258,
-      "ytdReturn": -0.5213,
+      "return1y": -0.5332,
+      "ytdReturn": -0.5248,
       "weight": 0.0929
     },
     {
@@ -2493,22 +2493,9 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Industrial Gases",
-      "return1y": 0.2037,
-      "ytdReturn": 0.1532,
+      "return1y": 0.182,
+      "ytdReturn": 0.1551,
       "weight": 0.0917
-    },
-    {
-      "ticker": "ALL",
-      "name": "The Allstate Corporation",
-      "nameEn": "The Allstate Corporation",
-      "marketCap": 63410000000.0,
-      "price": 256.24,
-      "sector": "Financials",
-      "sectorEn": "Financials",
-      "subsector": "Property & Casualty Insurance",
-      "return1y": 0.2291,
-      "ytdReturn": 0.2362,
-      "weight": 0.0903
     },
     {
       "ticker": "HPE",
@@ -2519,9 +2506,22 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 0.93,
-      "ytdReturn": 0.9508,
+      "return1y": 0.9563,
+      "ytdReturn": 0.9992,
       "weight": 0.0903
+    },
+    {
+      "ticker": "ALL",
+      "name": "The Allstate Corporation",
+      "nameEn": "The Allstate Corporation",
+      "marketCap": 63410000000.0,
+      "price": 256.24,
+      "sector": "Financials",
+      "sectorEn": "Financials",
+      "subsector": "Property & Casualty Insurance",
+      "return1y": 0.2303,
+      "ytdReturn": 0.2572,
+      "weight": 0.0902
     },
     {
       "ticker": "ROST",
@@ -2532,8 +2532,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Apparel Retail",
-      "return1y": 0.0866,
-      "ytdReturn": 0.0847,
+      "return1y": 0.103,
+      "ytdReturn": 0.0906,
       "weight": 0.0902
     },
     {
@@ -2545,8 +2545,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Household Products",
-      "return1y": 0.0163,
-      "ytdReturn": 0.0088,
+      "return1y": 0.0306,
+      "ytdReturn": 0.0141,
       "weight": 0.0898
     },
     {
@@ -2558,8 +2558,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Electrical Components & Equipment",
-      "return1y": 1.3892,
-      "ytdReturn": 1.1503,
+      "return1y": 1.3073,
+      "ytdReturn": 1.157,
       "weight": 0.0896
     },
     {
@@ -2571,8 +2571,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Self-Storage REITs",
-      "return1y": 0.2475,
-      "ytdReturn": 0.251,
+      "return1y": 0.2396,
+      "ytdReturn": 0.2539,
       "weight": 0.0896
     },
     {
@@ -2584,8 +2584,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Communications Equipment",
-      "return1y": 0.883,
-      "ytdReturn": 0.8115,
+      "return1y": 0.7728,
+      "ytdReturn": 0.7901,
       "weight": 0.0892
     },
     {
@@ -2597,8 +2597,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": 0.1582,
-      "ytdReturn": 0.1427,
+      "return1y": 0.1519,
+      "ytdReturn": 0.1614,
       "weight": 0.0887
     },
     {
@@ -2610,8 +2610,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Distributors",
-      "return1y": 0.3025,
-      "ytdReturn": 0.285,
+      "return1y": 0.307,
+      "ytdReturn": 0.3037,
       "weight": 0.0882
     },
     {
@@ -2623,8 +2623,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Manufacturing Services",
-      "return1y": -0.0893,
-      "ytdReturn": -0.1019,
+      "return1y": -0.0818,
+      "ytdReturn": -0.0807,
       "weight": 0.0875
     },
     {
@@ -2636,8 +2636,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": 0.241,
-      "ytdReturn": 0.2458,
+      "return1y": 0.2239,
+      "ytdReturn": 0.2411,
       "weight": 0.0867
     },
     {
@@ -2649,8 +2649,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Steel",
-      "return1y": 0.5943,
-      "ytdReturn": 0.4978,
+      "return1y": 0.6234,
+      "ytdReturn": 0.5741,
       "weight": 0.0854
     },
     {
@@ -2662,8 +2662,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Trading Companies & Distributors",
-      "return1y": 0.2241,
-      "ytdReturn": 0.2819,
+      "return1y": 0.2493,
+      "ytdReturn": 0.2898,
       "weight": 0.0852
     },
     {
@@ -2675,8 +2675,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Construction Machinery & Heavy Transportation Equipment",
-      "return1y": -0.141,
-      "ytdReturn": -0.1662,
+      "return1y": -0.1657,
+      "ytdReturn": -0.1701,
       "weight": 0.0845
     },
     {
@@ -2688,8 +2688,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Components",
-      "return1y": 0.5464,
-      "ytdReturn": 0.4788,
+      "return1y": 0.536,
+      "ytdReturn": 0.5095,
       "weight": 0.0822
     },
     {
@@ -2701,8 +2701,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.0867,
-      "ytdReturn": 0.0901,
+      "return1y": 0.1426,
+      "ytdReturn": 0.1036,
       "weight": 0.0819
     },
     {
@@ -2714,22 +2714,22 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Construction Materials",
-      "return1y": -0.3147,
-      "ytdReturn": -0.3257,
+      "return1y": -0.32,
+      "ytdReturn": -0.3212,
       "weight": 0.0813
     },
     {
       "ticker": "KEYS",
       "name": "Keysight Technologies, Inc.",
       "nameEn": "Keysight Technologies, Inc.",
-      "marketCap": 56540000000.0,
+      "marketCap": 56690000000.0,
       "price": 332.78,
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Equipment & Instruments",
-      "return1y": 0.6327,
-      "ytdReturn": 0.6002,
-      "weight": 0.0805
+      "return1y": 0.6336,
+      "ytdReturn": 0.6108,
+      "weight": 0.0807
     },
     {
       "ticker": "OKE",
@@ -2740,22 +2740,22 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Storage & Transportation",
-      "return1y": 0.2355,
-      "ytdReturn": 0.1911,
+      "return1y": 0.2324,
+      "ytdReturn": 0.2072,
       "weight": 0.0805
     },
     {
       "ticker": "BDX",
       "name": "Becton, Dickinson and Company",
       "nameEn": "Becton, Dickinson and Company",
-      "marketCap": 56370000000.0,
+      "marketCap": 56480000000.0,
       "price": 207.93,
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": 0.3482,
-      "ytdReturn": 0.3527,
-      "weight": 0.0802
+      "return1y": 0.3443,
+      "ytdReturn": 0.3568,
+      "weight": 0.0804
     },
     {
       "ticker": "AFL",
@@ -2766,8 +2766,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Life & Health Insurance",
-      "return1y": 0.0267,
-      "ytdReturn": 0.0278,
+      "return1y": 0.0325,
+      "ytdReturn": 0.0308,
       "weight": 0.08
     },
     {
@@ -2779,8 +2779,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Life & Health Insurance",
-      "return1y": 0.0894,
-      "ytdReturn": 0.1063,
+      "return1y": 0.098,
+      "ytdReturn": 0.1121,
       "weight": 0.0799
     },
     {
@@ -2792,8 +2792,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": 0.0094,
-      "ytdReturn": 0.0551,
+      "return1y": 0.0123,
+      "ytdReturn": 0.0608,
       "weight": 0.0797
     },
     {
@@ -2805,8 +2805,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Retail REITs",
-      "return1y": 0.0407,
-      "ytdReturn": 0.0229,
+      "return1y": 0.0259,
+      "ytdReturn": 0.0145,
       "weight": 0.0789
     },
     {
@@ -2818,8 +2818,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Electrical Components & Equipment",
-      "return1y": 0.1641,
-      "ytdReturn": 0.1315,
+      "return1y": 0.1637,
+      "ytdReturn": 0.1476,
       "weight": 0.0783
     },
     {
@@ -2831,8 +2831,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Construction Machinery & Heavy Transportation Equipment",
-      "return1y": -0.0745,
-      "ytdReturn": -0.0744,
+      "return1y": -0.0816,
+      "ytdReturn": -0.0713,
       "weight": 0.0776
     },
     {
@@ -2844,8 +2844,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": -0.155,
-      "ytdReturn": -0.155,
+      "return1y": -0.1432,
+      "ytdReturn": -0.1432,
       "weight": 0.0773
     },
     {
@@ -2857,8 +2857,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Passenger Airlines",
-      "return1y": 0.1274,
-      "ytdReturn": 0.16,
+      "return1y": 0.1331,
+      "ytdReturn": 0.1823,
       "weight": 0.076
     },
     {
@@ -2870,8 +2870,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Consumer Electronics",
-      "return1y": 0.3548,
-      "ytdReturn": 0.3493,
+      "return1y": 0.334,
+      "ytdReturn": 0.3562,
       "weight": 0.0753
     },
     {
@@ -2883,8 +2883,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.3494,
-      "ytdReturn": 0.3424,
+      "return1y": 0.3325,
+      "ytdReturn": 0.338,
       "weight": 0.074
     },
     {
@@ -2896,8 +2896,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Managed Health Care",
-      "return1y": 0.6542,
-      "ytdReturn": 0.6225,
+      "return1y": 0.6755,
+      "ytdReturn": 0.6324,
       "weight": 0.0738
     },
     {
@@ -2909,8 +2909,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": -0.0943,
-      "ytdReturn": -0.1223,
+      "return1y": -0.1145,
+      "ytdReturn": -0.1305,
       "weight": 0.0726
     },
     {
@@ -2922,8 +2922,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Multi-Family Residential REITs",
-      "return1y": 0.0797,
-      "ytdReturn": 0.0682,
+      "return1y": 0.0551,
+      "ytdReturn": 0.0595,
       "weight": 0.0725
     },
     {
@@ -2935,8 +2935,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Diversified Banks",
-      "return1y": -0.1637,
-      "ytdReturn": -0.158,
+      "return1y": -0.1673,
+      "ytdReturn": -0.1536,
       "weight": 0.0718
     },
     {
@@ -2948,9 +2948,9 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": 0.2428,
-      "ytdReturn": 0.1619,
-      "weight": 0.0714
+      "return1y": 0.2451,
+      "ytdReturn": 0.1831,
+      "weight": 0.0713
     },
     {
       "ticker": "XEL",
@@ -2961,8 +2961,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.0673,
-      "ytdReturn": 0.0386,
+      "return1y": 0.0557,
+      "ytdReturn": 0.0439,
       "weight": 0.0712
     },
     {
@@ -2974,8 +2974,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.1323,
-      "ytdReturn": 0.1039,
+      "return1y": 0.1214,
+      "ytdReturn": 0.0991,
       "weight": 0.0702
     },
     {
@@ -2987,8 +2987,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": -0.1026,
-      "ytdReturn": -0.1528,
+      "return1y": -0.1054,
+      "ytdReturn": -0.1329,
       "weight": 0.07
     },
     {
@@ -3000,8 +3000,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Health Care REITs",
-      "return1y": 0.1332,
-      "ytdReturn": 0.1592,
+      "return1y": 0.133,
+      "ytdReturn": 0.1601,
       "weight": 0.068
     },
     {
@@ -3013,8 +3013,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Soft Drinks & Non-alcoholic Beverages",
-      "return1y": 0.1753,
-      "ytdReturn": 0.1821,
+      "return1y": 0.1799,
+      "ytdReturn": 0.2016,
       "weight": 0.0677
     },
     {
@@ -3026,8 +3026,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.2814,
-      "ytdReturn": 0.2682,
+      "return1y": 0.2581,
+      "ytdReturn": 0.2653,
       "weight": 0.0676
     },
     {
@@ -3039,8 +3039,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": -0.1689,
-      "ytdReturn": -0.1799,
+      "return1y": -0.1344,
+      "ytdReturn": -0.1535,
       "weight": 0.0676
     },
     {
@@ -3052,8 +3052,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Construction Machinery & Heavy Transportation Equipment",
-      "return1y": 0.309,
-      "ytdReturn": 0.3081,
+      "return1y": 0.2747,
+      "ytdReturn": 0.3067,
       "weight": 0.0675
     },
     {
@@ -3065,8 +3065,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": 0.1239,
-      "ytdReturn": 0.0929,
+      "return1y": 0.1441,
+      "ytdReturn": 0.1149,
       "weight": 0.0675
     },
     {
@@ -3078,8 +3078,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Automobile Manufacturers",
-      "return1y": -0.1381,
-      "ytdReturn": -0.1297,
+      "return1y": -0.1189,
+      "ytdReturn": -0.1109,
       "weight": 0.0674
     },
     {
@@ -3091,8 +3091,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Apparel, Accessories & Luxury Goods",
-      "return1y": -0.4207,
-      "ytdReturn": -0.4625,
+      "return1y": -0.4451,
+      "ytdReturn": -0.4983,
       "weight": 0.0671
     },
     {
@@ -3104,22 +3104,9 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Equipment & Services",
-      "return1y": 0.023,
-      "ytdReturn": -0.0297,
+      "return1y": 0.036,
+      "ytdReturn": 0.0013,
       "weight": 0.0667
-    },
-    {
-      "ticker": "AZO",
-      "name": "AutoZone, Inc.",
-      "nameEn": "AutoZone, Inc.",
-      "marketCap": 46670000000.0,
-      "price": 2929.2,
-      "sector": "Consumer Discretionary",
-      "sectorEn": "Consumer Discretionary",
-      "subsector": "Automotive Retail",
-      "return1y": -0.1266,
-      "ytdReturn": -0.1032,
-      "weight": 0.0664
     },
     {
       "ticker": "DVN",
@@ -3130,9 +3117,22 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": 0.1127,
-      "ytdReturn": 0.0531,
+      "return1y": 0.1235,
+      "ytdReturn": 0.0808,
       "weight": 0.0664
+    },
+    {
+      "ticker": "AZO",
+      "name": "AutoZone, Inc.",
+      "nameEn": "AutoZone, Inc.",
+      "marketCap": 46550000000.0,
+      "price": 2929.2,
+      "sector": "Consumer Discretionary",
+      "sectorEn": "Consumer Discretionary",
+      "subsector": "Automotive Retail",
+      "return1y": -0.142,
+      "ytdReturn": -0.1134,
+      "weight": 0.0663
     },
     {
       "ticker": "FERG",
@@ -3143,8 +3143,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Trading Companies & Distributors",
-      "return1y": 0.0444,
-      "ytdReturn": 0.0622,
+      "return1y": 0.0419,
+      "ytdReturn": 0.0636,
       "weight": 0.066
     },
     {
@@ -3156,8 +3156,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.2718,
-      "ytdReturn": -0.2379,
+      "return1y": -0.2586,
+      "ytdReturn": -0.2231,
       "weight": 0.0659
     },
     {
@@ -3169,9 +3169,22 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": -0.0931,
-      "ytdReturn": -0.0671,
+      "return1y": -0.075,
+      "ytdReturn": -0.0476,
       "weight": 0.0655
+    },
+    {
+      "ticker": "SYY",
+      "name": "Sysco Corporation",
+      "nameEn": "Sysco Corporation",
+      "marketCap": 45930000000.0,
+      "price": 78.66,
+      "sector": "Consumer Staples",
+      "sectorEn": "Consumer Staples",
+      "subsector": "Food Distributors",
+      "return1y": 0.0547,
+      "ytdReturn": 0.0832,
+      "weight": 0.0654
     },
     {
       "ticker": "MSCI",
@@ -3182,8 +3195,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": 0.1095,
-      "ytdReturn": 0.1155,
+      "return1y": 0.1026,
+      "ytdReturn": 0.1248,
       "weight": 0.0647
     },
     {
@@ -3195,8 +3208,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Restaurants",
-      "return1y": -0.081,
-      "ytdReturn": -0.0774,
+      "return1y": -0.0578,
+      "ytdReturn": -0.0469,
       "weight": 0.0643
     },
     {
@@ -3208,8 +3221,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Equipment & Instruments",
-      "return1y": 0.001,
-      "ytdReturn": 0.025,
+      "return1y": 0.0137,
+      "ytdReturn": 0.048,
       "weight": 0.0642
     },
     {
@@ -3221,8 +3234,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": -0.0087,
-      "ytdReturn": -0.0146,
+      "return1y": -0.0028,
+      "ytdReturn": -0.0112,
       "weight": 0.064
     },
     {
@@ -3234,9 +3247,9 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": 0.1257,
-      "ytdReturn": 0.1288,
-      "weight": 0.064
+      "return1y": 0.1335,
+      "ytdReturn": 0.1335,
+      "weight": 0.0639
     },
     {
       "ticker": "P",
@@ -3247,9 +3260,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 0.8374,
-      "ytdReturn": 0.8406,
-      "weight": 0.0637
+      "return1y": 0.9854,
+      "ytdReturn": 0.9368,
+      "weight": 0.0636
     },
     {
       "ticker": "VYLR",
@@ -3260,8 +3273,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Agricultural Products & Services",
-      "return1y": -0.0136,
-      "ytdReturn": -0.0136,
+      "return1y": -0.0202,
+      "ytdReturn": -0.0202,
       "weight": 0.0635
     },
     {
@@ -3273,8 +3286,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Restaurants",
-      "return1y": 0.0662,
-      "ytdReturn": 0.0893,
+      "return1y": 0.0669,
+      "ytdReturn": 0.1007,
       "weight": 0.0633
     },
     {
@@ -3286,8 +3299,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Movies & Entertainment",
-      "return1y": 0.3332,
-      "ytdReturn": 0.2946,
+      "return1y": 0.3444,
+      "ytdReturn": 0.3115,
       "weight": 0.0633
     },
     {
@@ -3299,8 +3312,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Broadline Retail",
-      "return1y": 0.1768,
-      "ytdReturn": 0.1444,
+      "return1y": 0.2033,
+      "ytdReturn": 0.161,
       "weight": 0.0632
     },
     {
@@ -3312,8 +3325,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.2184,
-      "ytdReturn": 0.1931,
+      "return1y": 0.1985,
+      "ytdReturn": 0.1932,
       "weight": 0.0631
     },
     {
@@ -3325,8 +3338,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Technology",
-      "return1y": 0.1963,
-      "ytdReturn": 0.2093,
+      "return1y": 0.2112,
+      "ytdReturn": 0.2325,
       "weight": 0.0631
     },
     {
@@ -3338,8 +3351,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Commercial & Residential Mortgage Finance",
-      "return1y": -0.2039,
-      "ytdReturn": -0.2359,
+      "return1y": -0.1893,
+      "ytdReturn": -0.2158,
       "weight": 0.063
     },
     {
@@ -3351,8 +3364,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Biotechnology",
-      "return1y": 0.6963,
-      "ytdReturn": 0.6675,
+      "return1y": 0.71,
+      "ytdReturn": 0.68,
       "weight": 0.0629
     },
     {
@@ -3364,8 +3377,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Electrical Components & Equipment",
-      "return1y": -0.0155,
-      "ytdReturn": -0.0222,
+      "return1y": -0.0011,
+      "ytdReturn": -0.001,
       "weight": 0.0622
     },
     {
@@ -3377,8 +3390,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.1611,
-      "ytdReturn": 0.1387,
+      "return1y": 0.1663,
+      "ytdReturn": 0.1497,
       "weight": 0.0607
     },
     {
@@ -3390,8 +3403,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Construction & Engineering",
-      "return1y": 0.2861,
-      "ytdReturn": 0.2055,
+      "return1y": 0.2804,
+      "ytdReturn": 0.213,
       "weight": 0.0605
     },
     {
@@ -3403,22 +3416,9 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": -0.2415,
-      "ytdReturn": -0.2445,
+      "return1y": -0.2466,
+      "ytdReturn": -0.2287,
       "weight": 0.0603
-    },
-    {
-      "ticker": "SKYD",
-      "name": "Skydance Corporation",
-      "nameEn": "Skydance Corporation",
-      "marketCap": 42120000000.0,
-      "price": 8.35,
-      "sector": "Communication Services",
-      "sectorEn": "Communication Services",
-      "subsector": "Movies & Entertainment",
-      "return1y": -0.3525,
-      "ytdReturn": -0.3589,
-      "weight": 0.06
     },
     {
       "ticker": "STT",
@@ -3429,8 +3429,21 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": 0.204,
-      "ytdReturn": 0.1987,
+      "return1y": 0.1819,
+      "ytdReturn": 0.1984,
+      "weight": 0.0599
+    },
+    {
+      "ticker": "SKYD",
+      "name": "Skydance Corporation",
+      "nameEn": "Skydance Corporation",
+      "marketCap": 42120000000.0,
+      "price": 8.35,
+      "sector": "Communication Services",
+      "sectorEn": "Communication Services",
+      "subsector": "Movies & Entertainment",
+      "return1y": -0.3865,
+      "ytdReturn": -0.3665,
       "weight": 0.0599
     },
     {
@@ -3442,22 +3455,22 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Regional Banks",
-      "return1y": -0.0389,
-      "ytdReturn": -0.0365,
-      "weight": 0.0599
+      "return1y": -0.035,
+      "ytdReturn": -0.0247,
+      "weight": 0.0598
     },
     {
       "ticker": "CCL",
       "name": "Carnival Corporation Ltd.",
       "nameEn": "Carnival Corporation Ltd.",
-      "marketCap": 42020000000.0,
+      "marketCap": 41720000000.0,
       "price": 31.25,
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Hotels, Resorts & Cruise Lines",
-      "return1y": -0.0572,
-      "ytdReturn": -0.0511,
-      "weight": 0.0598
+      "return1y": -0.0295,
+      "ytdReturn": 0.0107,
+      "weight": 0.0594
     },
     {
       "ticker": "CIEN",
@@ -3468,8 +3481,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Communications Equipment",
-      "return1y": 0.2934,
-      "ytdReturn": 0.2108,
+      "return1y": 0.2389,
+      "ytdReturn": 0.192,
       "weight": 0.0592
     },
     {
@@ -3481,8 +3494,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": -0.0506,
-      "ytdReturn": -0.0594,
+      "return1y": -0.0522,
+      "ytdReturn": -0.048,
       "weight": 0.0581
     },
     {
@@ -3494,8 +3507,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Building Products",
-      "return1y": -0.0861,
-      "ytdReturn": -0.0818,
+      "return1y": -0.0754,
+      "ytdReturn": -0.0809,
       "weight": 0.0573
     },
     {
@@ -3507,8 +3520,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Movies & Entertainment",
-      "return1y": -0.0136,
-      "ytdReturn": 0.0174,
+      "return1y": -0.0121,
+      "ytdReturn": 0.0287,
       "weight": 0.0571
     },
     {
@@ -3520,8 +3533,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Food Retail",
-      "return1y": 0.0796,
-      "ytdReturn": 0.0702,
+      "return1y": 0.1039,
+      "ytdReturn": 0.0921,
       "weight": 0.057
     },
     {
@@ -3533,8 +3546,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Interactive Home Entertainment",
-      "return1y": -0.1694,
-      "ytdReturn": -0.1833,
+      "return1y": -0.1552,
+      "ytdReturn": -0.1653,
       "weight": 0.056
     },
     {
@@ -3546,9 +3559,9 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": 1.3586,
-      "ytdReturn": 1.5439,
-      "weight": 0.0558
+      "return1y": 1.4618,
+      "ytdReturn": 1.6767,
+      "weight": 0.0557
     },
     {
       "ticker": "PAYX",
@@ -3559,8 +3572,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Human Resource & Employment Services",
-      "return1y": -0.0395,
-      "ytdReturn": -0.007,
+      "return1y": -0.0441,
+      "ytdReturn": 0.0111,
       "weight": 0.0556
     },
     {
@@ -3572,8 +3585,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.2568,
-      "ytdReturn": -0.2104,
+      "return1y": -0.2476,
+      "ytdReturn": -0.203,
       "weight": 0.0556
     },
     {
@@ -3585,8 +3598,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Personal Care Products",
-      "return1y": -0.0271,
-      "ytdReturn": -0.0158,
+      "return1y": -0.0094,
+      "ytdReturn": 0.0081,
       "weight": 0.0555
     },
     {
@@ -3598,8 +3611,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Real Estate Services",
-      "return1y": -0.1679,
-      "ytdReturn": -0.1604,
+      "return1y": -0.1791,
+      "ytdReturn": -0.1593,
       "weight": 0.0552
     },
     {
@@ -3611,8 +3624,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Construction Materials",
-      "return1y": -0.1526,
-      "ytdReturn": -0.1532,
+      "return1y": -0.138,
+      "ytdReturn": -0.1406,
       "weight": 0.0552
     },
     {
@@ -3624,8 +3637,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Broadcasting",
-      "return1y": -0.0458,
-      "ytdReturn": -0.0716,
+      "return1y": -0.0706,
+      "ytdReturn": -0.0724,
       "weight": 0.0552
     },
     {
@@ -3637,21 +3650,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 0.7046,
-      "ytdReturn": 0.7915,
-      "weight": 0.0551
-    },
-    {
-      "ticker": "SYY",
-      "name": "Sysco Corporation",
-      "nameEn": "Sysco Corporation",
-      "marketCap": 38720000000.0,
-      "price": 78.66,
-      "sector": "Consumer Staples",
-      "sectorEn": "Consumer Staples",
-      "subsector": "Food Distributors",
-      "return1y": 0.0181,
-      "ytdReturn": 0.0443,
+      "return1y": 0.786,
+      "ytdReturn": 0.8603,
       "weight": 0.0551
     },
     {
@@ -3663,8 +3663,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Multi-line Insurance",
-      "return1y": -0.1426,
-      "ytdReturn": -0.1247,
+      "return1y": -0.1383,
+      "ytdReturn": -0.1162,
       "weight": 0.055
     },
     {
@@ -3676,8 +3676,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": 0.473,
-      "ytdReturn": 0.468,
+      "return1y": 0.472,
+      "ytdReturn": 0.4941,
       "weight": 0.055
     },
     {
@@ -3689,8 +3689,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductor Materials & Equipment",
-      "return1y": 0.3075,
-      "ytdReturn": 0.2295,
+      "return1y": 0.2447,
+      "ytdReturn": 0.1827,
       "weight": 0.0546
     },
     {
@@ -3702,8 +3702,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Telecom Tower REITs",
-      "return1y": 0.0233,
-      "ytdReturn": -0.0067,
+      "return1y": 0.0417,
+      "ytdReturn": 0.015,
       "weight": 0.0545
     },
     {
@@ -3715,8 +3715,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.0983,
-      "ytdReturn": 0.0722,
+      "return1y": 0.0931,
+      "ytdReturn": 0.0766,
       "weight": 0.0537
     },
     {
@@ -3728,8 +3728,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Broadcasting",
-      "return1y": -0.0417,
-      "ytdReturn": -0.076,
+      "return1y": -0.0527,
+      "ytdReturn": -0.0729,
       "weight": 0.0529
     },
     {
@@ -3741,8 +3741,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Life & Health Insurance",
-      "return1y": -0.0733,
-      "ytdReturn": -0.0642,
+      "return1y": -0.0626,
+      "ytdReturn": -0.0546,
       "weight": 0.0525
     },
     {
@@ -3754,8 +3754,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Investment Banking & Brokerage",
-      "return1y": 0.2491,
-      "ytdReturn": 0.194,
+      "return1y": 0.2366,
+      "ytdReturn": 0.2103,
       "weight": 0.0525
     },
     {
@@ -3767,8 +3767,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": -0.091,
-      "ytdReturn": -0.102,
+      "return1y": -0.0898,
+      "ytdReturn": -0.0929,
       "weight": 0.0521
     },
     {
@@ -3780,8 +3780,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": -0.3022,
-      "ytdReturn": -0.2642,
+      "return1y": -0.2655,
+      "ytdReturn": -0.2177,
       "weight": 0.0511
     },
     {
@@ -3793,8 +3793,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Household Appliances",
-      "return1y": 1.1555,
-      "ytdReturn": 1.1822,
+      "return1y": 1.162,
+      "ytdReturn": 1.2224,
       "weight": 0.0507
     },
     {
@@ -3806,8 +3806,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Construction Materials",
-      "return1y": -0.0497,
-      "ytdReturn": -0.0523,
+      "return1y": -0.0529,
+      "ytdReturn": -0.0554,
       "weight": 0.0505
     },
     {
@@ -3819,8 +3819,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.7163,
-      "ytdReturn": 0.7218,
+      "return1y": 0.6967,
+      "ytdReturn": 0.7378,
       "weight": 0.0502
     },
     {
@@ -3832,8 +3832,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.0743,
-      "ytdReturn": -0.0735,
+      "return1y": -0.0717,
+      "ytdReturn": -0.0592,
       "weight": 0.0501
     },
     {
@@ -3845,8 +3845,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": -0.0202,
-      "ytdReturn": -0.022,
+      "return1y": -0.0261,
+      "ytdReturn": -0.008,
       "weight": 0.05
     },
     {
@@ -3858,8 +3858,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Homebuilding",
-      "return1y": -0.1008,
-      "ytdReturn": -0.0918,
+      "return1y": -0.1017,
+      "ytdReturn": -0.1038,
       "weight": 0.0497
     },
     {
@@ -3871,8 +3871,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Cargo Ground Transportation",
-      "return1y": 0.0654,
-      "ytdReturn": 0.0533,
+      "return1y": 0.0605,
+      "ytdReturn": 0.0612,
       "weight": 0.0495
     },
     {
@@ -3884,8 +3884,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Passenger Airlines",
-      "return1y": -0.0771,
-      "ytdReturn": -0.0691,
+      "return1y": -0.0793,
+      "ytdReturn": -0.0548,
       "weight": 0.0494
     },
     {
@@ -3897,8 +3897,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Self-Storage REITs",
-      "return1y": 0.1934,
-      "ytdReturn": 0.1852,
+      "return1y": 0.1922,
+      "ytdReturn": 0.1903,
       "weight": 0.0484
     },
     {
@@ -3910,8 +3910,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Packaged Foods & Meats",
-      "return1y": -0.108,
-      "ytdReturn": -0.0745,
+      "return1y": -0.0945,
+      "ytdReturn": -0.0748,
       "weight": 0.0483
     },
     {
@@ -3923,8 +3923,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.032,
-      "ytdReturn": -0.0315,
+      "return1y": -0.0237,
+      "ytdReturn": -0.0163,
       "weight": 0.048
     },
     {
@@ -3936,8 +3936,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Other Specialized REITs",
-      "return1y": 0.3898,
-      "ytdReturn": 0.3372,
+      "return1y": 0.3831,
+      "ytdReturn": 0.3462,
       "weight": 0.0475
     },
     {
@@ -3949,8 +3949,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Property & Casualty Insurance",
-      "return1y": -0.1082,
-      "ytdReturn": -0.0958,
+      "return1y": -0.1092,
+      "ytdReturn": -0.0934,
       "weight": 0.0473
     },
     {
@@ -3962,8 +3962,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.184,
-      "ytdReturn": 0.1765,
+      "return1y": 0.1799,
+      "ytdReturn": 0.1808,
       "weight": 0.0472
     },
     {
@@ -3975,8 +3975,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Manufacturing Services",
-      "return1y": 0.3574,
-      "ytdReturn": 0.3693,
+      "return1y": 0.3924,
+      "ytdReturn": 0.3946,
       "weight": 0.0467
     },
     {
@@ -3988,8 +3988,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Pharmaceuticals",
-      "return1y": -0.3562,
-      "ytdReturn": -0.375,
+      "return1y": -0.351,
+      "ytdReturn": -0.3621,
       "weight": 0.0465
     },
     {
@@ -4001,8 +4001,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Property & Casualty Insurance",
-      "return1y": 0.0365,
-      "ytdReturn": 0.0623,
+      "return1y": 0.0316,
+      "ytdReturn": 0.0674,
       "weight": 0.0462
     },
     {
@@ -4014,8 +4014,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": -0.0629,
-      "ytdReturn": -0.094,
+      "return1y": -0.0788,
+      "ytdReturn": -0.0953,
       "weight": 0.0461
     },
     {
@@ -4027,8 +4027,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Manufacturing Services",
-      "return1y": 0.3591,
-      "ytdReturn": 0.2813,
+      "return1y": 0.362,
+      "ytdReturn": 0.3019,
       "weight": 0.0457
     },
     {
@@ -4040,8 +4040,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.0435,
-      "ytdReturn": 0.0372,
+      "return1y": 0.0291,
+      "ytdReturn": 0.0466,
       "weight": 0.0456
     },
     {
@@ -4053,8 +4053,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Insurance Brokers",
-      "return1y": 0.029,
-      "ytdReturn": 0.0488,
+      "return1y": 0.0383,
+      "ytdReturn": 0.0578,
       "weight": 0.0453
     },
     {
@@ -4066,8 +4066,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Services",
-      "return1y": 0.5153,
-      "ytdReturn": 0.5175,
+      "return1y": 0.4913,
+      "ytdReturn": 0.5114,
       "weight": 0.044
     },
     {
@@ -4079,8 +4079,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Consumer Staples Merchandise Retail",
-      "return1y": 0.023,
-      "ytdReturn": 0.0265,
+      "return1y": 0.0268,
+      "ytdReturn": 0.0321,
       "weight": 0.0439
     },
     {
@@ -4092,8 +4092,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Managed Health Care",
-      "return1y": 0.5948,
-      "ytdReturn": 0.4895,
+      "return1y": 0.5607,
+      "ytdReturn": 0.4923,
       "weight": 0.0439
     },
     {
@@ -4105,8 +4105,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Equipment & Instruments",
-      "return1y": 0.2912,
-      "ytdReturn": 0.2694,
+      "return1y": 0.2853,
+      "ytdReturn": 0.2838,
       "weight": 0.0436
     },
     {
@@ -4118,8 +4118,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Water Utilities",
-      "return1y": 0.1791,
-      "ytdReturn": 0.1785,
+      "return1y": 0.1685,
+      "ytdReturn": 0.1806,
       "weight": 0.0436
     },
     {
@@ -4131,8 +4131,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Steel",
-      "return1y": 0.1752,
-      "ytdReturn": 0.1633,
+      "return1y": 0.2176,
+      "ytdReturn": 0.2156,
       "weight": 0.0433
     },
     {
@@ -4144,8 +4144,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": 0.4929,
-      "ytdReturn": 0.5387,
+      "return1y": 0.5017,
+      "ytdReturn": 0.5685,
       "weight": 0.0429
     },
     {
@@ -4157,8 +4157,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Construction & Engineering",
-      "return1y": 0.1144,
-      "ytdReturn": 0.0669,
+      "return1y": 0.1051,
+      "ytdReturn": 0.0761,
       "weight": 0.0428
     },
     {
@@ -4170,8 +4170,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Cable & Satellite",
-      "return1y": -0.1554,
-      "ytdReturn": -0.1727,
+      "return1y": -0.1073,
+      "ytdReturn": -0.1212,
       "weight": 0.0428
     },
     {
@@ -4183,8 +4183,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Services",
-      "return1y": 0.5411,
-      "ytdReturn": 0.5613,
+      "return1y": 0.5414,
+      "ytdReturn": 0.564,
       "weight": 0.0426
     },
     {
@@ -4196,8 +4196,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Wireless Telecommunication Services",
-      "return1y": -0.0386,
-      "ytdReturn": -0.1095,
+      "return1y": -0.0628,
+      "ytdReturn": -0.0904,
       "weight": 0.0423
     },
     {
@@ -4209,8 +4209,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Internet Services & Infrastructure",
-      "return1y": 0.3274,
-      "ytdReturn": 0.3467,
+      "return1y": 0.3433,
+      "ytdReturn": 0.3748,
       "weight": 0.0422
     },
     {
@@ -4222,8 +4222,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.0841,
-      "ytdReturn": 0.0585,
+      "return1y": 0.073,
+      "ytdReturn": 0.0581,
       "weight": 0.0421
     },
     {
@@ -4235,8 +4235,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": 0.2035,
-      "ytdReturn": 0.1948,
+      "return1y": 0.1738,
+      "ytdReturn": 0.1895,
       "weight": 0.042
     },
     {
@@ -4248,8 +4248,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": -0.1509,
-      "ytdReturn": -0.1444,
+      "return1y": -0.1228,
+      "ytdReturn": -0.1221,
       "weight": 0.0418
     },
     {
@@ -4261,8 +4261,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Agricultural Products & Services",
-      "return1y": 0.0598,
-      "ytdReturn": 0.0452,
+      "return1y": 0.0633,
+      "ytdReturn": 0.0417,
       "weight": 0.0417
     },
     {
@@ -4274,8 +4274,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Investment Banking & Brokerage",
-      "return1y": -0.0806,
-      "ytdReturn": -0.0839,
+      "return1y": -0.0867,
+      "ytdReturn": -0.0733,
       "weight": 0.0412
     },
     {
@@ -4287,8 +4287,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Food Retail",
-      "return1y": 0.3482,
-      "ytdReturn": 0.3536,
+      "return1y": 0.3524,
+      "ytdReturn": 0.3945,
       "weight": 0.0407
     },
     {
@@ -4300,8 +4300,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Diversified Support Services",
-      "return1y": -0.1664,
-      "ytdReturn": -0.1377,
+      "return1y": -0.1791,
+      "ytdReturn": -0.1446,
       "weight": 0.0401
     },
     {
@@ -4313,8 +4313,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Property & Casualty Insurance",
-      "return1y": 0.0333,
-      "ytdReturn": 0.0334,
+      "return1y": 0.0313,
+      "ytdReturn": 0.0441,
       "weight": 0.0401
     },
     {
@@ -4326,8 +4326,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Consumer Staples Merchandise Retail",
-      "return1y": 0.1538,
-      "ytdReturn": 0.1551,
+      "return1y": 0.2339,
+      "ytdReturn": 0.1836,
       "weight": 0.04
     },
     {
@@ -4339,8 +4339,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": 0.1058,
-      "ytdReturn": 0.1072,
+      "return1y": 0.1069,
+      "ytdReturn": 0.1147,
       "weight": 0.04
     },
     {
@@ -4352,8 +4352,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Environmental & Facilities Services",
-      "return1y": 0.1446,
-      "ytdReturn": 0.1689,
+      "return1y": 0.1318,
+      "ytdReturn": 0.1721,
       "weight": 0.04
     },
     {
@@ -4365,8 +4365,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.0488,
-      "ytdReturn": 0.0269,
+      "return1y": 0.0496,
+      "ytdReturn": 0.0331,
       "weight": 0.0399
     },
     {
@@ -4378,8 +4378,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 0.2824,
-      "ytdReturn": 0.2487,
+      "return1y": 0.2737,
+      "ytdReturn": 0.2663,
       "weight": 0.0398
     },
     {
@@ -4391,8 +4391,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Hotels, Resorts & Cruise Lines",
-      "return1y": -0.1922,
-      "ytdReturn": -0.1742,
+      "return1y": -0.1878,
+      "ytdReturn": -0.1696,
       "weight": 0.0397
     },
     {
@@ -4404,8 +4404,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Packaged Foods & Meats",
-      "return1y": -0.0412,
-      "ytdReturn": -0.0365,
+      "return1y": -0.0273,
+      "ytdReturn": -0.0369,
       "weight": 0.0396
     },
     {
@@ -4417,8 +4417,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Restaurants",
-      "return1y": 0.2193,
-      "ytdReturn": 0.2366,
+      "return1y": 0.2965,
+      "ytdReturn": 0.3107,
       "weight": 0.0395
     },
     {
@@ -4430,8 +4430,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Gas Utilities",
-      "return1y": -0.0239,
-      "ytdReturn": -0.0392,
+      "return1y": -0.026,
+      "ytdReturn": -0.0376,
       "weight": 0.0395
     },
     {
@@ -4443,8 +4443,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Regional Banks",
-      "return1y": -0.0868,
-      "ytdReturn": -0.0788,
+      "return1y": -0.0869,
+      "ytdReturn": -0.0745,
       "weight": 0.0386
     },
     {
@@ -4456,8 +4456,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Property & Casualty Insurance",
-      "return1y": 0.0468,
-      "ytdReturn": 0.0844,
+      "return1y": 0.0576,
+      "ytdReturn": 0.0934,
       "weight": 0.0386
     },
     {
@@ -4469,8 +4469,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Other Specialty Retail",
-      "return1y": 0.0373,
-      "ytdReturn": 0.0003,
+      "return1y": 0.0366,
+      "ytdReturn": 0.0247,
       "weight": 0.038
     },
     {
@@ -4482,8 +4482,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "IT Consulting & Other Services",
-      "return1y": -0.3193,
-      "ytdReturn": -0.2847,
+      "return1y": -0.2993,
+      "ytdReturn": -0.2654,
       "weight": 0.038
     },
     {
@@ -4495,8 +4495,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Regional Banks",
-      "return1y": -0.2612,
-      "ytdReturn": -0.2523,
+      "return1y": -0.2617,
+      "ytdReturn": -0.2431,
       "weight": 0.0379
     },
     {
@@ -4508,8 +4508,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Research & Consulting Services",
-      "return1y": -0.0603,
-      "ytdReturn": -0.073,
+      "return1y": -0.0614,
+      "ytdReturn": -0.0638,
       "weight": 0.0378
     },
     {
@@ -4521,8 +4521,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": 0.2459,
-      "ytdReturn": 0.3101,
+      "return1y": 0.2883,
+      "ytdReturn": 0.3495,
       "weight": 0.0376
     },
     {
@@ -4534,8 +4534,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": -0.0012,
-      "ytdReturn": 0.0012,
+      "return1y": -0.007,
+      "ytdReturn": 0.0121,
       "weight": 0.0375
     },
     {
@@ -4547,8 +4547,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.0473,
-      "ytdReturn": 0.0168,
+      "return1y": 0.0521,
+      "ytdReturn": 0.0269,
       "weight": 0.0375
     },
     {
@@ -4560,8 +4560,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Supplies",
-      "return1y": 0.3756,
-      "ytdReturn": 0.3564,
+      "return1y": 0.3708,
+      "ytdReturn": 0.3634,
       "weight": 0.0374
     },
     {
@@ -4573,8 +4573,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.028,
-      "ytdReturn": 0.0144,
+      "return1y": 0.0571,
+      "ytdReturn": 0.0257,
       "weight": 0.0374
     },
     {
@@ -4586,8 +4586,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": -0.2154,
-      "ytdReturn": -0.2267,
+      "return1y": -0.2126,
+      "ytdReturn": -0.2224,
       "weight": 0.0372
     },
     {
@@ -4599,8 +4599,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Systems Software",
-      "return1y": 0.25,
-      "ytdReturn": 0.2806,
+      "return1y": 0.1899,
+      "ytdReturn": 0.2208,
       "weight": 0.0372
     },
     {
@@ -4612,8 +4612,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Household Products",
-      "return1y": 0.2887,
-      "ytdReturn": 0.3267,
+      "return1y": 0.3107,
+      "ytdReturn": 0.336,
       "weight": 0.0371
     },
     {
@@ -4625,8 +4625,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": -0.2811,
-      "ytdReturn": -0.2554,
+      "return1y": -0.2864,
+      "ytdReturn": -0.2534,
       "weight": 0.0371
     },
     {
@@ -4638,8 +4638,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Hotel & Resort REITs",
-      "return1y": -0.148,
-      "ytdReturn": -0.1616,
+      "return1y": -0.1572,
+      "ytdReturn": -0.1659,
       "weight": 0.0368
     },
     {
@@ -4651,8 +4651,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Communications Equipment",
-      "return1y": 0.7199,
-      "ytdReturn": 0.7217,
+      "return1y": 0.7431,
+      "ytdReturn": 0.7687,
       "weight": 0.0368
     },
     {
@@ -4665,7 +4665,7 @@
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
       "return1y": 0.0059,
-      "ytdReturn": -0.017,
+      "ytdReturn": -0.0128,
       "weight": 0.0368
     },
     {
@@ -4677,9 +4677,9 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Air Freight & Logistics",
-      "return1y": 0.3042,
-      "ytdReturn": 0.3129,
-      "weight": 0.0367
+      "return1y": 0.3034,
+      "ytdReturn": 0.3134,
+      "weight": 0.0366
     },
     {
       "ticker": "PPG",
@@ -4690,9 +4690,9 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Specialty Chemicals",
-      "return1y": 0.1101,
-      "ytdReturn": 0.0924,
-      "weight": 0.0365
+      "return1y": 0.1214,
+      "ytdReturn": 0.1109,
+      "weight": 0.0364
     },
     {
       "ticker": "COIN",
@@ -4703,8 +4703,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": -0.6211,
-      "ytdReturn": -0.6074,
+      "return1y": -0.6221,
+      "ytdReturn": -0.604,
       "weight": 0.0353
     },
     {
@@ -4716,8 +4716,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": -0.0435,
-      "ytdReturn": -0.0658,
+      "return1y": -0.0533,
+      "ytdReturn": -0.0649,
       "weight": 0.0352
     },
     {
@@ -4729,8 +4729,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.0537,
-      "ytdReturn": 0.0394,
+      "return1y": 0.0506,
+      "ytdReturn": 0.0455,
       "weight": 0.0349
     },
     {
@@ -4742,8 +4742,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Equipment & Services",
-      "return1y": 0.0339,
-      "ytdReturn": -0.0318,
+      "return1y": 0.0429,
+      "ytdReturn": -0.0068,
       "weight": 0.0346
     },
     {
@@ -4755,8 +4755,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductor Materials & Equipment",
-      "return1y": 0.4581,
-      "ytdReturn": 0.3675,
+      "return1y": 0.4127,
+      "ytdReturn": 0.3614,
       "weight": 0.0344
     },
     {
@@ -4768,8 +4768,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.0282,
-      "ytdReturn": -0.0114,
+      "return1y": -0.025,
+      "ytdReturn": -0.0052,
       "weight": 0.0344
     },
     {
@@ -4781,8 +4781,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Insurance Brokers",
-      "return1y": -0.1099,
-      "ytdReturn": -0.0805,
+      "return1y": -0.0957,
+      "ytdReturn": -0.0636,
       "weight": 0.0343
     },
     {
@@ -4794,8 +4794,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Biotechnology",
-      "return1y": 0.1526,
-      "ytdReturn": 0.167,
+      "return1y": 0.1652,
+      "ytdReturn": 0.1571,
       "weight": 0.034
     },
     {
@@ -4807,8 +4807,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Apparel, Accessories & Luxury Goods",
-      "return1y": -0.0527,
-      "ytdReturn": -0.0795,
+      "return1y": -0.0608,
+      "ytdReturn": -0.0615,
       "weight": 0.0339
     },
     {
@@ -4820,8 +4820,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Advertising",
-      "return1y": 0.0682,
-      "ytdReturn": 0.0539,
+      "return1y": 0.0835,
+      "ytdReturn": 0.0611,
       "weight": 0.0335
     },
     {
@@ -4833,8 +4833,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Distributors",
-      "return1y": 0.2819,
-      "ytdReturn": 0.354,
+      "return1y": 0.334,
+      "ytdReturn": 0.3976,
       "weight": 0.0331
     },
     {
@@ -4846,8 +4846,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": 0.0597,
-      "ytdReturn": 0.1344,
+      "return1y": 0.0805,
+      "ytdReturn": 0.1628,
       "weight": 0.0331
     },
     {
@@ -4859,8 +4859,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Distillers & Vintners",
-      "return1y": 0.0054,
-      "ytdReturn": -0.0385,
+      "return1y": -0.0366,
+      "ytdReturn": -0.0327,
       "weight": 0.0329
     },
     {
@@ -4872,8 +4872,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Apparel, Accessories & Luxury Goods",
-      "return1y": 0.0371,
-      "ytdReturn": 0.0371,
+      "return1y": 0.0655,
+      "ytdReturn": 0.0795,
       "weight": 0.0329
     },
     {
@@ -4885,8 +4885,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": -0.0328,
-      "ytdReturn": -0.0756,
+      "return1y": -0.0347,
+      "ytdReturn": -0.0597,
       "weight": 0.0327
     },
     {
@@ -4898,8 +4898,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Regional Banks",
-      "return1y": -0.0789,
-      "ytdReturn": -0.082,
+      "return1y": -0.0863,
+      "ytdReturn": -0.0788,
       "weight": 0.0326
     },
     {
@@ -4911,8 +4911,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Pharmaceuticals",
-      "return1y": 0.6429,
-      "ytdReturn": 0.573,
+      "return1y": 0.6436,
+      "ytdReturn": 0.5843,
       "weight": 0.0322
     },
     {
@@ -4924,8 +4924,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Independent Power Producers & Energy Traders",
-      "return1y": -0.3207,
-      "ytdReturn": -0.3614,
+      "return1y": -0.3173,
+      "ytdReturn": -0.3551,
       "weight": 0.032
     },
     {
@@ -4937,8 +4937,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Casinos & Gaming",
-      "return1y": -0.4702,
-      "ytdReturn": -0.4561,
+      "return1y": -0.4727,
+      "ytdReturn": -0.459,
       "weight": 0.0315
     },
     {
@@ -4950,8 +4950,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": -0.3142,
-      "ytdReturn": -0.3094,
+      "return1y": -0.3201,
+      "ytdReturn": -0.3102,
       "weight": 0.0309
     },
     {
@@ -4963,8 +4963,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Data Processing & Outsourced Services",
-      "return1y": -0.1548,
-      "ytdReturn": -0.1338,
+      "return1y": -0.1609,
+      "ytdReturn": -0.1314,
       "weight": 0.0308
     },
     {
@@ -4976,8 +4976,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": -0.0064,
-      "ytdReturn": -0.024,
+      "return1y": -0.0122,
+      "ytdReturn": -0.0213,
       "weight": 0.0308
     },
     {
@@ -4989,8 +4989,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Packaged Foods & Meats",
-      "return1y": 0.0658,
-      "ytdReturn": 0.0737,
+      "return1y": 0.0655,
+      "ytdReturn": 0.0765,
       "weight": 0.0307
     },
     {
@@ -5002,8 +5002,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": 0.1039,
-      "ytdReturn": 0.1563,
+      "return1y": 0.094,
+      "ytdReturn": 0.1517,
       "weight": 0.0304
     },
     {
@@ -5015,8 +5015,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Homefurnishing Retail",
-      "return1y": -0.0554,
-      "ytdReturn": -0.0402,
+      "return1y": -0.0467,
+      "ytdReturn": -0.0303,
       "weight": 0.0303
     },
     {
@@ -5028,8 +5028,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Homebuilding",
-      "return1y": -0.0384,
-      "ytdReturn": -0.033,
+      "return1y": -0.0432,
+      "ytdReturn": -0.0429,
       "weight": 0.0299
     },
     {
@@ -5041,8 +5041,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Multi-line Insurance",
-      "return1y": -0.038,
-      "ytdReturn": -0.0204,
+      "return1y": -0.0458,
+      "ytdReturn": -0.0146,
       "weight": 0.0297
     },
     {
@@ -5054,8 +5054,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Interactive Media & Services",
-      "return1y": -0.5689,
-      "ytdReturn": -0.5844,
+      "return1y": -0.5375,
+      "ytdReturn": -0.5542,
       "weight": 0.0296
     },
     {
@@ -5067,8 +5067,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Passenger Airlines",
-      "return1y": -0.0034,
-      "ytdReturn": -0.0044,
+      "return1y": -0.0014,
+      "ytdReturn": 0.0213,
       "weight": 0.0294
     },
     {
@@ -5080,22 +5080,9 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Cargo Ground Transportation",
-      "return1y": 0.1096,
-      "ytdReturn": 0.1146,
+      "return1y": 0.106,
+      "ytdReturn": 0.1218,
       "weight": 0.0293
-    },
-    {
-      "ticker": "RF",
-      "name": "Regions Financial Corporation",
-      "nameEn": "Regions Financial Corporation",
-      "marketCap": 20480000000.0,
-      "price": 24.13,
-      "sector": "Financials",
-      "sectorEn": "Financials",
-      "subsector": "Regional Banks",
-      "return1y": -0.1352,
-      "ytdReturn": -0.1321,
-      "weight": 0.0292
     },
     {
       "ticker": "DD",
@@ -5106,8 +5093,21 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Conglomerates",
-      "return1y": 0.2289,
-      "ytdReturn": 0.2406,
+      "return1y": 0.2389,
+      "ytdReturn": 0.2574,
+      "weight": 0.0291
+    },
+    {
+      "ticker": "RF",
+      "name": "Regions Financial Corporation",
+      "nameEn": "Regions Financial Corporation",
+      "marketCap": 20480000000.0,
+      "price": 24.13,
+      "sector": "Financials",
+      "sectorEn": "Financials",
+      "subsector": "Regional Banks",
+      "return1y": -0.1326,
+      "ytdReturn": -0.1245,
       "weight": 0.0291
     },
     {
@@ -5119,8 +5119,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.0386,
-      "ytdReturn": 0.0093,
+      "return1y": 0.0294,
+      "ytdReturn": 0.0121,
       "weight": 0.0291
     },
     {
@@ -5132,9 +5132,9 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Life & Health Insurance",
-      "return1y": 0.064,
-      "ytdReturn": 0.0584,
-      "weight": 0.029
+      "return1y": 0.0732,
+      "ytdReturn": 0.071,
+      "weight": 0.0289
     },
     {
       "ticker": "PKG",
@@ -5145,8 +5145,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Paper & Plastic Packaging Products & Materials",
-      "return1y": 0.1383,
-      "ytdReturn": 0.0936,
+      "return1y": 0.1068,
+      "ytdReturn": 0.0828,
       "weight": 0.0288
     },
     {
@@ -5158,8 +5158,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": -0.0916,
-      "ytdReturn": -0.1033,
+      "return1y": -0.1018,
+      "ytdReturn": -0.1004,
       "weight": 0.0286
     },
     {
@@ -5171,8 +5171,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Computer & Electronics Retail",
-      "return1y": 0.3008,
-      "ytdReturn": 0.3507,
+      "return1y": 0.3453,
+      "ytdReturn": 0.3865,
       "weight": 0.0285
     },
     {
@@ -5184,8 +5184,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Paper & Plastic Packaging Products & Materials",
-      "return1y": -0.0139,
-      "ytdReturn": -0.051,
+      "return1y": 0.0016,
+      "ytdReturn": -0.0366,
       "weight": 0.0284
     },
     {
@@ -5197,8 +5197,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Specialty Chemicals",
-      "return1y": 0.2047,
-      "ytdReturn": 0.1646,
+      "return1y": 0.1912,
+      "ytdReturn": 0.1657,
       "weight": 0.0283
     },
     {
@@ -5210,8 +5210,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": 0.1684,
-      "ytdReturn": 0.1569,
+      "return1y": 0.1548,
+      "ytdReturn": 0.152,
       "weight": 0.0281
     },
     {
@@ -5223,8 +5223,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Telecom Tower REITs",
-      "return1y": -0.0316,
-      "ytdReturn": -0.0441,
+      "return1y": -0.0127,
+      "ytdReturn": -0.0222,
       "weight": 0.028
     },
     {
@@ -5236,8 +5236,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Research & Consulting Services",
-      "return1y": -0.2409,
-      "ytdReturn": -0.2227,
+      "return1y": -0.2397,
+      "ytdReturn": -0.2169,
       "weight": 0.0279
     },
     {
@@ -5249,8 +5249,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Consumer Finance",
-      "return1y": -0.27,
-      "ytdReturn": -0.2697,
+      "return1y": -0.2715,
+      "ytdReturn": -0.2612,
       "weight": 0.0277
     },
     {
@@ -5262,8 +5262,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.1588,
-      "ytdReturn": 0.1488,
+      "return1y": 0.1577,
+      "ytdReturn": 0.1637,
       "weight": 0.0273
     },
     {
@@ -5275,8 +5275,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": -0.2522,
-      "ytdReturn": -0.2592,
+      "return1y": -0.2303,
+      "ytdReturn": -0.2439,
       "weight": 0.0273
     },
     {
@@ -5288,8 +5288,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.1311,
-      "ytdReturn": 0.1216,
+      "return1y": 0.1255,
+      "ytdReturn": 0.1155,
       "weight": 0.0272
     },
     {
@@ -5301,8 +5301,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": 0.2166,
-      "ytdReturn": 0.2219,
+      "return1y": 0.2419,
+      "ytdReturn": 0.2581,
       "weight": 0.0271
     },
     {
@@ -5314,8 +5314,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Systems Software",
-      "return1y": 0.1173,
-      "ytdReturn": 0.1834,
+      "return1y": 0.1544,
+      "ytdReturn": 0.2275,
       "weight": 0.027
     },
     {
@@ -5327,8 +5327,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Regional Banks",
-      "return1y": -0.1516,
-      "ytdReturn": -0.1516,
+      "return1y": -0.1556,
+      "ytdReturn": -0.1463,
       "weight": 0.0269
     },
     {
@@ -5340,8 +5340,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": -0.0836,
-      "ytdReturn": -0.0785,
+      "return1y": -0.0985,
+      "ytdReturn": -0.0839,
       "weight": 0.0268
     },
     {
@@ -5353,8 +5353,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Paper & Plastic Packaging Products & Materials",
-      "return1y": -0.0234,
-      "ytdReturn": -0.0373,
+      "return1y": -0.0252,
+      "ytdReturn": -0.0357,
       "weight": 0.0267
     },
     {
@@ -5366,8 +5366,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Commodity Chemicals",
-      "return1y": 0.1071,
-      "ytdReturn": 0.061,
+      "return1y": 0.0939,
+      "ytdReturn": 0.0556,
       "weight": 0.0265
     },
     {
@@ -5379,8 +5379,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Other Specialty Retail",
-      "return1y": -0.3054,
-      "ytdReturn": -0.2977,
+      "return1y": -0.3144,
+      "ytdReturn": -0.3024,
       "weight": 0.0262
     },
     {
@@ -5392,8 +5392,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Cargo Ground Transportation",
-      "return1y": -0.2056,
-      "ytdReturn": -0.2056,
+      "return1y": -0.1985,
+      "ytdReturn": -0.1985,
       "weight": 0.0258
     },
     {
@@ -5405,8 +5405,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Electric Utilities",
-      "return1y": 0.0752,
-      "ytdReturn": 0.0595,
+      "return1y": 0.0661,
+      "ytdReturn": 0.057,
       "weight": 0.0256
     },
     {
@@ -5418,8 +5418,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Multi-Family Residential REITs",
-      "return1y": 0.0512,
-      "ytdReturn": 0.0532,
+      "return1y": 0.0365,
+      "ytdReturn": 0.0524,
       "weight": 0.0256
     },
     {
@@ -5431,8 +5431,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.3254,
-      "ytdReturn": 0.3218,
+      "return1y": 0.3337,
+      "ytdReturn": 0.3466,
       "weight": 0.0256
     },
     {
@@ -5444,8 +5444,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Environmental & Facilities Services",
-      "return1y": -0.3919,
-      "ytdReturn": -0.3811,
+      "return1y": -0.3914,
+      "ytdReturn": -0.3694,
       "weight": 0.0253
     },
     {
@@ -5457,8 +5457,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": 0.6375,
-      "ytdReturn": 0.6056,
+      "return1y": 0.6165,
+      "ytdReturn": 0.6103,
       "weight": 0.0251
     },
     {
@@ -5470,8 +5470,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": -0.0204,
-      "ytdReturn": -0.0334,
+      "return1y": -0.027,
+      "ytdReturn": -0.0295,
       "weight": 0.025
     },
     {
@@ -5483,8 +5483,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Internet Services & Infrastructure",
-      "return1y": 0.26,
-      "ytdReturn": 0.321,
+      "return1y": 0.3225,
+      "ytdReturn": 0.4004,
       "weight": 0.0245
     },
     {
@@ -5496,8 +5496,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Technology Hardware, Storage & Peripherals",
-      "return1y": -0.1823,
-      "ytdReturn": -0.1783,
+      "return1y": -0.1612,
+      "ytdReturn": -0.1583,
       "weight": 0.0245
     },
     {
@@ -5509,8 +5509,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.277,
-      "ytdReturn": 0.2679,
+      "return1y": 0.287,
+      "ytdReturn": 0.2903,
       "weight": 0.0242
     },
     {
@@ -5522,21 +5522,21 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Diversified Support Services",
-      "return1y": -0.2704,
-      "ytdReturn": -0.2656,
+      "return1y": -0.2527,
+      "ytdReturn": -0.2422,
       "weight": 0.0241
     },
     {
       "ticker": "J",
       "name": "Jacobs Solutions Inc.",
       "nameEn": "Jacobs Solutions Inc.",
-      "marketCap": 16940000000.000002,
+      "marketCap": 16920000000.000002,
       "price": 145.85,
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Construction & Engineering",
-      "return1y": 0.0771,
-      "ytdReturn": 0.0669,
+      "return1y": 0.075,
+      "ytdReturn": 0.0776,
       "weight": 0.0241
     },
     {
@@ -5548,8 +5548,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Hotel & Resort REITs",
-      "return1y": 0.2971,
-      "ytdReturn": 0.3221,
+      "return1y": 0.2899,
+      "ytdReturn": 0.3232,
       "weight": 0.0238
     },
     {
@@ -5561,8 +5561,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Agricultural Products & Services",
-      "return1y": -0.0394,
-      "ytdReturn": -0.0515,
+      "return1y": -0.0307,
+      "ytdReturn": -0.0606,
       "weight": 0.0238
     },
     {
@@ -5574,8 +5574,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Air Freight & Logistics",
-      "return1y": -0.1248,
-      "ytdReturn": -0.1101,
+      "return1y": -0.1324,
+      "ytdReturn": -0.1257,
       "weight": 0.0236
     },
     {
@@ -5587,8 +5587,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Life Sciences Tools & Services",
-      "return1y": 0.7309,
-      "ytdReturn": 0.6851,
+      "return1y": 0.7026,
+      "ytdReturn": 0.7076,
       "weight": 0.0236
     },
     {
@@ -5600,8 +5600,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Retail REITs",
-      "return1y": 0.2266,
-      "ytdReturn": 0.2223,
+      "return1y": 0.2327,
+      "ytdReturn": 0.2308,
       "weight": 0.0234
     },
     {
@@ -5613,8 +5613,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Metal, Glass & Plastic Containers",
-      "return1y": 0.1912,
-      "ytdReturn": 0.1618,
+      "return1y": 0.1915,
+      "ytdReturn": 0.1685,
       "weight": 0.0231
     },
     {
@@ -5626,8 +5626,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.1264,
-      "ytdReturn": -0.0822,
+      "return1y": -0.123,
+      "ytdReturn": -0.0643,
       "weight": 0.0231
     },
     {
@@ -5639,21 +5639,21 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Semiconductors",
-      "return1y": -0.4449,
-      "ytdReturn": -0.4598,
+      "return1y": -0.4746,
+      "ytdReturn": -0.455,
       "weight": 0.0229
     },
     {
       "ticker": "GIS",
       "name": "General Mills, Inc.",
       "nameEn": "General Mills, Inc.",
-      "marketCap": 16000000000.0,
+      "marketCap": 16010000000.000002,
       "price": 29.93,
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Packaged Foods & Meats",
-      "return1y": -0.3565,
-      "ytdReturn": -0.3263,
+      "return1y": -0.3686,
+      "ytdReturn": -0.3454,
       "weight": 0.0228
     },
     {
@@ -5665,8 +5665,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Fertilizers & Agricultural Chemicals",
-      "return1y": 0.3605,
-      "ytdReturn": 0.3362,
+      "return1y": 0.4071,
+      "ytdReturn": 0.3597,
       "weight": 0.0227
     },
     {
@@ -5678,8 +5678,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Distributors",
-      "return1y": -0.0775,
-      "ytdReturn": -0.0666,
+      "return1y": -0.0798,
+      "ytdReturn": -0.071,
       "weight": 0.0226
     },
     {
@@ -5691,8 +5691,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": 0.3025,
-      "ytdReturn": 0.3134,
+      "return1y": 0.2656,
+      "ytdReturn": 0.3076,
       "weight": 0.0226
     },
     {
@@ -5704,8 +5704,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Leisure Products",
-      "return1y": 0.4046,
-      "ytdReturn": 0.3879,
+      "return1y": 0.3778,
+      "ytdReturn": 0.3543,
       "weight": 0.0224
     },
     {
@@ -5717,8 +5717,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Single-Family Residential REITs",
-      "return1y": 0.003,
-      "ytdReturn": -0.0213,
+      "return1y": -0.0095,
+      "ytdReturn": -0.0231,
       "weight": 0.0223
     },
     {
@@ -5730,8 +5730,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Paper & Plastic Packaging Products & Materials",
-      "return1y": -0.2325,
-      "ytdReturn": -0.2708,
+      "return1y": -0.2581,
+      "ytdReturn": -0.2758,
       "weight": 0.022
     },
     {
@@ -5743,8 +5743,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Electronic Equipment & Instruments",
-      "return1y": 0.2842,
-      "ytdReturn": 0.3016,
+      "return1y": 0.3185,
+      "ytdReturn": 0.3242,
       "weight": 0.022
     },
     {
@@ -5756,8 +5756,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Building Products",
-      "return1y": 0.1255,
-      "ytdReturn": 0.1191,
+      "return1y": 0.128,
+      "ytdReturn": 0.127,
       "weight": 0.0218
     },
     {
@@ -5769,8 +5769,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Homebuilding",
-      "return1y": -0.388,
-      "ytdReturn": -0.3659,
+      "return1y": -0.4016,
+      "ytdReturn": -0.3857,
       "weight": 0.0217
     },
     {
@@ -5782,8 +5782,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Specialty Chemicals",
-      "return1y": 0.0791,
-      "ytdReturn": 0.0475,
+      "return1y": 0.0778,
+      "ytdReturn": 0.0586,
       "weight": 0.0216
     },
     {
@@ -5795,8 +5795,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Technology",
-      "return1y": 0.0616,
-      "ytdReturn": 0.0962,
+      "return1y": 0.0963,
+      "ytdReturn": 0.1207,
       "weight": 0.0214
     },
     {
@@ -5808,9 +5808,9 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Building Products",
-      "return1y": 0.2024,
-      "ytdReturn": 0.1959,
-      "weight": 0.0213
+      "return1y": 0.2056,
+      "ytdReturn": 0.2016,
+      "weight": 0.0212
     },
     {
       "ticker": "SWK",
@@ -5821,8 +5821,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": 0.3425,
-      "ytdReturn": 0.2772,
+      "return1y": 0.322,
+      "ytdReturn": 0.3008,
       "weight": 0.0211
     },
     {
@@ -5834,22 +5834,9 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Multi-line Insurance",
-      "return1y": 0.2397,
-      "ytdReturn": 0.2465,
+      "return1y": 0.2419,
+      "ytdReturn": 0.2617,
       "weight": 0.021
-    },
-    {
-      "ticker": "NWS",
-      "name": "News Corporation",
-      "nameEn": "News Corporation",
-      "marketCap": 14450000000.0,
-      "price": 29.19,
-      "sector": "Communication Services",
-      "sectorEn": "Communication Services",
-      "subsector": "Publishing",
-      "return1y": -0.0232,
-      "ytdReturn": -0.0225,
-      "weight": 0.0206
     },
     {
       "ticker": "EG",
@@ -5860,8 +5847,21 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Reinsurance",
-      "return1y": 0.1671,
-      "ytdReturn": 0.156,
+      "return1y": 0.1607,
+      "ytdReturn": 0.1648,
+      "weight": 0.0205
+    },
+    {
+      "ticker": "NWS",
+      "name": "News Corporation",
+      "nameEn": "News Corporation",
+      "marketCap": 14430000000.0,
+      "price": 29.19,
+      "sector": "Communication Services",
+      "sectorEn": "Communication Services",
+      "subsector": "Publishing",
+      "return1y": -0.0234,
+      "ytdReturn": -0.0195,
       "weight": 0.0205
     },
     {
@@ -5873,8 +5873,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Health Care REITs",
-      "return1y": 0.2458,
-      "ytdReturn": 0.2296,
+      "return1y": 0.2637,
+      "ytdReturn": 0.2512,
       "weight": 0.0203
     },
     {
@@ -5886,8 +5886,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Multi-Family Residential REITs",
-      "return1y": -0.122,
-      "ytdReturn": -0.1529,
+      "return1y": -0.144,
+      "ytdReturn": -0.1591,
       "weight": 0.0198
     },
     {
@@ -5899,8 +5899,8 @@
       "sector": "Communication Services",
       "sectorEn": "Communication Services",
       "subsector": "Publishing",
-      "return1y": -0.0111,
-      "ytdReturn": -0.0153,
+      "return1y": -0.0175,
+      "ytdReturn": -0.0145,
       "weight": 0.0197
     },
     {
@@ -5912,8 +5912,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Timber REITs",
-      "return1y": -0.1853,
-      "ytdReturn": -0.1962,
+      "return1y": -0.1995,
+      "ytdReturn": -0.2025,
       "weight": 0.0195
     },
     {
@@ -5925,8 +5925,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Heavy Electrical Equipment",
-      "return1y": 0.6379,
-      "ytdReturn": 0.6128,
+      "return1y": 0.6612,
+      "ytdReturn": 0.6488,
       "weight": 0.0195
     },
     {
@@ -5938,7 +5938,7 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.6379,
+      "return1y": -0.6367,
       "ytdReturn": -0.6147,
       "weight": 0.0193
     },
@@ -5951,8 +5951,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Retail REITs",
-      "return1y": 0.0651,
-      "ytdReturn": 0.0743,
+      "return1y": 0.0522,
+      "ytdReturn": 0.07,
       "weight": 0.0193
     },
     {
@@ -5964,8 +5964,8 @@
       "sector": "Energy",
       "sectorEn": "Energy",
       "subsector": "Oil & Gas Exploration & Production",
-      "return1y": 0.6227,
-      "ytdReturn": 0.5434,
+      "return1y": 0.6501,
+      "ytdReturn": 0.5883,
       "weight": 0.0192
     },
     {
@@ -5977,8 +5977,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Packaged Foods & Meats",
-      "return1y": 0.2544,
-      "ytdReturn": 0.2812,
+      "return1y": 0.2659,
+      "ytdReturn": 0.2989,
       "weight": 0.0191
     },
     {
@@ -5990,8 +5990,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": 0.3449,
-      "ytdReturn": 0.3077,
+      "return1y": 0.3567,
+      "ytdReturn": 0.3205,
       "weight": 0.019
     },
     {
@@ -6003,8 +6003,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": -0.1291,
-      "ytdReturn": -0.105,
+      "return1y": -0.1345,
+      "ytdReturn": -0.0964,
       "weight": 0.019
     },
     {
@@ -6016,8 +6016,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Insurance Brokers",
-      "return1y": -0.109,
-      "ytdReturn": -0.0898,
+      "return1y": -0.1087,
+      "ytdReturn": -0.082,
       "weight": 0.019
     },
     {
@@ -6029,8 +6029,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Household Products",
-      "return1y": 0.1062,
-      "ytdReturn": 0.0783,
+      "return1y": 0.1133,
+      "ytdReturn": 0.0825,
       "weight": 0.0188
     },
     {
@@ -6042,8 +6042,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Paper & Plastic Packaging Products & Materials",
-      "return1y": -0.0476,
-      "ytdReturn": -0.0544,
+      "return1y": -0.0417,
+      "ytdReturn": -0.0491,
       "weight": 0.0186
     },
     {
@@ -6055,7 +6055,7 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Application Software",
-      "return1y": -0.3028,
+      "return1y": -0.3119,
       "ytdReturn": -0.2801,
       "weight": 0.0184
     },
@@ -6068,8 +6068,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Homebuilding",
-      "return1y": -0.3222,
-      "ytdReturn": -0.3109,
+      "return1y": -0.3434,
+      "ytdReturn": -0.3327,
       "weight": 0.0183
     },
     {
@@ -6081,8 +6081,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Packaged Foods & Meats",
-      "return1y": -0.3147,
-      "ytdReturn": -0.3014,
+      "return1y": -0.3154,
+      "ytdReturn": -0.2988,
       "weight": 0.0181
     },
     {
@@ -6094,8 +6094,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Multi-Family Residential REITs",
-      "return1y": 0.0435,
-      "ytdReturn": 0.0139,
+      "return1y": 0.0266,
+      "ytdReturn": 0.0104,
       "weight": 0.0179
     },
     {
@@ -6107,8 +6107,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Distillers & Vintners",
-      "return1y": -0.0477,
-      "ytdReturn": 0.0383,
+      "return1y": -0.0263,
+      "ytdReturn": 0.0467,
       "weight": 0.0179
     },
     {
@@ -6120,22 +6120,9 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": -0.6369,
-      "ytdReturn": -0.6346,
+      "return1y": -0.6384,
+      "ytdReturn": -0.6314,
       "weight": 0.0177
-    },
-    {
-      "ticker": "CSGP",
-      "name": "CoStar Group, Inc.",
-      "nameEn": "CoStar Group, Inc.",
-      "marketCap": 12260000000.0,
-      "price": 30.46,
-      "sector": "Real Estate",
-      "sectorEn": "Real Estate",
-      "subsector": "Real Estate Services",
-      "return1y": -0.5337,
-      "ytdReturn": -0.5369,
-      "weight": 0.0175
     },
     {
       "ticker": "IVZ",
@@ -6146,8 +6133,21 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Asset Management & Custody Banks",
-      "return1y": 0.0196,
-      "ytdReturn": 0.0219,
+      "return1y": 0.0176,
+      "ytdReturn": 0.0327,
+      "weight": 0.0174
+    },
+    {
+      "ticker": "CSGP",
+      "name": "CoStar Group, Inc.",
+      "nameEn": "CoStar Group, Inc.",
+      "marketCap": 12260000000.0,
+      "price": 30.46,
+      "sector": "Real Estate",
+      "sectorEn": "Real Estate",
+      "subsector": "Real Estate Services",
+      "return1y": -0.5426,
+      "ytdReturn": -0.5363,
       "weight": 0.0174
     },
     {
@@ -6159,8 +6159,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Aerospace & Defense",
-      "return1y": -0.1172,
-      "ytdReturn": -0.1503,
+      "return1y": -0.1273,
+      "ytdReturn": -0.1179,
       "weight": 0.0173
     },
     {
@@ -6172,8 +6172,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Restaurants",
-      "return1y": -0.1624,
-      "ytdReturn": -0.1501,
+      "return1y": -0.1393,
+      "ytdReturn": -0.134,
       "weight": 0.0172
     },
     {
@@ -6185,8 +6185,8 @@
       "sector": "Utilities",
       "sectorEn": "Utilities",
       "subsector": "Multi-Utilities",
-      "return1y": 0.1313,
-      "ytdReturn": 0.1205,
+      "return1y": 0.1243,
+      "ytdReturn": 0.1186,
       "weight": 0.017
     },
     {
@@ -6198,8 +6198,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Building Products",
-      "return1y": -0.3084,
-      "ytdReturn": -0.3111,
+      "return1y": -0.3021,
+      "ytdReturn": -0.3068,
       "weight": 0.0168
     },
     {
@@ -6211,8 +6211,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "Internet Services & Infrastructure",
-      "return1y": -0.2232,
-      "ytdReturn": -0.1661,
+      "return1y": -0.1914,
+      "ytdReturn": -0.1398,
       "weight": 0.0165
     },
     {
@@ -6224,8 +6224,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Office REITs",
-      "return1y": -0.0856,
-      "ytdReturn": -0.0736,
+      "return1y": -0.0965,
+      "ytdReturn": -0.0748,
       "weight": 0.0159
     },
     {
@@ -6237,8 +6237,8 @@
       "sector": "Information Technology",
       "sectorEn": "Information Technology",
       "subsector": "IT Consulting & Other Services",
-      "return1y": -0.3252,
-      "ytdReturn": -0.2861,
+      "return1y": -0.3037,
+      "ytdReturn": -0.2642,
       "weight": 0.0157
     },
     {
@@ -6250,8 +6250,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Supplies",
-      "return1y": -0.3004,
-      "ytdReturn": -0.2863,
+      "return1y": -0.3078,
+      "ytdReturn": -0.2846,
       "weight": 0.0155
     },
     {
@@ -6263,8 +6263,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Facilities",
-      "return1y": -0.1976,
-      "ytdReturn": -0.17,
+      "return1y": -0.1734,
+      "ytdReturn": -0.148,
       "weight": 0.0154
     },
     {
@@ -6276,8 +6276,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Financial Exchanges & Data",
-      "return1y": 0.0235,
-      "ytdReturn": 0.0365,
+      "return1y": 0.0431,
+      "ytdReturn": 0.0653,
       "weight": 0.0152
     },
     {
@@ -6289,8 +6289,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Transaction & Payment Processing Services",
-      "return1y": -0.1898,
-      "ytdReturn": -0.1618,
+      "return1y": -0.1777,
+      "ytdReturn": -0.1456,
       "weight": 0.0151
     },
     {
@@ -6302,8 +6302,8 @@
       "sector": "Financials",
       "sectorEn": "Financials",
       "subsector": "Life & Health Insurance",
-      "return1y": -0.0026,
-      "ytdReturn": 0.0062,
+      "return1y": -0.029,
+      "ytdReturn": -0.0001,
       "weight": 0.0149
     },
     {
@@ -6315,8 +6315,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Industrial Machinery & Supplies & Components",
-      "return1y": -0.3705,
-      "ytdReturn": -0.38,
+      "return1y": -0.3855,
+      "ytdReturn": -0.3867,
       "weight": 0.0147
     },
     {
@@ -6328,8 +6328,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Supplies",
-      "return1y": -0.0989,
-      "ytdReturn": -0.0893,
+      "return1y": -0.0929,
+      "ytdReturn": -0.074,
       "weight": 0.0145
     },
     {
@@ -6341,8 +6341,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Footwear",
-      "return1y": -0.2518,
-      "ytdReturn": -0.3031,
+      "return1y": -0.2572,
+      "ytdReturn": -0.2911,
       "weight": 0.0144
     },
     {
@@ -6354,8 +6354,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Services",
-      "return1y": 0.4138,
-      "ytdReturn": 0.4223,
+      "return1y": 0.3848,
+      "ytdReturn": 0.409,
       "weight": 0.0144
     },
     {
@@ -6367,8 +6367,8 @@
       "sector": "Consumer Staples",
       "sectorEn": "Consumer Staples",
       "subsector": "Packaged Foods & Meats",
-      "return1y": -0.2193,
-      "ytdReturn": -0.2099,
+      "return1y": -0.2409,
+      "ytdReturn": -0.2172,
       "weight": 0.0143
     },
     {
@@ -6380,8 +6380,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Multi-Family Residential REITs",
-      "return1y": -0.0908,
-      "ytdReturn": -0.1146,
+      "return1y": -0.1072,
+      "ytdReturn": -0.1205,
       "weight": 0.014
     },
     {
@@ -6393,8 +6393,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Apparel, Accessories & Luxury Goods",
-      "return1y": -0.559,
-      "ytdReturn": -0.5618,
+      "return1y": -0.5731,
+      "ytdReturn": -0.5699,
       "weight": 0.0139
     },
     {
@@ -6406,8 +6406,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Specialty Chemicals",
-      "return1y": -0.4368,
-      "ytdReturn": -0.4292,
+      "return1y": -0.4409,
+      "ytdReturn": -0.4353,
       "weight": 0.0136
     },
     {
@@ -6419,8 +6419,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Equipment",
-      "return1y": -0.5054,
-      "ytdReturn": -0.4937,
+      "return1y": -0.5275,
+      "ytdReturn": -0.5131,
       "weight": 0.0136
     },
     {
@@ -6432,8 +6432,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Retail REITs",
-      "return1y": 0.0745,
-      "ytdReturn": 0.0999,
+      "return1y": 0.0706,
+      "ytdReturn": 0.0992,
       "weight": 0.0134
     },
     {
@@ -6445,8 +6445,8 @@
       "sector": "Health Care",
       "sectorEn": "Health Care",
       "subsector": "Health Care Distributors",
-      "return1y": 0.0892,
-      "ytdReturn": 0.0967,
+      "return1y": 0.0981,
+      "ytdReturn": 0.109,
       "weight": 0.0134
     },
     {
@@ -6458,8 +6458,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Hotels, Resorts & Cruise Lines",
-      "return1y": -0.2083,
-      "ytdReturn": -0.1993,
+      "return1y": -0.1961,
+      "ytdReturn": -0.1435,
       "weight": 0.0128
     },
     {
@@ -6471,8 +6471,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Casinos & Gaming",
-      "return1y": -0.0858,
-      "ytdReturn": -0.0655,
+      "return1y": -0.1063,
+      "ytdReturn": -0.0803,
       "weight": 0.0121
     },
     {
@@ -6484,8 +6484,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Casinos & Gaming",
-      "return1y": -0.3579,
-      "ytdReturn": -0.3298,
+      "return1y": -0.3509,
+      "ytdReturn": -0.3329,
       "weight": 0.0118
     },
     {
@@ -6497,8 +6497,8 @@
       "sector": "Industrials",
       "sectorEn": "Industrials",
       "subsector": "Building Products",
-      "return1y": -0.1101,
-      "ytdReturn": -0.1142,
+      "return1y": -0.1064,
+      "ytdReturn": -0.1092,
       "weight": 0.0116
     },
     {
@@ -6510,8 +6510,8 @@
       "sector": "Consumer Discretionary",
       "sectorEn": "Consumer Discretionary",
       "subsector": "Automotive Parts & Equipment",
-      "return1y": -0.5376,
-      "ytdReturn": -0.5385,
+      "return1y": -0.5304,
+      "ytdReturn": -0.5379,
       "weight": 0.0104
     },
     {
@@ -6523,8 +6523,8 @@
       "sector": "Materials",
       "sectorEn": "Materials",
       "subsector": "Fertilizers & Agricultural Chemicals",
-      "return1y": -0.1336,
-      "ytdReturn": -0.1759,
+      "return1y": -0.1197,
+      "ytdReturn": -0.1443,
       "weight": 0.0097
     },
     {
@@ -6536,8 +6536,8 @@
       "sector": "Real Estate",
       "sectorEn": "Real Estate",
       "subsector": "Office REITs",
-      "return1y": -0.1971,
-      "ytdReturn": -0.214,
+      "return1y": -0.2098,
+      "ytdReturn": -0.2154,
       "weight": 0.0095
     }
   ],
@@ -6550,6 +6550,6 @@
     "legacyBase": "legacy LiXinRen CSV base (2025-04-09), used only to backfill missing values",
     "specialCases": "Delisted / M&A tickers converted with cash consideration, exchange ratio or successor price."
   },
-  "latest_date": "2026-12-19",
-  "as_of": "2026-12-19"
+  "latest_date": "2026-12-21",
+  "as_of": "2026-12-21"
 }
