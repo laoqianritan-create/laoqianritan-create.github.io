@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "overview": {
     "symbol": "QQQ",
     "name": "Invesco QQQ Trust Series I",
-    "count": 104,
-    "top10Weight": 45.09,
+    "count": 106,
+    "top10Weight": 44.33,
     "top25Weight": 0,
     "otherWeight": 100,
     "aum": 476026800000.0,
-    "peRatio": 24.45,
+    "peRatio": 25.14,
     "holdingsDate": "Dec 21, 2026",
     "quote": {}
   },
@@ -39,16 +39,15 @@
       "name": "Apple Inc.",
       "industry": "US0378331005",
       "subsector": "Technology",
-      "price": 341.54,
+      "price": 342.43,
       "marketCap": null,
       "dividendYield": 0.33,
-      "return1y": 26.01,
-      "ytdReturn": 26.64,
+      "return1y": 25.17,
+      "ytdReturn": 26.46,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          271.41,
           272.86,
           272.45,
           272.81,
@@ -297,7 +296,8 @@
           326.57,
           328.73,
           337.76,
-          342.01
+          342.01,
+          341.54
         ]
       },
       "qqqWeight": null,
@@ -309,16 +309,15 @@
       "name": "Airbnb, Inc.",
       "industry": "US0090661010",
       "subsector": "Consumer Discretionary",
-      "price": 184.61,
+      "price": 183.6,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 35.67,
-      "ytdReturn": 39.22,
+      "return1y": 34.97,
+      "ytdReturn": 38.79,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          136.49,
           136.78,
           136.82,
           136.62,
@@ -567,7 +566,8 @@
           182.21,
           182.45,
           184.37,
-          185.18
+          185.18,
+          184.61
         ]
       },
       "qqqWeight": null,
@@ -579,16 +579,15 @@
       "name": "Adobe Inc.",
       "industry": "US00724F1012",
       "subsector": "Technology",
-      "price": 205.89,
+      "price": 205.06,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -42.51,
-      "ytdReturn": -39.21,
+      "return1y": -41.67,
+      "ytdReturn": -38.23,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          352.42,
           352.98,
           353.8,
           353.16,
@@ -837,7 +836,8 @@
           201.28,
           202.45,
           205.09,
-          202.61
+          202.61,
+          205.89
         ]
       },
       "qqqWeight": null,
@@ -849,16 +849,15 @@
       "name": "Analog Devices, Inc.",
       "industry": "US0326541051",
       "subsector": "Technology",
-      "price": 356.59,
+      "price": 362.62,
       "marketCap": null,
       "dividendYield": 1.21,
-      "return1y": 34.67,
-      "ytdReturn": 36.15,
+      "return1y": 30.03,
+      "ytdReturn": 31.85,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          273.42,
           274.24,
           273.52,
           272.33,
@@ -1107,7 +1106,8 @@
           339.24,
           362.86,
           367.15,
-          368.22
+          368.22,
+          356.59
         ]
       },
       "qqqWeight": null,
@@ -1119,16 +1119,15 @@
       "name": "Automatic Data Processing, Inc.",
       "industry": "US0530151036",
       "subsector": "Industrials",
-      "price": 312.36,
+      "price": 312.5,
       "marketCap": null,
       "dividendYield": 2.48,
-      "return1y": 23.17,
-      "ytdReturn": 25.18,
+      "return1y": 24.48,
+      "ytdReturn": 27.05,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          249.87,
           250.93,
           251.65,
           252.39,
@@ -1377,7 +1376,8 @@
           304.89,
           306.51,
           311.02,
-          307.76
+          307.76,
+          312.36
         ]
       },
       "qqqWeight": null,
@@ -1389,16 +1389,15 @@
       "name": "Autodesk, Inc.",
       "industry": "US0527691069",
       "subsector": "Technology",
-      "price": 220.12,
+      "price": 215.8,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -27.42,
-      "ytdReturn": -24.68,
+      "return1y": -26.19,
+      "ytdReturn": -23.23,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          297.58,
           298.21,
           300.71,
           301.23,
@@ -1647,7 +1646,8 @@
           216.81,
           218.53,
           222.76,
-          215.97
+          215.97,
+          220.12
         ]
       },
       "qqqWeight": null,
@@ -1659,16 +1659,15 @@
       "name": "American Electric Power Company",
       "industry": "US0255371017",
       "subsector": "Utilities",
-      "price": 124.81,
+      "price": 125.46,
       "marketCap": null,
       "dividendYield": 3.14,
-      "return1y": 11.04,
-      "ytdReturn": 10.41,
+      "return1y": 11.57,
+      "ytdReturn": 11.09,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          111.72,
           111.87,
           112.22,
           112.32,
@@ -1917,7 +1916,8 @@
           121.53,
           123.54,
           124.0,
-          124.05
+          124.05,
+          124.81
         ]
       },
       "qqqWeight": null,
@@ -1929,16 +1929,15 @@
       "name": "Astera Labs, Inc.",
       "industry": "US04626A1034",
       "subsector": "Technology",
-      "price": 208.36,
+      "price": 211.97,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 32.97,
-      "ytdReturn": 25.02,
+      "return1y": 22.59,
+      "ytdReturn": 16.04,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          168.83,
           169.97,
           167.26,
           170.1,
@@ -2187,7 +2186,8 @@
           207.41,
           237.81,
           240.62,
-          224.49
+          224.49,
+          208.36
         ]
       },
       "qqqWeight": null,
@@ -2199,16 +2199,15 @@
       "name": "Applied Materials, Inc.",
       "industry": "US0382221051",
       "subsector": "Technology",
-      "price": 299.94,
+      "price": 302.12,
       "marketCap": null,
       "dividendYield": 0.65,
-      "return1y": 22.72,
-      "ytdReturn": 18.78,
+      "return1y": 15.6,
+      "ytdReturn": 12.13,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          258.92,
           259.46,
           260.58,
           261.72,
@@ -2457,7 +2456,8 @@
           304.9,
           326.57,
           328.26,
-          317.75
+          317.75,
+          299.95
         ]
       },
       "qqqWeight": null,
@@ -2469,16 +2469,15 @@
       "name": "Advanced Micro Devices, Inc.",
       "industry": "US0079031078",
       "subsector": "Technology",
-      "price": 475.64,
+      "price": 487.62,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 134.97,
-      "ytdReturn": 125.95,
+      "return1y": 121.19,
+      "ytdReturn": 112.84,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          214.9,
           215.04,
           214.99,
           215.61,
@@ -2727,7 +2726,8 @@
           454.45,
           507.18,
           512.84,
-          504.94
+          504.94,
+          475.64
         ]
       },
       "qqqWeight": null,
@@ -2739,16 +2739,15 @@
       "name": "Amgen Inc.",
       "industry": "US0311621009",
       "subsector": "Health Care",
-      "price": 466.96,
+      "price": 473.88,
       "marketCap": null,
       "dividendYield": 2.24,
-      "return1y": 45.56,
-      "ytdReturn": 47.27,
+      "return1y": 43.51,
+      "ytdReturn": 46.28,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          322.98,
           325.38,
           324.38,
           321.17,
@@ -2997,7 +2996,8 @@
           466.91,
           471.95,
           475.54,
-          470.13
+          470.13,
+          466.96
         ]
       },
       "qqqWeight": null,
@@ -3009,16 +3009,15 @@
       "name": "Amazon.com, Inc.",
       "industry": "US0231351067",
       "subsector": "Consumer Discretionary",
-      "price": 272.83,
+      "price": 273.24,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 16.15,
-      "ytdReturn": 19.04,
+      "return1y": 17.41,
+      "ytdReturn": 20.45,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          232.14,
           232.38,
           232.52,
           232.07,
@@ -3267,7 +3266,8 @@
           250.29,
           259.43,
           264.38,
-          269.62
+          269.62,
+          272.83
         ]
       },
       "qqqWeight": null,
@@ -3279,14 +3279,14 @@
       "name": "Anthropic, PBC",
       "industry": "",
       "subsector": "Technology",
-      "price": 137.85,
+      "price": 152.91,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 52.82,
-      "ytdReturn": 52.82,
+      "return1y": 41.86,
+      "ytdReturn": 41.86,
       "history": {
         "start": "2026-11-19",
-        "end": "2026-12-21",
+        "end": "2026-12-22",
         "values": [
           97.17,
           88.91,
@@ -3309,7 +3309,8 @@
           131.4,
           137.5,
           155.07,
-          148.5
+          148.5,
+          137.85
         ]
       },
       "qqqWeight": null,
@@ -3321,16 +3322,15 @@
       "name": "Applovin Corporation",
       "industry": "US03831W1080",
       "subsector": "Technology",
-      "price": 497.6,
+      "price": 496.49,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -31.89,
-      "ytdReturn": -19.76,
+      "return1y": -31.6,
+      "ytdReturn": -19.52,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          728.45,
           727.5,
           714.23,
           698.82,
@@ -3579,7 +3579,8 @@
           448.21,
           450.08,
           491.71,
-          496.16
+          496.16,
+          497.6
         ]
       },
       "qqqWeight": null,
@@ -3591,16 +3592,15 @@
       "name": "Arm Holdings plc",
       "industry": "US0420682058",
       "subsector": "Technology",
-      "price": 187.13,
+      "price": 187.6,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 76.04,
-      "ytdReturn": 71.88,
+      "return1y": 67.75,
+      "ytdReturn": 63.1,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          112.02,
           111.55,
           110.27,
           110.51,
@@ -3849,7 +3849,8 @@
           170.79,
           192.6,
           195.25,
-          197.2
+          197.2,
+          187.13
         ]
       },
       "qqqWeight": null,
@@ -3861,16 +3862,15 @@
       "name": "ASML Holding N.V. - New York Re",
       "industry": "USN070592100",
       "subsector": "Technology",
-      "price": 1350.0,
+      "price": 1365.01,
       "marketCap": null,
       "dividendYield": 0.66,
-      "return1y": 33.47,
-      "ytdReturn": 21.78,
+      "return1y": 27.48,
+      "ytdReturn": 16.71,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          1055.37,
           1059.03,
           1066.21,
           1059.51,
@@ -3894,7 +3894,7 @@
           1404.74,
           1445.73,
           1414.25,
-          1446.29,
+          1446.3,
           1414.33,
           1432.61,
           1387.38,
@@ -4119,7 +4119,8 @@
           1329.46,
           1396.2,
           1434.43,
-          1408.56
+          1408.56,
+          1350.0
         ]
       },
       "qqqWeight": null,
@@ -4131,16 +4132,15 @@
       "name": "Broadcom Inc.",
       "industry": "US11135F1012",
       "subsector": "Technology",
-      "price": 388.94,
+      "price": 399.65,
       "marketCap": null,
       "dividendYield": 0.74,
-      "return1y": 15.29,
-      "ytdReturn": 15.85,
+      "return1y": 11.87,
+      "ytdReturn": 12.71,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          346.77,
           347.66,
           349.56,
           346.84,
@@ -4389,7 +4389,8 @@
           360.02,
           388.33,
           390.33,
-          399.79
+          399.79,
+          388.94
         ]
       },
       "qqqWeight": null,
@@ -4401,16 +4402,15 @@
       "name": "Axon Enterprise, Inc.",
       "industry": "US05464C1018",
       "subsector": "Industrials",
-      "price": 431.99,
+      "price": 423.93,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -24.58,
-      "ytdReturn": -20.89,
+      "return1y": -26.92,
+      "ytdReturn": -23.33,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          591.02,
           591.15,
           583.84,
           580.55,
@@ -4659,7 +4659,8 @@
           391.28,
           414.61,
           440.81,
-          445.76
+          445.76,
+          431.99
         ]
       },
       "qqqWeight": null,
@@ -4671,16 +4672,15 @@
       "name": "Booking Holdings Inc. Common St",
       "industry": "US09857L1089",
       "subsector": "Consumer Discretionary",
-      "price": 152.83,
+      "price": 151.22,
       "marketCap": null,
       "dividendYield": 1.13,
-      "return1y": -29.79,
-      "ytdReturn": -28.25,
+      "return1y": -29.15,
+      "ytdReturn": -27.5,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          215.41,
           215.7,
           215.45,
           215.49,
@@ -4696,7 +4696,7 @@
           210.48,
           205.42,
           205.66,
-          202.6,
+          202.61,
           199.08,
           204.49,
           203.99,
@@ -4819,7 +4819,7 @@
           174.89,
           173.95,
           181.85,
-          183.66,
+          183.65,
           180.74,
           178.52,
           178.47,
@@ -4929,7 +4929,8 @@
           146.09,
           148.21,
           153.22,
-          151.25
+          151.25,
+          152.83
         ]
       },
       "qqqWeight": null,
@@ -4941,16 +4942,15 @@
       "name": "Baker Hughes Company",
       "industry": "US05722G1004",
       "subsector": "Energy",
-      "price": 47.75,
+      "price": 48.28,
       "marketCap": null,
       "dividendYield": 2.01,
-      "return1y": 8.06,
-      "ytdReturn": 3.59,
+      "return1y": 7.06,
+      "ytdReturn": 2.88,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          44.49,
           44.6,
           44.55,
           44.68,
@@ -5199,7 +5199,8 @@
           44.39,
           45.74,
           47.2,
-          48.08
+          48.08,
+          47.75
         ]
       },
       "qqqWeight": null,
@@ -5211,16 +5212,15 @@
       "name": "Coca-Cola Europacific Partners ",
       "industry": "GB00BDCPN049",
       "subsector": "Consumer Staples",
-      "price": 115.1,
+      "price": 115.82,
       "marketCap": null,
       "dividendYield": 2.19,
-      "return1y": 27.41,
-      "ytdReturn": 32.27,
+      "return1y": 28.86,
+      "ytdReturn": 33.71,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          89.36,
           89.32,
           89.48,
           89.52,
@@ -5469,7 +5469,8 @@
           117.29,
           116.86,
           116.08,
-          113.86
+          113.86,
+          115.1
         ]
       },
       "qqqWeight": null,
@@ -5481,16 +5482,15 @@
       "name": "Cadence Design Systems, Inc.",
       "industry": "US1273871087",
       "subsector": "Technology",
-      "price": 277.71,
+      "price": 278.68,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 1.73,
-      "ytdReturn": 3.87,
+      "return1y": -12.6,
+      "ytdReturn": -10.53,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          316.93,
           317.76,
           318.89,
           317.71,
@@ -5739,7 +5739,8 @@
           307.23,
           322.16,
           324.33,
-          322.41
+          322.41,
+          277.71
         ]
       },
       "qqqWeight": null,
@@ -5751,16 +5752,15 @@
       "name": "Constellation Energy Corporatio",
       "industry": "US21037T1097",
       "subsector": "Utilities",
-      "price": 279.81,
+      "price": 281.66,
       "marketCap": null,
       "dividendYield": 0.64,
-      "return1y": -21.84,
-      "ytdReturn": -22.89,
+      "return1y": -22.66,
+      "ytdReturn": -23.15,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          359.19,
           361.79,
           358.32,
           356.2,
@@ -5775,7 +5775,7 @@
           333.87,
           331.55,
           328.42,
-          339.18,
+          339.17,
           305.88,
           293.65,
           292.62,
@@ -6009,7 +6009,8 @@
           252.0,
           268.03,
           273.67,
-          280.73
+          280.73,
+          279.81
         ]
       },
       "qqqWeight": null,
@@ -6021,16 +6022,15 @@
       "name": "Comcast Corporation",
       "industry": "US20030N1019",
       "subsector": "Telecommunications",
-      "price": 26.93,
+      "price": 27.1,
       "marketCap": null,
       "dividendYield": 5.17,
-      "return1y": 0.36,
-      "ytdReturn": -0.18,
+      "return1y": 1.66,
+      "ytdReturn": 2.48,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          26.14,
           26.49,
           26.38,
           26.57,
@@ -6279,7 +6279,8 @@
           25.59,
           25.54,
           26.62,
-          26.23
+          26.23,
+          26.93
         ]
       },
       "qqqWeight": null,
@@ -6291,18 +6292,17 @@
       "name": "Costco Wholesale Corporation",
       "industry": "US22160K1051",
       "subsector": "Consumer Discretionary",
-      "price": 1047.7,
+      "price": 1046.57,
       "marketCap": null,
       "dividendYield": 0.58,
-      "return1y": 24.68,
-      "ytdReturn": 24.72,
+      "return1y": 24.27,
+      "ytdReturn": 26.8,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          826.56,
           843.06,
-          844.51,
+          844.5,
           839.18,
           837.06,
           833.86,
@@ -6474,7 +6474,7 @@
           916.74,
           912.93,
           901.78,
-          898.8,
+          898.79,
           889.4,
           884.0,
           876.64,
@@ -6549,7 +6549,8 @@
           1013.51,
           1019.7,
           1041.02,
-          1030.56
+          1030.56,
+          1047.7
         ]
       },
       "qqqWeight": null,
@@ -6561,16 +6562,15 @@
       "name": "Copart, Inc.",
       "industry": "US2172041061",
       "subsector": "Consumer Discretionary",
-      "price": 33.58,
+      "price": 33.83,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -14.61,
-      "ytdReturn": -11.49,
+      "return1y": -14.12,
+      "ytdReturn": -11.09,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          39.15,
           39.1,
           39.3,
           39.49,
@@ -6819,7 +6819,8 @@
           32.84,
           32.57,
           32.31,
-          33.43
+          33.43,
+          33.58
         ]
       },
       "qqqWeight": null,
@@ -6831,16 +6832,15 @@
       "name": "CrowdStrike Holdings, Inc.",
       "industry": "US22788C1053",
       "subsector": "Technology",
-      "price": 253.46,
+      "price": 257.07,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 113.95,
-      "ytdReturn": 125.87,
+      "return1y": 112.5,
+      "ytdReturn": 123.52,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          119.71,
           119.28,
           120.3,
           118.98,
@@ -7089,7 +7089,8 @@
           235.13,
           241.1,
           255.14,
-          256.12
+          256.12,
+          253.46
         ]
       },
       "qqqWeight": null,
@@ -7101,16 +7102,15 @@
       "name": "Cisco Systems, Inc.",
       "industry": "US17275R1023",
       "subsector": "Telecommunications",
-      "price": 130.62,
+      "price": 131.09,
       "marketCap": null,
       "dividendYield": 1.34,
-      "return1y": 71.67,
-      "ytdReturn": 75.2,
+      "return1y": 70.52,
+      "ytdReturn": 74.03,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          76.6,
           76.6,
           76.74,
           76.38,
@@ -7171,7 +7171,7 @@
           77.5,
           76.65,
           77.8,
-          79.81,
+          79.82,
           80.77,
           81.1,
           78.89,
@@ -7359,7 +7359,8 @@
           120.15,
           125.22,
           130.97,
-          131.5
+          131.5,
+          130.62
         ]
       },
       "qqqWeight": null,
@@ -7371,16 +7372,15 @@
       "name": "CSX Corporation",
       "industry": "US1264081035",
       "subsector": "Industrials",
-      "price": 48.46,
+      "price": 49.09,
       "marketCap": null,
       "dividendYield": 1.19,
-      "return1y": 33.02,
-      "ytdReturn": 34.19,
+      "return1y": 33.32,
+      "ytdReturn": 35.2,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          36.16,
           36.35,
           36.19,
           36.29,
@@ -7629,7 +7629,8 @@
           46.82,
           47.2,
           48.13,
-          48.1
+          48.1,
+          48.46
         ]
       },
       "qqqWeight": null,
@@ -7641,16 +7642,15 @@
       "name": "Cintas Corporation",
       "industry": "US1729081059",
       "subsector": "Industrials",
-      "price": 224.3,
+      "price": 225.12,
       "marketCap": null,
       "dividendYield": 0.92,
-      "return1y": 18.16,
-      "ytdReturn": 21.85,
+      "return1y": 18.49,
+      "ytdReturn": 22.53,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          188.78,
           189.3,
           189.26,
           189.16,
@@ -7899,7 +7899,8 @@
           217.59,
           225.39,
           224.49,
-          223.06
+          223.06,
+          224.3
         ]
       },
       "qqqWeight": null,
@@ -7911,16 +7912,15 @@
       "name": "DoorDash, Inc.",
       "industry": "US25809K1051",
       "subsector": "Technology",
-      "price": 174.89,
+      "price": 174.54,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -24.56,
-      "ytdReturn": -20.12,
+      "return1y": -24.64,
+      "ytdReturn": -20.43,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          232.7,
           232.06,
           233.95,
           231.01,
@@ -8169,7 +8169,8 @@
           166.06,
           169.94,
           171.67,
-          175.56
+          175.56,
+          174.89
         ]
       },
       "qqqWeight": null,
@@ -8181,16 +8182,15 @@
       "name": "Datadog, Inc.",
       "industry": "US23804L1035",
       "subsector": "Technology",
-      "price": 196.45,
+      "price": 195.2,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 44.54,
-      "ytdReturn": 52.61,
+      "return1y": 42.31,
+      "ytdReturn": 46.86,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          141.23,
           138.04,
           138.31,
           137.94,
@@ -8439,7 +8439,8 @@
           186.3,
           201.23,
           203.12,
-          204.14
+          204.14,
+          196.45
         ]
       },
       "qqqWeight": null,
@@ -8451,16 +8452,15 @@
       "name": "Exelon Corporation",
       "industry": "US30161N1019",
       "subsector": "Utilities",
-      "price": 43.62,
+      "price": 43.69,
       "marketCap": null,
       "dividendYield": 3.88,
-      "return1y": 3.52,
-      "ytdReturn": 2.44,
+      "return1y": 3.95,
+      "ytdReturn": 3.01,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          41.9,
           41.96,
           42.0,
           42.07,
@@ -8709,7 +8709,8 @@
           42.79,
           43.28,
           43.43,
-          43.38
+          43.38,
+          43.62
         ]
       },
       "qqqWeight": null,
@@ -8721,16 +8722,15 @@
       "name": "Diamondback Energy, Inc.",
       "industry": "US25278X1090",
       "subsector": "Energy",
-      "price": 173.05,
+      "price": 172.18,
       "marketCap": null,
       "dividendYield": 2.76,
-      "return1y": 18.25,
-      "ytdReturn": 15.0,
+      "return1y": 20.59,
+      "ytdReturn": 16.29,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          144.72,
           143.5,
           142.91,
           145.12,
@@ -8979,7 +8979,8 @@
           162.59,
           166.49,
           169.85,
-          171.13
+          171.13,
+          173.05
         ]
       },
       "qqqWeight": null,
@@ -8991,16 +8992,15 @@
       "name": "Fastenal Company",
       "industry": "US3119001044",
       "subsector": "Industrials",
-      "price": 51.22,
+      "price": 52.06,
       "marketCap": null,
       "dividendYield": 2.01,
-      "return1y": 25.98,
-      "ytdReturn": 29.97,
+      "return1y": 25.09,
+      "ytdReturn": 29.39,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          40.84,
           40.95,
           40.68,
           40.42,
@@ -9249,7 +9249,8 @@
           51.24,
           51.84,
           52.16,
-          51.45
+          51.45,
+          51.22
         ]
       },
       "qqqWeight": null,
@@ -9261,16 +9262,15 @@
       "name": "Ferrovial N.V.",
       "industry": "NL0015001FS8",
       "subsector": "Industrials",
-      "price": 61.41,
+      "price": 62.35,
       "marketCap": null,
       "dividendYield": 2.74,
-      "return1y": -4.77,
-      "ytdReturn": -3.22,
+      "return1y": -3.04,
+      "ytdReturn": -2.38,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          63.93,
           63.34,
           63.56,
           63.37,
@@ -9519,7 +9519,8 @@
           61.58,
           60.05,
           60.58,
-          60.88
+          60.88,
+          61.41
         ]
       },
       "qqqWeight": null,
@@ -9531,16 +9532,15 @@
       "name": "Fortinet, Inc.",
       "industry": "US34959E1091",
       "subsector": "Technology",
-      "price": 196.73,
+      "price": 199.41,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 141.92,
-      "ytdReturn": 150.55,
+      "return1y": 142.34,
+      "ytdReturn": 152.61,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          80.66,
           81.18,
           81.56,
           80.82,
@@ -9789,7 +9789,8 @@
           174.13,
           179.48,
           189.82,
-          195.13
+          195.13,
+          196.73
         ]
       },
       "qqqWeight": null,
@@ -9801,16 +9802,15 @@
       "name": "GE HealthCare Technologies Inc.",
       "industry": "US36266G1076",
       "subsector": "Health Care",
-      "price": 78.54,
+      "price": 79.06,
       "marketCap": null,
       "dividendYield": 0.21,
-      "return1y": -6.41,
-      "ytdReturn": -5.85,
+      "return1y": -5.63,
+      "ytdReturn": -4.98,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          83.15,
           83.22,
           83.44,
           82.98,
@@ -10059,7 +10059,8 @@
           77.18,
           76.73,
           77.92,
-          77.82
+          77.82,
+          78.54
         ]
       },
       "qqqWeight": null,
@@ -10071,16 +10072,15 @@
       "name": "Gilead Sciences, Inc.",
       "industry": "US3755581036",
       "subsector": "Health Care",
-      "price": 161.51,
+      "price": 161.97,
       "marketCap": null,
       "dividendYield": 2.12,
-      "return1y": 27.23,
-      "ytdReturn": 30.99,
+      "return1y": 31.51,
+      "ytdReturn": 35.91,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          122.35,
           122.81,
           121.87,
           122.07,
@@ -10329,7 +10329,8 @@
           155.24,
           154.56,
           156.56,
-          155.66
+          155.66,
+          161.51
         ]
       },
       "qqqWeight": null,
@@ -10341,16 +10342,15 @@
       "name": "General Motors Company",
       "industry": "",
       "subsector": "Consumer Discretionary",
-      "price": 89.3,
+      "price": 90.61,
       "marketCap": null,
       "dividendYield": 0.86,
-      "return1y": 11.47,
-      "ytdReturn": 13.9,
+      "return1y": 8.7,
+      "ytdReturn": 11.25,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          82.02,
           82.15,
           82.33,
           82.2,
@@ -10599,7 +10599,8 @@
           82.55,
           83.37,
           85.1,
-          91.43
+          91.43,
+          89.3
         ]
       },
       "qqqWeight": null,
@@ -10611,16 +10612,15 @@
       "name": "Alphabet Inc.",
       "industry": "US02079K1079",
       "subsector": "Technology",
-      "price": 286.02,
+      "price": 285.5,
       "marketCap": null,
       "dividendYield": 0.32,
-      "return1y": -9.2,
-      "ytdReturn": -9.09,
+      "return1y": -9.14,
+      "ytdReturn": -9.04,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          314.82,
           314.81,
           314.1,
           313.53,
@@ -10869,7 +10869,8 @@
           261.96,
           275.29,
           278.61,
-          285.87
+          285.87,
+          286.02
         ]
       },
       "qqqWeight": null,
@@ -10881,16 +10882,15 @@
       "name": "Alphabet Inc.",
       "industry": "US02079K3059",
       "subsector": "Technology",
-      "price": 289.92,
+      "price": 289.42,
       "marketCap": null,
       "dividendYield": 0.31,
       "return1y": -7.44,
-      "ytdReturn": -7.68,
+      "ytdReturn": -7.76,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          313.5,
           313.24,
           312.66,
           312.71,
@@ -11139,7 +11139,8 @@
           266.0,
           279.92,
           282.49,
-          290.16
+          290.16,
+          289.92
         ]
       },
       "qqqWeight": null,
@@ -11151,16 +11152,15 @@
       "name": "Hilton Worldwide Holdings Inc.",
       "industry": "",
       "subsector": "Consumer Discretionary",
-      "price": 351.15,
+      "price": 351.93,
       "marketCap": null,
       "dividendYield": 0.17,
-      "return1y": 20.94,
-      "ytdReturn": 20.28,
+      "return1y": 19.94,
+      "ytdReturn": 20.07,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          290.86,
           292.77,
           292.95,
           291.83,
@@ -11409,7 +11409,8 @@
           350.29,
           350.51,
           350.59,
-          351.77
+          351.77,
+          351.15
         ]
       },
       "qqqWeight": null,
@@ -11421,16 +11422,15 @@
       "name": "Honeywell International Inc.",
       "industry": "US4385162056",
       "subsector": "Industrials",
-      "price": 229.11,
+      "price": 231.82,
       "marketCap": null,
       "dividendYield": 1.27,
-      "return1y": 13.85,
-      "ytdReturn": 13.63,
+      "return1y": 12.78,
+      "ytdReturn": 13.39,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          201.67,
           203.14,
           203.59,
           203.31,
@@ -11679,7 +11679,8 @@
           215.94,
           221.11,
           227.5,
-          229.6
+          229.6,
+          229.11
         ]
       },
       "qqqWeight": null,
@@ -11691,14 +11692,14 @@
       "name": "Honeywell Aerospace Inc.",
       "industry": "US43849R1059",
       "subsector": "Industrials",
-      "price": 169.71,
+      "price": 173.29,
       "marketCap": null,
       "dividendYield": 0.95,
-      "return1y": -14.03,
-      "ytdReturn": -14.03,
+      "return1y": -14.94,
+      "ytdReturn": -14.94,
       "history": {
         "start": "2026-06-15",
-        "end": "2026-12-21",
+        "end": "2026-12-22",
         "values": [
           199.52,
           269.3,
@@ -11831,7 +11832,8 @@
           166.48,
           168.99,
           171.37,
-          171.53
+          171.53,
+          169.71
         ]
       },
       "qqqWeight": null,
@@ -11843,16 +11845,15 @@
       "name": "IDEXX Laboratories, Inc.",
       "industry": "US45168D1046",
       "subsector": "Health Care",
-      "price": 724.95,
+      "price": 724.43,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 5.42,
-      "ytdReturn": 7.36,
+      "return1y": 5.34,
+      "ytdReturn": 8.2,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          682.31,
           688.18,
           688.48,
           687.89,
@@ -12101,7 +12102,8 @@
           699.07,
           706.9,
           710.73,
-          719.28
+          719.28,
+          724.95
         ]
       },
       "qqqWeight": null,
@@ -12113,16 +12115,15 @@
       "name": "Intel Corporation",
       "industry": "US4581401001",
       "subsector": "Technology",
-      "price": 56.87,
+      "price": 58.0,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 62.86,
-      "ytdReturn": 50.33,
+      "return1y": 57.27,
+      "ytdReturn": 44.41,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          36.35,
           36.16,
           36.2,
           36.68,
@@ -12371,7 +12372,8 @@
           53.65,
           58.59,
           58.8,
-          59.2
+          59.2,
+          56.87
         ]
       },
       "qqqWeight": null,
@@ -12383,16 +12385,15 @@
       "name": "Intuit Inc.",
       "industry": "US4612021034",
       "subsector": "Technology",
-      "price": 278.02,
+      "price": 279.0,
       "marketCap": null,
       "dividendYield": 2.01,
-      "return1y": -58.41,
-      "ytdReturn": -55.46,
+      "return1y": -58.22,
+      "ytdReturn": -55.21,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          664.77,
           665.45,
           667.14,
           664.78,
@@ -12641,7 +12642,8 @@
           269.89,
           274.02,
           277.76,
-          276.47
+          276.47,
+          278.02
         ]
       },
       "qqqWeight": null,
@@ -12653,16 +12655,15 @@
       "name": "Intuitive Surgical, Inc.",
       "industry": "US46120E6023",
       "subsector": "Health Care",
-      "price": 431.72,
+      "price": 436.0,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -25.54,
-      "ytdReturn": -23.5,
+      "return1y": -25.2,
+      "ytdReturn": -23.18,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          577.34,
           577.15,
           577.81,
           575.4,
@@ -12911,7 +12912,8 @@
           407.17,
           410.22,
           417.49,
-          429.9
+          429.9,
+          431.72
         ]
       },
       "qqqWeight": null,
@@ -12923,16 +12925,15 @@
       "name": "Keurig Dr Pepper Inc.",
       "industry": "US49271V1008",
       "subsector": "Consumer Staples",
-      "price": 32.81,
+      "price": 33.16,
       "marketCap": null,
       "dividendYield": 2.81,
-      "return1y": 20.64,
-      "ytdReturn": 20.39,
+      "return1y": 20.91,
+      "ytdReturn": 21.09,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          27.04,
           27.14,
           27.23,
           27.29,
@@ -13181,7 +13182,8 @@
           32.33,
           32.78,
           33.32,
-          32.62
+          32.62,
+          32.81
         ]
       },
       "qqqWeight": null,
@@ -13193,16 +13195,15 @@
       "name": "KLA Corporation",
       "industry": "US4824801009",
       "subsector": "Technology",
-      "price": 138.4,
+      "price": 140.57,
       "marketCap": null,
       "dividendYield": 0.61,
-      "return1y": 16.5,
-      "ytdReturn": 15.98,
+      "return1y": 8.95,
+      "ytdReturn": 9.16,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          126.22,
           127.03,
           127.29,
           125.38,
@@ -13451,7 +13452,8 @@
           140.91,
           151.3,
           152.82,
-          147.04
+          147.04,
+          138.4
         ]
       },
       "qqqWeight": null,
@@ -13463,16 +13465,15 @@
       "name": "Kimberly-Clark Corporation",
       "industry": "",
       "subsector": "Consumer Staples",
-      "price": 101.2,
+      "price": 101.52,
       "marketCap": null,
       "dividendYield": 5.01,
-      "return1y": 7.69,
-      "ytdReturn": 6.32,
+      "return1y": 5.21,
+      "ytdReturn": 4.88,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          95.27,
           96.19,
           96.11,
           96.14,
@@ -13721,7 +13722,8 @@
           102.38,
           102.29,
           102.83,
-          102.59
+          102.59,
+          101.2
         ]
       },
       "qqqWeight": null,
@@ -13733,16 +13735,15 @@
       "name": "Linde plc",
       "industry": "IE000S9YS762",
       "subsector": "Basic Materials",
-      "price": 502.56,
+      "price": 504.7,
       "marketCap": null,
       "dividendYield": 1.3,
-      "return1y": 19.26,
-      "ytdReturn": 18.15,
+      "return1y": 19.81,
+      "ytdReturn": 18.63,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          419.67,
           419.47,
           419.34,
           421.09,
@@ -13991,7 +13992,8 @@
           487.91,
           492.24,
           494.15,
-          500.5
+          500.5,
+          502.56
         ]
       },
       "qqqWeight": null,
@@ -14003,16 +14005,15 @@
       "name": "Lumentum Holdings Inc.",
       "industry": "US55024U1097",
       "subsector": "Technology",
-      "price": 632.87,
+      "price": 643.99,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 77.79,
-      "ytdReturn": 78.39,
+      "return1y": 59.85,
+      "ytdReturn": 63.91,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          387.41,
           395.92,
           390.77,
           372.61,
@@ -14261,7 +14262,8 @@
           630.44,
           699.42,
           691.19,
-          688.78
+          688.78,
+          632.87
         ]
       },
       "qqqWeight": null,
@@ -14273,16 +14275,15 @@
       "name": "Lam Research Corporation",
       "industry": "US5128073062",
       "subsector": "Technology",
-      "price": 180.08,
+      "price": 181.28,
       "marketCap": null,
       "dividendYield": 0.66,
-      "return1y": 9.62,
-      "ytdReturn": 3.75,
+      "return1y": 2.01,
+      "ytdReturn": -2.25,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          174.36,
           176.52,
           177.26,
           175.07,
@@ -14369,7 +14370,7 @@
           258.6,
           250.39,
           247.92,
-          257.0,
+          256.99,
           255.86,
           257.7,
           274.87,
@@ -14531,7 +14532,8 @@
           184.87,
           199.65,
           197.18,
-          191.13
+          191.13,
+          180.08
         ]
       },
       "qqqWeight": null,
@@ -14543,16 +14545,15 @@
       "name": "Marriott International",
       "industry": "US5719032022",
       "subsector": "Consumer Discretionary",
-      "price": 400.42,
+      "price": 399.05,
       "marketCap": null,
       "dividendYield": 0.73,
-      "return1y": 28.7,
-      "ytdReturn": 28.97,
+      "return1y": 28.03,
+      "ytdReturn": 28.74,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          311.68,
           312.76,
           313.18,
           312.01,
@@ -14652,7 +14653,7 @@
           351.45,
           351.16,
           357.13,
-          356.64,
+          356.65,
           367.64,
           368.45,
           367.77,
@@ -14801,7 +14802,8 @@
           395.77,
           398.22,
           402.97,
-          401.12
+          401.12,
+          400.42
         ]
       },
       "qqqWeight": null,
@@ -14813,16 +14815,15 @@
       "name": "Medline Inc.",
       "industry": "",
       "subsector": "Health Care",
-      "price": 41.34,
+      "price": 41.67,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -5.68,
-      "ytdReturn": 1.3,
+      "return1y": -6.64,
+      "ytdReturn": 1.77,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          43.63,
           44.28,
           44.13,
           42.0,
@@ -15071,7 +15072,8 @@
           41.58,
           41.94,
           41.8,
-          41.15
+          41.15,
+          41.34
         ]
       },
       "qqqWeight": null,
@@ -15083,16 +15085,15 @@
       "name": "Mondelez International, Inc.",
       "industry": "US6092071058",
       "subsector": "Consumer Staples",
-      "price": 62.66,
+      "price": 63.27,
       "marketCap": null,
       "dividendYield": 3.32,
-      "return1y": 19.93,
-      "ytdReturn": 19.94,
+      "return1y": 18.8,
+      "ytdReturn": 19.84,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          52.29,
           52.74,
           52.76,
           53.15,
@@ -15341,7 +15342,8 @@
           62.59,
           62.62,
           63.11,
-          62.71
+          62.71,
+          62.66
         ]
       },
       "qqqWeight": null,
@@ -15353,16 +15355,15 @@
       "name": "MercadoLibre, Inc.",
       "industry": "US58733R1023",
       "subsector": "Consumer Discretionary",
-      "price": 1508.9,
+      "price": 1517.36,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -25.38,
-      "ytdReturn": -24.57,
+      "return1y": -24.49,
+      "ytdReturn": -23.55,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          1995.07,
           1998.21,
           2005.71,
           2014.97,
@@ -15611,7 +15612,8 @@
           1418.38,
           1445.32,
           1456.64,
-          1488.75
+          1488.75,
+          1508.9
         ]
       },
       "qqqWeight": null,
@@ -15623,16 +15625,15 @@
       "name": "Meta Platforms, Inc.",
       "industry": "US30303M1027",
       "subsector": "Technology",
-      "price": 732.04,
+      "price": 730.22,
       "marketCap": null,
       "dividendYield": 0.3,
-      "return1y": 9.02,
-      "ytdReturn": 11.45,
+      "return1y": 10.03,
+      "ytdReturn": 12.93,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          662.73,
           665.33,
           661.08,
           656.5,
@@ -15881,7 +15882,8 @@
           677.91,
           703.8,
           712.46,
-          722.49
+          722.49,
+          732.04
         ]
       },
       "qqqWeight": null,
@@ -15893,16 +15895,15 @@
       "name": "Monster Beverage Corporation",
       "industry": "US61174X1090",
       "subsector": "Consumer Staples",
-      "price": 44.52,
+      "price": 44.4,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 12.19,
-      "ytdReturn": 14.42,
+      "return1y": 15.01,
+      "ytdReturn": 16.91,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          38.84,
           38.71,
           38.66,
           38.81,
@@ -16151,7 +16152,8 @@
           43.94,
           43.81,
           44.3,
-          43.57
+          43.57,
+          44.52
         ]
       },
       "qqqWeight": null,
@@ -16163,16 +16165,15 @@
       "name": "Monolithic Power Systems, Inc.",
       "industry": "US6098391054",
       "subsector": "Technology",
-      "price": 1418.26,
+      "price": 1449.62,
       "marketCap": null,
       "dividendYield": 0.52,
-      "return1y": 63.51,
-      "ytdReturn": 64.5,
+      "return1y": 49.78,
+      "ytdReturn": 52.23,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          937.26,
           946.9,
           940.01,
           923.84,
@@ -16421,7 +16422,8 @@
           1382.66,
           1539.97,
           1537.67,
-          1532.54
+          1532.54,
+          1418.26
         ]
       },
       "qqqWeight": null,
@@ -16433,16 +16435,15 @@
       "name": "Moderna, Inc.",
       "industry": "US60770K1079",
       "subsector": "Health Care",
-      "price": 249.31,
+      "price": 252.12,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 660.79,
-      "ytdReturn": 696.05,
+      "return1y": 661.25,
+      "ytdReturn": 707.87,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          32.29,
           32.75,
           31.2,
           31.15,
@@ -16691,7 +16692,8 @@
           220.83,
           242.05,
           240.76,
-          245.66
+          245.66,
+          249.31
         ]
       },
       "qqqWeight": null,
@@ -16703,16 +16705,15 @@
       "name": "Marvell Technology, Inc.",
       "industry": "US5738741041",
       "subsector": "Technology",
-      "price": 161.53,
+      "price": 164.58,
       "marketCap": null,
       "dividendYield": 0.14,
-      "return1y": 99.81,
-      "ytdReturn": 95.99,
+      "return1y": 87.08,
+      "ytdReturn": 81.01,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          87.53,
           86.34,
           86.19,
           85.62,
@@ -16961,7 +16962,8 @@
           159.15,
           176.69,
           175.2,
-          174.9
+          174.9,
+          161.53
         ]
       },
       "qqqWeight": null,
@@ -16973,16 +16975,15 @@
       "name": "Microsoft Corporation",
       "industry": "US5949181045",
       "subsector": "Technology",
-      "price": 458.91,
+      "price": 460.21,
       "marketCap": null,
       "dividendYield": 0.89,
-      "return1y": -4.99,
-      "ytdReturn": -2.19,
+      "return1y": -5.19,
+      "ytdReturn": -2.16,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          482.85,
           484.01,
           483.7,
           483.1,
@@ -17231,7 +17232,8 @@
           422.29,
           439.2,
           452.15,
-          458.76
+          458.76,
+          458.91
         ]
       },
       "qqqWeight": null,
@@ -17243,16 +17245,15 @@
       "name": "Strategy Inc",
       "industry": "US5949724083",
       "subsector": "Technology",
-      "price": 61.51,
+      "price": 61.41,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -63.28,
-      "ytdReturn": -63.11,
+      "return1y": -61.24,
+      "ytdReturn": -60.86,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          157.88,
           158.71,
           158.81,
           155.39,
@@ -17501,7 +17502,8 @@
           53.63,
           58.8,
           59.15,
-          57.98
+          57.98,
+          61.51
         ]
       },
       "qqqWeight": null,
@@ -17513,16 +17515,15 @@
       "name": "Micron Technology, Inc.",
       "industry": "US5951121038",
       "subsector": "Technology",
-      "price": 773.91,
+      "price": 771.03,
       "marketCap": null,
       "dividendYield": 0.07,
-      "return1y": 189.9,
-      "ytdReturn": 153.82,
+      "return1y": 170.27,
+      "ytdReturn": 145.54,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          275.96,
           286.35,
           284.47,
           294.15,
@@ -17771,7 +17772,8 @@
           801.79,
           859.81,
           806.37,
-          800.0
+          800.0,
+          773.92
         ]
       },
       "qqqWeight": null,
@@ -17783,16 +17785,15 @@
       "name": "Nebius Group N.V.",
       "industry": "NL0009805522",
       "subsector": "Technology",
-      "price": 93.03,
+      "price": 95.31,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 10.37,
-      "ytdReturn": 10.47,
+      "return1y": 2.08,
+      "ytdReturn": 3.42,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          90.03,
           91.13,
           87.59,
           86.04,
@@ -18041,7 +18042,8 @@
           93.4,
           102.34,
           106.17,
-          99.37
+          99.37,
+          93.03
         ]
       },
       "qqqWeight": null,
@@ -18053,16 +18055,15 @@
       "name": "Netflix, Inc.",
       "industry": "US64110L1061",
       "subsector": "Consumer Discretionary",
-      "price": 63.2,
+      "price": 64.75,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -32.55,
-      "ytdReturn": -30.68,
+      "return1y": -32.51,
+      "ytdReturn": -30.54,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          93.5,
           93.64,
           94.47,
           94.15,
@@ -18311,7 +18312,8 @@
           59.6,
           60.48,
           61.53,
-          63.07
+          63.07,
+          63.2
         ]
       },
       "qqqWeight": null,
@@ -18323,16 +18325,15 @@
       "name": "NVIDIA Corporation",
       "industry": "US67066G1040",
       "subsector": "Technology",
-      "price": 134.93,
+      "price": 140.81,
       "marketCap": null,
       "dividendYield": 0.73,
-      "return1y": -24.95,
-      "ytdReturn": -24.81,
+      "return1y": -28.18,
+      "ytdReturn": -28.27,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          188.47,
           187.87,
           189.78,
           187.48,
@@ -18581,7 +18582,8 @@
           123.28,
           137.77,
           141.22,
-          141.44
+          141.44,
+          134.93
         ]
       },
       "qqqWeight": null,
@@ -18593,16 +18595,15 @@
       "name": "NXP Semiconductors N.V.",
       "industry": "NL0009538784",
       "subsector": "Technology",
-      "price": 265.04,
+      "price": 269.74,
       "marketCap": null,
       "dividendYield": 1.49,
-      "return1y": 22.59,
-      "ytdReturn": 25.19,
+      "return1y": 19.68,
+      "ytdReturn": 21.83,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          222.16,
           221.46,
           219.11,
           216.74,
@@ -18851,7 +18852,8 @@
           252.66,
           272.76,
           273.59,
-          272.35
+          272.35,
+          265.04
         ]
       },
       "qqqWeight": null,
@@ -18863,16 +18865,15 @@
       "name": "O'Reilly Automotive, Inc.",
       "industry": "US67103H1077",
       "subsector": "Consumer Discretionary",
-      "price": 88.13,
+      "price": 88.65,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -5.9,
-      "ytdReturn": -4.1,
+      "return1y": -4.62,
+      "ytdReturn": -2.45,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          92.07,
           92.4,
           92.25,
           91.78,
@@ -19121,7 +19122,8 @@
           85.93,
           87.1,
           86.23,
-          86.64
+          86.64,
+          88.13
         ]
       },
       "qqqWeight": null,
@@ -19133,16 +19135,15 @@
       "name": "Palo Alto Networks, Inc.",
       "industry": "US6974351057",
       "subsector": "Technology",
-      "price": 492.88,
+      "price": 496.6,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 162.2,
-      "ytdReturn": 175.0,
+      "return1y": 163.26,
+      "ytdReturn": 174.78,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          188.12,
           187.22,
           188.45,
           186.85,
@@ -19391,7 +19392,8 @@
           455.27,
           465.99,
           487.45,
-          493.26
+          493.26,
+          492.88
         ]
       },
       "qqqWeight": null,
@@ -19403,16 +19405,15 @@
       "name": "Paychex, Inc.",
       "industry": "US7043261079",
       "subsector": "Industrials",
-      "price": 109.5,
+      "price": 110.8,
       "marketCap": null,
       "dividendYield": 4.43,
-      "return1y": -1.62,
-      "ytdReturn": 3.36,
+      "return1y": -0.17,
+      "ytdReturn": 5.32,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          109.23,
           109.69,
           109.32,
           109.13,
@@ -19661,7 +19662,8 @@
           107.13,
           107.84,
           109.81,
-          107.46
+          107.46,
+          109.5
         ]
       },
       "qqqWeight": null,
@@ -19673,16 +19675,15 @@
       "name": "PACCAR Inc.",
       "industry": "US6937181088",
       "subsector": "Consumer Discretionary",
-      "price": 105.13,
+      "price": 106.28,
       "marketCap": null,
       "dividendYield": 1.36,
-      "return1y": -4.6,
-      "ytdReturn": -4.46,
+      "return1y": -2.92,
+      "ytdReturn": -2.97,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          108.5,
           108.3,
           108.57,
           108.23,
@@ -19931,7 +19932,8 @@
           101.27,
           101.46,
           103.61,
-          103.51
+          103.51,
+          105.13
         ]
       },
       "qqqWeight": null,
@@ -19943,16 +19945,15 @@
       "name": "PDD Holdings Inc.",
       "industry": "US7223041028",
       "subsector": "Technology",
-      "price": 89.33,
+      "price": 89.88,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -21.7,
-      "ytdReturn": -24.2,
+      "return1y": -21.25,
+      "ytdReturn": -22.83,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          112.06,
           113.44,
           115.01,
           114.15,
@@ -20201,7 +20202,8 @@
           86.53,
           86.29,
           87.51,
-          87.74
+          87.74,
+          89.33
         ]
       },
       "qqqWeight": null,
@@ -20213,16 +20215,15 @@
       "name": "Pepsico, Inc.",
       "industry": "US7134481081",
       "subsector": "Consumer Staples",
-      "price": 139.21,
+      "price": 139.7,
       "marketCap": null,
       "dividendYield": 4.34,
-      "return1y": -0.82,
-      "ytdReturn": 0.19,
+      "return1y": 0.87,
+      "ytdReturn": 1.94,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          137.96,
           138.01,
           138.05,
           138.49,
@@ -20471,7 +20472,8 @@
           136.1,
           136.47,
           139.37,
-          136.83
+          136.83,
+          139.21
         ]
       },
       "qqqWeight": null,
@@ -20483,16 +20485,15 @@
       "name": "Palantir Technologies Inc.",
       "industry": "US69608A1088",
       "subsector": "Technology",
-      "price": 205.75,
+      "price": 207.83,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 6.65,
-      "ytdReturn": 23.34,
+      "return1y": 5.96,
+      "ytdReturn": 22.57,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          194.13,
           194.17,
           188.71,
           184.18,
@@ -20741,7 +20742,8 @@
           182.96,
           194.8,
           204.26,
-          207.04
+          207.04,
+          205.75
         ]
       },
       "qqqWeight": null,
@@ -20753,16 +20755,15 @@
       "name": "PayPal Holdings, Inc.",
       "industry": "US70450Y1038",
       "subsector": "Industrials",
-      "price": 55.62,
+      "price": 56.42,
       "marketCap": null,
       "dividendYield": 1.03,
-      "return1y": -5.67,
-      "ytdReturn": -3.61,
+      "return1y": -6.33,
+      "ytdReturn": -3.27,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          58.75,
           59.37,
           59.3,
           58.83,
@@ -21011,7 +21012,8 @@
           53.67,
           54.24,
           55.37,
-          55.42
+          55.42,
+          55.62
         ]
       },
       "qqqWeight": null,
@@ -21023,16 +21025,15 @@
       "name": "QUALCOMM Incorporated",
       "industry": "US7475251036",
       "subsector": "Technology",
-      "price": 161.79,
+      "price": 164.19,
       "marketCap": null,
       "dividendYield": 2.19,
-      "return1y": -3.48,
-      "ytdReturn": -2.5,
+      "return1y": -5.46,
+      "ytdReturn": -4.48,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          171.11,
           171.13,
           171.17,
           169.82,
@@ -21281,7 +21282,8 @@
           157.21,
           168.01,
           168.85,
-          165.15
+          165.15,
+          161.79
         ]
       },
       "qqqWeight": null,
@@ -21293,16 +21295,15 @@
       "name": "Regeneron Pharmaceuticals, Inc.",
       "industry": "US75886F1075",
       "subsector": "Health Care",
-      "price": 1032.19,
+      "price": 1043.34,
       "marketCap": null,
       "dividendYield": 0.37,
-      "return1y": 31.81,
-      "ytdReturn": 33.31,
+      "return1y": 32.35,
+      "ytdReturn": 33.61,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          781.35,
           779.89,
           781.15,
           776.7,
@@ -21336,7 +21337,7 @@
           776.48,
           751.23,
           775.18,
-          779.83,
+          779.84,
           799.26,
           789.67,
           788.3,
@@ -21551,7 +21552,8 @@
           1022.52,
           1023.72,
           1029.9,
-          1029.86
+          1029.86,
+          1032.19
         ]
       },
       "qqqWeight": null,
@@ -21563,16 +21565,15 @@
       "name": "Rocket Lab Corporation",
       "industry": "US7731211089",
       "subsector": "Industrials",
-      "price": 56.24,
+      "price": 57.4,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -20.81,
-      "ytdReturn": -19.57,
+      "return1y": -27.13,
+      "ytdReturn": -25.99,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          77.18,
           77.18,
           70.65,
           70.12,
@@ -21821,7 +21822,8 @@
           53.79,
           56.75,
           59.93,
-          61.12
+          61.12,
+          56.24
         ]
       },
       "qqqWeight": null,
@@ -21833,16 +21835,15 @@
       "name": "Roper Technologies, Inc.",
       "industry": "US7766961061",
       "subsector": "Technology",
-      "price": 452.82,
+      "price": 446.64,
       "marketCap": null,
       "dividendYield": 0.9,
-      "return1y": 1.27,
-      "ytdReturn": 4.5,
+      "return1y": 1.33,
+      "ytdReturn": 5.0,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          445.04,
           446.86,
           446.52,
           446.53,
@@ -22091,7 +22092,8 @@
           445.35,
           445.42,
           455.39,
-          450.68
+          450.68,
+          452.82
         ]
       },
       "qqqWeight": null,
@@ -22103,16 +22105,15 @@
       "name": "Ross Stores, Inc.",
       "industry": "US7782961038",
       "subsector": "Consumer Discretionary",
-      "price": 194.58,
+      "price": 196.16,
       "marketCap": null,
       "dividendYield": 0.9,
-      "return1y": 9.59,
-      "ytdReturn": 8.31,
+      "return1y": 7.99,
+      "ytdReturn": 7.36,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          179.12,
           180.18,
           179.65,
           179.23,
@@ -22361,7 +22362,8 @@
           197.99,
           198.21,
           199.29,
-          196.3
+          196.3,
+          194.58
         ]
       },
       "qqqWeight": null,
@@ -22373,16 +22375,15 @@
       "name": "Starbucks Corporation",
       "industry": "US8552441094",
       "subsector": "Consumer Discretionary",
-      "price": 104.72,
+      "price": 105.4,
       "marketCap": null,
       "dividendYield": 2.45,
-      "return1y": 26.33,
-      "ytdReturn": 26.17,
+      "return1y": 26.82,
+      "ytdReturn": 27.73,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          81.88,
           82.57,
           83.07,
           83.55,
@@ -22631,7 +22632,8 @@
           100.61,
           102.78,
           104.88,
-          103.44
+          103.44,
+          104.72
         ]
       },
       "qqqWeight": null,
@@ -22643,16 +22645,15 @@
       "name": "Shopify Inc.",
       "industry": "CA82509L1076",
       "subsector": "Technology",
-      "price": 176.01,
+      "price": 178.48,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 2.43,
-      "ytdReturn": 10.46,
+      "return1y": 3.87,
+      "ytdReturn": 11.97,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          169.53,
           169.45,
           170.83,
           167.88,
@@ -22901,7 +22902,8 @@
           168.26,
           166.63,
           165.71,
-          173.65
+          173.65,
+          176.01
         ]
       },
       "qqqWeight": null,
@@ -22913,16 +22915,15 @@
       "name": "Sandisk Corporation",
       "industry": "US80004C2008",
       "subsector": "Technology",
-      "price": 86.34,
+      "price": 87.31,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 200.04,
-      "ytdReturn": 166.97,
+      "return1y": 176.2,
+      "ytdReturn": 150.95,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          30.61,
           31.26,
           31.26,
           30.53,
@@ -23171,7 +23172,8 @@
           92.01,
           96.55,
           92.32,
-          91.85
+          91.85,
+          86.34
         ]
       },
       "qqqWeight": null,
@@ -23183,16 +23185,15 @@
       "name": "Synopsys, Inc.",
       "industry": "US8716071076",
       "subsector": "Technology",
-      "price": 422.1,
+      "price": 422.41,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -0.61,
-      "ytdReturn": -1.63,
+      "return1y": -11.28,
+      "ytdReturn": -12.14,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          475.47,
           475.75,
           477.14,
           478.97,
@@ -23441,7 +23442,8 @@
           451.12,
           474.32,
           480.88,
-          472.57
+          472.57,
+          422.1
         ]
       },
       "qqqWeight": null,
@@ -23453,14 +23455,14 @@
       "name": "Space Exploration Technologies ",
       "industry": "US84615Q1031",
       "subsector": "Telecommunications",
-      "price": 150.35,
+      "price": 154.91,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -5.7,
-      "ytdReturn": -5.7,
+      "return1y": -6.59,
+      "ytdReturn": -6.59,
       "history": {
         "start": "2026-06-12",
-        "end": "2026-12-21",
+        "end": "2026-12-22",
         "values": [
           160.95,
           192.5,
@@ -23594,7 +23596,8 @@
           147.21,
           152.41,
           154.0,
-          151.77
+          151.77,
+          150.35
         ]
       },
       "qqqWeight": null,
@@ -23606,16 +23609,15 @@
       "name": "Seagate Technology Holdings PLC",
       "industry": "IE00BKVD2N49",
       "subsector": "Technology",
-      "price": 588.95,
+      "price": 606.11,
       "marketCap": null,
       "dividendYield": 0.48,
-      "return1y": 117.57,
-      "ytdReturn": 113.42,
+      "return1y": 107.13,
+      "ytdReturn": 105.49,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          281.14,
           284.34,
           285.29,
           280.39,
@@ -23864,7 +23866,8 @@
           567.56,
           630.78,
           613.57,
-          611.68
+          611.68,
+          588.95
         ]
       },
       "qqqWeight": null,
@@ -23876,16 +23879,15 @@
       "name": "Teradyne, Inc.",
       "industry": "US8807701029",
       "subsector": "Technology",
-      "price": 223.92,
+      "price": 226.39,
       "marketCap": null,
       "dividendYield": 0.2,
-      "return1y": 23.3,
-      "ytdReturn": 17.92,
+      "return1y": 12.99,
+      "ytdReturn": 8.08,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          198.14,
           198.17,
           198.54,
           197.0,
@@ -24134,7 +24136,8 @@
           237.69,
           255.2,
           245.48,
-          244.31
+          244.31,
+          223.92
         ]
       },
       "qqqWeight": null,
@@ -24146,16 +24149,15 @@
       "name": "T-Mobile US, Inc.",
       "industry": "US8725901040",
       "subsector": "Telecommunications",
-      "price": 169.04,
+      "price": 169.48,
       "marketCap": null,
       "dividendYield": 2.99,
-      "return1y": -12.75,
-      "ytdReturn": -13.58,
+      "return1y": -13.08,
+      "ytdReturn": -13.33,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          193.18,
           194.5,
           196.43,
           198.53,
@@ -24404,7 +24406,8 @@
           154.07,
           156.48,
           164.96,
-          168.55
+          168.55,
+          169.05
         ]
       },
       "qqqWeight": null,
@@ -24416,16 +24419,15 @@
       "name": "Thomson Reuters Corp",
       "industry": "CA8849038812",
       "subsector": "Technology",
-      "price": 100.67,
+      "price": 100.86,
       "marketCap": null,
       "dividendYield": 2.64,
-      "return1y": -22.23,
-      "ytdReturn": -18.11,
+      "return1y": -20.96,
+      "ytdReturn": -16.81,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          127.42,
           127.37,
           127.57,
           127.58,
@@ -24674,7 +24676,8 @@
           98.95,
           99.24,
           100.23,
-          99.1
+          99.1,
+          100.67
         ]
       },
       "qqqWeight": null,
@@ -24686,16 +24689,15 @@
       "name": "Tesla, Inc.",
       "industry": "US88160R1014",
       "subsector": "Consumer Discretionary",
-      "price": 392.16,
+      "price": 394.02,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -19.36,
-      "ytdReturn": -10.62,
+      "return1y": -19.21,
+      "ytdReturn": -10.48,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          485.56,
           485.4,
           475.19,
           459.64,
@@ -24944,7 +24946,8 @@
           363.56,
           376.03,
           393.33,
-          391.54
+          391.54,
+          392.16
         ]
       },
       "qqqWeight": null,
@@ -24956,16 +24959,15 @@
       "name": "Take-Two Interactive Software, ",
       "industry": "US8740541094",
       "subsector": "Consumer Discretionary",
-      "price": 212.19,
+      "price": 211.3,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -15.75,
-      "ytdReturn": -16.55,
+      "return1y": -15.66,
+      "ytdReturn": -15.66,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          249.23,
           251.6,
           256.09,
           255.7,
@@ -25214,7 +25216,8 @@
           201.58,
           205.49,
           210.01,
-          209.97
+          209.97,
+          212.19
         ]
       },
       "qqqWeight": null,
@@ -25226,16 +25229,15 @@
       "name": "Texas Instruments Incorporated",
       "industry": "US8825081040",
       "subsector": "Technology",
-      "price": 291.86,
+      "price": 293.7,
       "marketCap": null,
       "dividendYield": 2.09,
-      "return1y": 72.55,
-      "ytdReturn": 72.12,
+      "return1y": 68.36,
+      "ytdReturn": 67.99,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          173.3,
           173.35,
           173.11,
           171.94,
@@ -25484,7 +25486,8 @@
           273.26,
           290.88,
           299.9,
-          299.03
+          299.03,
+          291.86
         ]
       },
       "qqqWeight": null,
@@ -25496,16 +25499,15 @@
       "name": "Vertex Pharmaceuticals Incorpor",
       "industry": "US92532F1003",
       "subsector": "Health Care",
-      "price": 517.44,
+      "price": 522.31,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": 14.14,
-      "ytdReturn": 15.93,
+      "return1y": 11.76,
+      "ytdReturn": 14.44,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          459.21,
           462.99,
           462.9,
           459.78,
@@ -25754,7 +25756,8 @@
           516.94,
           528.35,
           524.96,
-          524.14
+          524.14,
+          517.44
         ]
       },
       "qqqWeight": null,
@@ -25766,16 +25769,15 @@
       "name": "Workday, Inc.",
       "industry": "US98138H1014",
       "subsector": "Technology",
-      "price": 165.3,
+      "price": 162.77,
       "marketCap": null,
       "dividendYield": null,
-      "return1y": -23.21,
-      "ytdReturn": -19.61,
+      "return1y": -23.77,
+      "ytdReturn": -19.68,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          215.44,
           216.85,
           220.7,
           218.99,
@@ -26024,7 +26026,8 @@
           160.31,
           162.49,
           164.01,
-          165.43
+          165.43,
+          165.3
         ]
       },
       "qqqWeight": null,
@@ -26036,16 +26039,15 @@
       "name": "Western Digital Corporation",
       "industry": "US9581021055",
       "subsector": "Technology",
-      "price": 351.5,
+      "price": 362.62,
       "marketCap": null,
       "dividendYield": 0.18,
-      "return1y": 105.91,
-      "ytdReturn": 95.54,
+      "return1y": 96.07,
+      "ytdReturn": 87.57,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          177.97,
           179.27,
           181.25,
           179.39,
@@ -26294,7 +26296,8 @@
           347.8,
           380.03,
           365.1,
-          366.45
+          366.45,
+          351.5
         ]
       },
       "qqqWeight": null,
@@ -26306,16 +26309,15 @@
       "name": "Walmart Inc.",
       "industry": "US9311421039",
       "subsector": "Consumer Discretionary",
-      "price": 122.94,
+      "price": 123.35,
       "marketCap": null,
       "dividendYield": 0.82,
-      "return1y": 10.62,
-      "ytdReturn": 8.8,
+      "return1y": 11.07,
+      "ytdReturn": 9.94,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          109.98,
           110.68,
           110.81,
           111.6,
@@ -26564,7 +26566,8 @@
           119.43,
           120.12,
           121.78,
-          121.66
+          121.66,
+          122.94
         ]
       },
       "qqqWeight": null,
@@ -26576,16 +26579,15 @@
       "name": "Xcel Energy Inc.",
       "industry": "US98389B1008",
       "subsector": "Utilities",
-      "price": 78.93,
+      "price": 79.4,
       "marketCap": null,
       "dividendYield": 3.06,
-      "return1y": 8.97,
-      "ytdReturn": 7.17,
+      "return1y": 9.84,
+      "ytdReturn": 8.14,
       "history": {
-        "start": "2025-12-23",
-        "end": "2026-12-21",
+        "start": "2025-12-24",
+        "end": "2026-12-22",
         "values": [
-          71.78,
           71.86,
           72.18,
           72.44,
@@ -26834,7 +26836,8 @@
           76.7,
           77.56,
           77.96,
-          78.22
+          78.22,
+          78.93
         ]
       },
       "qqqWeight": null,
@@ -26847,14 +26850,14 @@
     {
       "rank": 1,
       "ticker": "OTHERS",
-      "name": "Other 104 combined",
+      "name": "Other 106 combined",
       "weight": 100,
       "cumulativeWeight": 100.0
     }
   ],
   "annualReturns": {
-    "updated": "2026-12-21",
-    "average": 14.79,
+    "updated": "2026-12-22",
+    "average": 14.73,
     "positiveYears": 22,
     "negativeYears": 6,
     "best": {
@@ -27005,8 +27008,8 @@
       },
       {
         "year": 2026,
-        "date": "2026-12-21",
-        "value": 10.94
+        "date": "2026-12-22",
+        "value": 9.5
       }
     ],
     "proxy": {

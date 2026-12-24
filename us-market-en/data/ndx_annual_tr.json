@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "ticker": "^NDX",
   "source": "Year-end levels from ndx_daily.json (price-return basis, excluding dividends)",
   "latestYear": 2026,
-  "latestDate": "2026-12-21",
+  "latestDate": "2026-12-23",
   "latestIsYtd": true,
   "average": 18.09,
   "positiveYears": 34,
@@ -302,7 +302,7 @@
     },
     {
       "year": 2026,
-      "value": 10.49
+      "value": 10.36
     }
   ]
 }

@@ -11,7 +11,7 @@
 
 import { fetchJSON, waitForEcharts, fillChartMessage } from './utils.js?v=5db286216f';
 
-const DATA_URL = 'data/summary_thumbs.json?v=c41e0f8d2e';
+const DATA_URL = 'data/summary_thumbs.json?v=f320b314b5';
 const PALETTE = ['#2563eb', '#389e0d', '#cf1322', '#d48806', '#722ed1'];
 
 /* Per-category theme colours (set by 老钱 on 2026-10-07):
