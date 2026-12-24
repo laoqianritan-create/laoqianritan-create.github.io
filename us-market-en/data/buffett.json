@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "current": {
-    "ratio_classic": 221.04,
-    "ratio_modified": 183.56,
-    "tmc": 73068.35,
-    "gdp": 33056.2,
+    "ratio_classic": 219.27,
+    "ratio_modified": 182.1,
+    "tmc": 72507.08,
+    "gdp": 33067.81,
     "fed_ta": 6749.68
   },
   "extremes": {
@@ -18,7 +18,7 @@
     },
     "modified_peak": {
       "date": "2026-08-31",
-      "value": 191.89
+      "value": 191.83
     },
     "modified_trough": {
       "date": "2009-02-27",
@@ -5513,50 +5513,50 @@
     {
       "date": "2026-07-31",
       "tmc": 74340.3,
-      "gdp": 33056.2,
+      "gdp": 33067.81,
       "fed_ta": 6738.19,
-      "ratio_classic": 224.89,
-      "ratio_modified": 186.81
+      "ratio_classic": 224.81,
+      "ratio_modified": 186.76
     },
     {
       "date": "2026-08-31",
       "tmc": 76347.15,
-      "gdp": 33056.2,
+      "gdp": 33067.81,
       "fed_ta": 6730.91,
-      "ratio_classic": 230.96,
-      "ratio_modified": 191.89
+      "ratio_classic": 230.88,
+      "ratio_modified": 191.83
     },
     {
       "date": "2026-09-30",
       "tmc": 75557.73,
-      "gdp": 33056.2,
+      "gdp": 33067.81,
       "fed_ta": 6743.03,
-      "ratio_classic": 228.57,
-      "ratio_modified": 189.85
+      "ratio_classic": 228.49,
+      "ratio_modified": 189.79
     },
     {
       "date": "2026-10-30",
       "tmc": 75018.67,
-      "gdp": 33056.2,
+      "gdp": 33067.81,
       "fed_ta": 6745.64,
-      "ratio_classic": 226.94,
-      "ratio_modified": 188.48
+      "ratio_classic": 226.86,
+      "ratio_modified": 188.43
     },
     {
       "date": "2026-11-30",
       "tmc": 72900.77,
-      "gdp": 33056.2,
+      "gdp": 33067.81,
       "fed_ta": 6732.04,
-      "ratio_classic": 220.54,
-      "ratio_modified": 183.22
+      "ratio_classic": 220.46,
+      "ratio_modified": 183.17
     },
     {
-      "date": "2026-12-21",
-      "tmc": 73068.35,
-      "gdp": 33056.2,
+      "date": "2026-12-22",
+      "tmc": 72507.08,
+      "gdp": 33067.81,
       "fed_ta": 6749.68,
-      "ratio_classic": 221.04,
-      "ratio_modified": 183.56
+      "ratio_classic": 219.27,
+      "ratio_modified": 182.1
     }
   ],
   "source": {
