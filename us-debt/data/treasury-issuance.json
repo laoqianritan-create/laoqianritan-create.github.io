@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:41:24Z",
+  "updated": "2026-12-24T01:41:24Z",
   "source": "Treasury Fiscal Data auctions_query (monthly gross issuance, total_accepted) + FRED GDP (nominal SAAR)",
   "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query",
   "frequency": "monthly",
@@ -3923,22 +3923,22 @@
     {
       "month": "2026-07",
       "issuance": 3006.98,
-      "gdp_saar": 33056.2,
-      "pct_gdp": 9.1,
+      "gdp_saar": 33067.8,
+      "pct_gdp": 9.09,
       "partial": false
     },
     {
       "month": "2026-08",
       "issuance": 2970.73,
-      "gdp_saar": 33056.2,
-      "pct_gdp": 8.99,
+      "gdp_saar": 33067.8,
+      "pct_gdp": 8.98,
       "partial": false
     },
     {
       "month": "2026-09",
       "issuance": 2821.76,
-      "gdp_saar": 33056.2,
-      "pct_gdp": 8.54,
+      "gdp_saar": 33067.8,
+      "pct_gdp": 8.53,
       "partial": false
     },
     {
@@ -3959,15 +3959,15 @@
   "latest_pct_gdp": {
     "month": "2026-09",
     "issuance": 2821.76,
-    "gdp_saar": 33056.2,
-    "pct_gdp": 8.54,
+    "gdp_saar": 33067.8,
+    "pct_gdp": 8.53,
     "partial": false
   },
   "peak_issuance": {
     "month": "2026-07",
     "issuance": 3006.98,
-    "gdp_saar": 33056.2,
-    "pct_gdp": 9.1,
+    "gdp_saar": 33067.8,
+    "pct_gdp": 9.09,
     "partial": false
   }
 }
