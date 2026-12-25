@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "ticker": "^NDX",
   "latest": {
-    "date": "2026-12-23",
-    "value": 11.29,
+    "date": "2026-12-24",
+    "value": 11.4,
     "startDate": "2021-12-31",
     "startPrice": 16320.08,
-    "endPrice": 27865.04
+    "endPrice": 28003.51
   },
-  "average": 14.34,
+  "average": 14.35,
   "negativePercent": 12.2,
   "source": "ndx_daily.json monthly",
   "series": [
@@ -3051,11 +3051,11 @@
       "endPrice": 27065.43
     },
     {
-      "date": "2026-12-23",
-      "value": 11.29,
+      "date": "2026-12-24",
+      "value": 11.4,
       "startDate": "2021-12-31",
       "startPrice": 16320.08,
-      "endPrice": 27865.04
+      "endPrice": 28003.51
     }
   ]
 }
