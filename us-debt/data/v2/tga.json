@@ -2,11 +2,11 @@
   "series_id": "WTREGEN",
   "friendly": "tga",
   "source": "FRED",
-  "fetched": "2026-12-28",
-  "count": 1253,
+  "fetched": "2026-12-29",
+  "count": 1254,
   "latest": {
-    "date": "2026-12-16",
-    "value": 849676.0
+    "date": "2026-12-23",
+    "value": 900374.0
   },
   "data": [
     {
@@ -5020,6 +5020,10 @@
     {
       "date": "2026-12-16",
       "value": 849676.0
+    },
+    {
+      "date": "2026-12-23",
+      "value": 900374.0
     }
   ]
 }
