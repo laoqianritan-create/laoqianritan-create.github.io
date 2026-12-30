@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "label": "S&P 500 Intrayear Max Drawdown vs. Full-Year Return (1928+)",
   "source": "yfinance ^GSPC daily close",
   "summary": {
@@ -1005,10 +1005,10 @@
     {
       "year": 2026,
       "dd": -0.1184,
-      "tr": 0.0838,
+      "tr": 0.08,
       "trough_date": "2026-12-15",
-      "year_end_close": 7418.97,
-      "year_end_date": "2026-12-28",
+      "year_end_close": 7393.4,
+      "year_end_date": "2026-12-29",
       "ongoing": true,
       "ath": 28
     }
