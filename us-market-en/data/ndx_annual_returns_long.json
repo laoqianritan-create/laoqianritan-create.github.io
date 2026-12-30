@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "ticker": "^NDX",
   "source": {
     "name": "yfinance ^NDX daily",
     "note": "Price-return basis (excluding dividends)"
   },
-  "average": 18.09,
+  "average": 18.08,
   "positiveYears": 34,
   "negativeYears": 7,
   "best": {
@@ -221,7 +221,7 @@
     },
     {
       "date": "2026-12-31",
-      "value": 10.59,
+      "value": 9.92,
       "year": 2026
     }
   ]
