@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "ICI Combined Estimated Long-Term Mutual Fund Flows and ETF Net Issuance",
   "source_url": "https://www.ici.org/research/statistics/etfs/weekly-combined-estimated-etf-and-longterm-flows",
   "xls_url": "https://www.ici.org/combined_flows_data_2026.xls",
@@ -633,9 +633,9 @@
     },
     {
       "date": "2026-12-09",
-      "total": -11122.0,
-      "equity": -3024.0,
-      "equity_domestic": 1800.0,
+      "total": -11138.0,
+      "equity": -3041.0,
+      "equity_domestic": 1784.0,
       "equity_world": -4824.0,
       "hybrid": -4104.0,
       "bond": -4621.0,
@@ -645,27 +645,39 @@
     },
     {
       "date": "2026-12-16",
-      "total": -22541.0,
-      "equity": -4095.0,
-      "equity_domestic": -3586.0,
-      "equity_world": -510.0,
-      "hybrid": -3190.0,
+      "total": -23359.0,
+      "equity": -4836.0,
+      "equity_domestic": -4113.0,
+      "equity_world": -723.0,
+      "hybrid": -3267.0,
       "bond": -13344.0,
       "bond_taxable": -10370.0,
       "bond_municipal": -2975.0,
       "commodity": -1911.0
+    },
+    {
+      "date": "2026-12-23",
+      "total": 13389.0,
+      "equity": 26285.0,
+      "equity_domestic": 21117.0,
+      "equity_world": 5168.0,
+      "hybrid": -6152.0,
+      "bond": -9058.0,
+      "bond_taxable": -4895.0,
+      "bond_municipal": -4163.0,
+      "commodity": 2313.0
     }
   ],
-  "latest_date": "2026-12-16",
-  "latest_week_ended": "2026-12-16",
+  "latest_date": "2026-12-23",
+  "latest_week_ended": "2026-12-23",
   "latest_month": "2026-10-31",
-  "last_successful_fetch": "2026-12-30T01:43:55+00:00",
+  "last_successful_fetch": "2026-12-31T01:44:00+00:00",
   "source_release_date": null,
   "weekly_source_url": "https://www.ici.org/combined_flows_data_2026.xls",
   "fetch_method": "curl_cffi-chrome",
   "caliber": "Combined long-term mutual fund net new cash flow plus ETF net issuance; Domestic = primarily US company stocks; World includes global, international and regional funds. Weekly dates are week ended (normally Wednesday; holiday weeks may shift ±1 day), not publication dates. Weekly estimates may be revised; monthly actuals are collected separately. Positive = inflow, negative = outflow.",
   "series_fetched_at": {
-    "weekly": "2026-12-30T01:43:55+00:00",
-    "monthly": "2026-12-30T01:43:55+00:00"
+    "weekly": "2026-12-31T01:44:00+00:00",
+    "monthly": "2026-12-31T01:44:00+00:00"
   }
 }
