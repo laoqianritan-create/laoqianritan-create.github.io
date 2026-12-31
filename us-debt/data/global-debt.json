@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-30T01:40:14Z",
+  "updated": "2026-12-31T01:40:16Z",
   "fx_date": "2026-12-24",
   "fx_fallback": false,
   "fx_note": "EUR/USD · JPY/USD · CNY/USD（FRED 日频 DEXUSEU / DEXJPUS / DEXCHUS）",
-  "warnings": [],
+  "warnings": [
+    "欧盟 EU27 快照超期约 12 个月（截止 2025 年末）— 发布新官方数据后请更新 SNAPSHOTS",
+    "中国 快照超期约 12 个月（截止 2025 年末）— 发布新官方数据后请更新 SNAPSHOTS",
+    "德国 快照超期约 12 个月（截止 2025 年末）— 发布新官方数据后请更新 SNAPSHOTS"
+  ],
   "entities": [
     {
       "key": "us",
@@ -13,8 +17,8 @@
       "unit": "—",
       "fx_rate": null,
       "fx_src": "—",
-      "usd_trn": 40.87,
-      "as_of": "2026-12-24",
+      "usd_trn": 40.91,
+      "as_of": "2026-12-28",
       "scope": "联邦债务总额（含部门间持有）",
       "src": "US Treasury Debt to the Penny"
     },
