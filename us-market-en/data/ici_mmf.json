@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "source": "ICI Weekly Money Market Fund Assets + FRED MMMFFAQ027S",
   "source_url": "https://www.ici.org/weekly-money-market-mutual-fund-assets",
   "xls_url": "https://www.ici.org/mm_summary_data_2026.xls",
@@ -314,12 +314,21 @@
     },
     {
       "date": "2026-12-23",
-      "total": 8081018.0,
+      "total": 8081014.0,
       "tax_exempt": 169219.0,
-      "government": 6678580.0,
-      "gov_treasury_repo": 2507315.0,
+      "government": 6678576.0,
+      "gov_treasury_repo": 2507311.0,
       "gov_treasury_agency": 4171265.0,
       "prime": 1233219.0
+    },
+    {
+      "date": "2026-12-30",
+      "total": 8088487.0,
+      "tax_exempt": 172744.0,
+      "government": 6684639.0,
+      "gov_treasury_repo": 2511128.0,
+      "gov_treasury_agency": 4173511.0,
+      "prime": 1231104.0
     }
   ],
   "quarterly": [
