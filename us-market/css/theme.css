@@ -16,5 +16,6 @@
   --card-bg: #ffffff;
   --table-stripe: #fafafa;
   --table-hover: #f0f4ff;
-  --shadow: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow: none;
+  --sidebar-bg: #fafafa;
 }
