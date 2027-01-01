@@ -45,11 +45,20 @@
   --ink: #1A1A1A;
   --gray: #555555;
   --light: #767676;
-  --line: #E5E5E5;
+  --line: #E5E7EB;
+  --line-soft: #F0F1F3;
+  --surface-soft: #F9F9FB;
+  --active-bg: #F5F5F7;
   --bg: #FFFFFF;
+  /* unslop-dashboard spacing & radius scale */
+  --s1: 4px; --s2: 6px; --s3: 8px; --s4: 12px;
+  --s5: 16px; --s6: 20px; --s7: 24px; --s8: 32px;
+  --r-card: 12px; --r-box: 8px; --r-control: 6px; --r-pill: 4px;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 
 html { scroll-behavior: smooth; scroll-padding-top: 128px; }
 
@@ -71,8 +80,8 @@ body {
   border-bottom: 1px solid var(--line);
 }
 .header-inner {
-  max-width: 1280px; margin: 0 auto; padding: 14px 24px 8px;
-  display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 24px;
+  max-width: 1280px; margin: 0 auto; padding: var(--s4) var(--s7) var(--s3);
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s3) var(--s7);
 }
 .brand { flex: 1 1 300px; }
 .site-title {
@@ -92,9 +101,9 @@ body {
 .site-nav a.nav-summary { display: inline-flex; align-items: center; gap: 4px; }
 
 .freshness-strip {
-  max-width: 1280px; margin: 0 auto; padding: 6px 24px 10px;
-  font-size: 12.5px; color: var(--light);
-  display: flex; align-items: center; gap: 8px;
+  max-width: 1280px; margin: 0 auto; padding: var(--s3) var(--s7) var(--s4);
+  font-size: 12.5px; color: var(--light); font-variant-numeric: tabular-nums;
+  display: flex; align-items: center; gap: var(--s3);
 }
 .freshness-dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; display: inline-block; }
 .freshness-strip.is-stale .freshness-dot { background: #f59e0b; }
@@ -103,78 +112,81 @@ body {
 .freshness-hint { color: var(--light); margin-left: 4px; }
 
 /* ─── 主体 ─────────────────────────────── */
-.container { max-width: 1280px; margin: 0 auto; padding: 0 24px 70px; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 var(--s7) 64px; }
 
-/* ─── 面板卡片 ─────────────────────────── */
+/* ─── 面板卡片（白底 + 1px 细线，去投影，统一间距标尺） ─── */
 .panel {
-  margin-top: 36px;
-  padding: 26px 30px 22px;
-  background: #fff;
+  margin-top: var(--s7);
+  padding: var(--s7) var(--s7) var(--s6);
+  background: var(--bg);
   border: 1px solid var(--line);
-  border-radius: 10px;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  border-radius: var(--r-card);
+  box-shadow: none;
 }
-.panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
+.panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--s4); margin-bottom: var(--s5); }
 .panel-head-text { flex: 1; min-width: 0; }
-.panel-title { font-size: 21px; font-weight: 700; letter-spacing: 0.3px; }
-.panel-desc { font-size: 13px; color: var(--gray); margin-top: 4px; }
-.panel-asof { font-size: 12px; color: var(--light); margin-top: 3px; }
+.panel-title { font-size: 20px; font-weight: 600; letter-spacing: -0.2px; line-height: 1.3; }
+.panel-desc { font-size: 13px; color: var(--gray); margin-top: var(--s1); }
+.panel-asof { font-size: 12px; color: var(--light); margin-top: var(--s1); font-variant-numeric: tabular-nums; }
 
 /* 热力图手机端年份切换（近 5 年 / 全部） */
 .hm-range-seg {
-  display: inline-flex; gap: 0; margin-bottom: 8px;
-  border: 1px solid #ddd; border-radius: 6px; overflow: hidden;
+  display: inline-flex; gap: 0; margin-bottom: var(--s3);
+  border: 1px solid var(--line); border-radius: var(--r-control); overflow: hidden;
 }
 .hm-range-seg button {
-  font-family: inherit; font-size: 12.5px; padding: 6px 12px;
-  background: #fff; color: #555; border: none; cursor: pointer;
+  font-family: inherit; font-size: 12.5px; font-weight: 500; padding: var(--s2) var(--s4);
+  background: var(--bg); color: var(--gray); border: none; cursor: pointer;
+  transition: background-color .15s, color .15s;
 }
 .hm-range-seg button.on { background: var(--red); color: #fff; }
-.hm-range-seg button + button { border-left: 1px solid #ddd; }
+.hm-range-seg button:hover:not(.on) { background: var(--active-bg); color: var(--ink); }
+.hm-range-seg button + button { border-left: 1px solid var(--line); }
 
 .panel-body { position: relative; width: 100%; }
 .panel-body canvas { display: block; width: 100%; height: auto; }
 
 .panel-controls {
-  display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center;
-  margin-bottom: 16px; font-size: 13px; color: #444;
+  display: flex; flex-wrap: wrap; gap: var(--s3) var(--s5); align-items: center;
+  margin-bottom: var(--s5); font-size: 13px; color: #444; font-variant-numeric: tabular-nums;
 }
-.ctrl-group { display: flex; align-items: center; gap: 6px; }
+.ctrl-group { display: flex; align-items: center; gap: var(--s2); }
 .ctrl-group label { color: var(--light); font-size: 12.5px; }
 .panel-controls select, .panel-controls input[type="date"] {
-  font-size: 13px; padding: 4px 8px; border: 1px solid #ccc; border-radius: 5px;
-  background: #fff; color: var(--ink); font-family: inherit;
+  font-size: 13px; padding: var(--s1) var(--s3); border: 1px solid var(--line); border-radius: var(--r-control);
+  background: var(--bg); color: var(--ink); font-family: inherit; font-variant-numeric: tabular-nums;
 }
-.seg { display: inline-flex; border: 1px solid #ddd; border-radius: 6px; overflow: hidden; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: var(--r-control); overflow: hidden; }
 .seg button {
-  border: none; background: #fff; color: #555; font-size: 12.5px;
-  padding: 5px 13px; cursor: pointer; font-family: inherit;
-  transition: background .12s;
+  border: none; background: var(--bg); color: var(--gray); font-size: 12.5px; font-weight: 500;
+  padding: var(--s2) var(--s4); cursor: pointer; font-family: inherit;
+  transition: background-color .15s, color .15s;
 }
+.seg button + button { border-left: 1px solid var(--line-soft); }
 .seg button.active { background: var(--red); color: #fff; }
-.seg button:hover:not(.active):not(:disabled) { background: #f5f5f5; }
-.seg button:disabled { color: #bbb; cursor: not-allowed; background: #f2f2f2; }
+.seg button:hover:not(.active):not(:disabled) { background: var(--active-bg); color: var(--ink); }
+.seg button:disabled { color: #bbb; cursor: not-allowed; background: var(--surface-soft); }
 
-.panel-actions { display: flex; align-items: center; gap: 12px; flex-shrink: 0; margin-top: 2px; }
+.panel-actions { display: flex; align-items: center; gap: var(--s3); flex-shrink: 0; margin-top: 2px; }
 .btn-primary {
-  font-family: inherit; font-size: 14px; font-weight: 400;
-  padding: 10px 22px; background: var(--ink); color: #fff;
-  border: none; border-radius: 6px; cursor: pointer;
-  transition: background .18s, transform .12s;
+  font-family: inherit; font-size: 13.5px; font-weight: 500;
+  padding: var(--s3) var(--s6); background: var(--ink); color: #fff;
+  border: none; border-radius: var(--r-control); cursor: pointer;
+  transition: background-color .15s;
 }
-.btn-primary:hover { background: #000; transform: translateY(-1px); }
+.btn-primary:hover { background: #000; }
 .btn-primary:disabled { opacity: 0.6; cursor: wait; }
 .action-hint { font-size: 12px; color: var(--light); }
 
-/* ─── 下载按钮：正方形 + 下载 icon ─────────────── */
+/* ─── 面板操作按钮：降噪为统一细线图标按钮，不与主图表争抢视觉权重 ─── */
 .btn-download {
-  width: 34px; height: 34px; padding: 0; flex: none;
+  width: 32px; height: 32px; padding: 0; flex: none;
   display: inline-flex; align-items: center; justify-content: center;
-  background: var(--ink); color: #fff; border: none; border-radius: 6px;
-  cursor: pointer; transition: background .18s, transform .12s;
+  background: var(--bg); color: var(--gray); border: 1px solid var(--line); border-radius: var(--r-control);
+  cursor: pointer; transition: background-color .15s, color .15s, border-color .15s;
 }
-.btn-download:hover { background: #000; transform: translateY(-1px); }
-.btn-download:disabled { opacity: 0.6; cursor: wait; }
+.btn-download:hover { background: var(--active-bg); color: var(--ink); border-color: #D2D5DB; }
+.btn-download:disabled { opacity: 0.5; cursor: wait; }
 .btn-download svg { width: 16px; height: 16px; display: block; }
 
 /* ─── 悬浮数值提示 ─────────────────────────── */
@@ -182,14 +194,15 @@ body {
   position: fixed; z-index: 999; pointer-events: none;
   background: rgba(26, 26, 26, .92); color: #fff;
   font: 12px/1.55 NotoSansSC, "PingFang SC", sans-serif;
-  padding: 6px 10px; border-radius: 6px; max-width: 340px;
+  font-variant-numeric: tabular-nums;
+  padding: var(--s2) 10px; border-radius: var(--r-control); max-width: 340px;
   white-space: nowrap; display: none;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, .28);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .22);
 }
 
 .panel-notes {
-  margin-top: 16px; font-size: 12.5px; color: var(--gray);
-  border-top: 1px dashed var(--line); padding-top: 10px; line-height: 1.75;
+  margin-top: var(--s5); font-size: 12.5px; color: var(--gray);
+  border-top: 1px solid var(--line-soft); padding-top: var(--s4); line-height: 1.75;
 }
 .panel-notes summary { cursor: pointer; font-weight: 600; color: #555; user-select: none; }
 .panel-notes summary:hover { color: var(--ink); }
@@ -222,19 +235,19 @@ body {
 
 /* ─── 页脚 ─────────────────────────────── */
 .site-footer {
-  max-width: 1280px; margin: 24px auto 0; padding: 20px 24px 46px;
+  max-width: 1280px; margin: var(--s7) auto 0; padding: var(--s6) var(--s7) 48px;
   border-top: 1px solid var(--line);
   display: flex; justify-content: space-between; align-items: center;
-  flex-wrap: wrap; gap: 10px;
-  font-size: 12.5px; color: var(--light);
+  flex-wrap: wrap; gap: var(--s3);
+  font-size: 12.5px; color: var(--light); font-variant-numeric: tabular-nums;
 }
 .footer-note { font-size: 11px; color: var(--light); }
 
 /* ─── 响应式 ───────────────────────────── */
 @media (max-width: 768px) {
   html { scroll-padding-top: 152px; }
-  .container { padding: 0 12px 50px; }
-  .header-inner { padding: 12px 14px 6px; }
+  .container { padding: 0 var(--s5) 48px; }
+  .header-inner { padding: var(--s4) var(--s5) var(--s2); }
   .site-nav { width: 100%; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px;
               scroll-snap-type: x proximity; position: relative; }
   .site-nav::after {
@@ -245,12 +258,12 @@ body {
   .site-nav a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 10px; scroll-snap-align: start; }
   .site-nav a.nav-summary { display: inline-flex; }
   .site-title { font-size: 20px; }
-  .freshness-strip { padding: 5px 14px 8px; }
-  .panel { padding: 18px 14px 16px; }
+  .freshness-strip { padding: var(--s2) var(--s5) var(--s3); }
+  .panel { margin-top: var(--s5); padding: var(--s5) var(--s5) var(--s4); }
   .panel-body { overflow-x: auto; }
   .panel-body canvas { min-width: 660px; }
   .legend-gradient { max-width: 200px; }
-  .site-footer { flex-direction: column; align-items: flex-start; padding: 16px 14px 40px; }
+  .site-footer { flex-direction: column; align-items: flex-start; padding: var(--s5) var(--s5) 40px; }
 }
 
 /* ─── 恐贪时间轴滑块（灰色、图表下方）── */
@@ -286,12 +299,14 @@ body {
 /* ─── 顶部动态 Banner（canvas 渲染：深酒红 + 价格坐标双线 + 圆形 icon）── */
 .hero-banner {
   position: relative;
-  margin: 14px auto 6px;
-  max-width: 1280px;
-  border-radius: 14px;
+  margin: var(--s3) auto var(--s2);
+  width: calc(100% - 48px);
+  max-width: 1232px;
+  border-radius: var(--r-card);
   overflow: hidden;
   background: #990C2E;
-  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: none;
 }
 .hero-inner { position: relative; display: block; }
 .hero-banner canvas { display: block; width: 100%; }
@@ -322,10 +337,11 @@ body {
 
 /* ─── 相关资源 ───────────────────────────── */
 .related-resources {
-  max-width: 1280px; margin: 26px auto 10px;
-  background: #f7f8fa; border: 1px solid #e8eaef; border-radius: 12px;
-  padding: 20px 26px 24px;
+  width: calc(100% - 48px); max-width: 1232px; margin: var(--s7) auto var(--s4);
+  background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--r-card);
+  padding: var(--s6) var(--s7);
 }
+.container .related-resources { width: 100%; max-width: 100%; }
 .rr-title { font-size: 15px; font-weight: 700; margin: 0 0 14px; color: #1a1a1a; }
 .rr-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .rr-list li { font-size: 13px; }
@@ -333,14 +349,15 @@ body {
 .rr-list a:hover { color: var(--red); border-bottom-color: var(--red); }
 
 @media (max-width: 768px) {
-  .hero-banner { padding: 18px 16px 16px; }
+  .hero-banner { width: calc(100% - 32px); padding: var(--s5); }
   .banner-nav {
     position: static; flex-direction: row; flex-wrap: nowrap;
-    margin-top: 10px; gap: 8px; transform: none;
+    margin-top: var(--s3); gap: var(--s3); transform: none;
     width: 100%; justify-content: flex-start;
   }
   .banner-nav a { padding: 10px 13px; font-size: 12.5px; min-height: 44px; white-space: nowrap; flex: 1 1 0; text-align: center; justify-content: center; }
-  .related-resources { padding: 16px 14px 18px; }
+  .related-resources { width: calc(100% - 32px); padding: var(--s5); }
+  .container .related-resources { width: 100%; }
 }
 
 /* ═══ 面板 17：个股走势图（交互查询）═══ */
@@ -399,16 +416,15 @@ body {
    位置固定在 .panel-actions 内、下载按钮左边：.panel-title 的文本是导出 PNG 的标题，
    任何控件都不能进 h2。 */
 .btn-share {
-  width: 34px; height: 34px; padding: 0; flex: none;
+  width: 32px; height: 32px; padding: 0; flex: none;
   display: inline-flex; align-items: center; justify-content: center;
-  background: transparent; color: var(--ink);
-  border: 1px solid #D8D8D2; border-radius: 6px;
+  background: var(--bg); color: var(--gray);
+  border: 1px solid var(--line); border-radius: var(--r-control);
   cursor: pointer;
-  transition: background .18s, color .18s, border-color .18s, transform .12s;
+  transition: background-color .15s, color .15s, border-color .15s;
 }
 .btn-share:hover {
-  background: var(--ink); color: #fff; border-color: var(--ink);
-  transform: translateY(-1px);
+  background: var(--active-bg); color: var(--ink); border-color: #D2D5DB;
 }
 .btn-share svg { width: 16px; height: 16px; display: block; }
 
@@ -420,3 +436,5 @@ body {
   transition: opacity .18s; pointer-events: none;
 }
 .share-toast.show { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }

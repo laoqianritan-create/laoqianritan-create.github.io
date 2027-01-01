@@ -14,43 +14,39 @@
   <meta property="og:url" content="https://ashare.laoqianriritan.com/summary.html">
   <link rel="canonical" href="https://ashare.laoqianriritan.com/summary.html">
   <link rel="preload" href="fonts/Alibaba-PuHuiTi-Heavy.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20270101034011">
+  <link rel="stylesheet" href="css/style.css?v=20270101153738">
   <style>
-    /* ─── 汇总页 · 美债式卡片网格（模仿 /us-debt/summary/） ─── */
+    /* ─── 汇总页 · 卡片网格（按 unslop-dashboard 对齐主容器左右边界，去投影） ─── */
     .summary-hero {
-      padding: 30px 18px 6px;
-      max-width: 1280px;
-      margin: 0 auto;
+      padding: var(--s7) 0 var(--s3);
       display: flex;
       align-items: baseline;
-      gap: 14px;
+      gap: var(--s4);
       flex-wrap: wrap;
     }
-    .summary-hero h2 { font-size: 26px; font-weight: 700; margin: 0; letter-spacing: 0.3px; }
-    .summary-hero .sm-date { font-size: 12.5px; color: #6b7280; }
+    .summary-hero h2 { font-size: 20px; font-weight: 600; margin: 0; letter-spacing: -0.2px; }
+    .summary-hero .sm-date { font-size: 12.5px; color: var(--light); font-variant-numeric: tabular-nums; }
 
     .sm-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-      padding: 14px 18px 8px;
-      max-width: 1280px;
-      margin: 0 auto;
+      gap: var(--s4);
+      padding: var(--s4) 0 var(--s5);
     }
     @media (min-width: 900px)  { .sm-grid { grid-template-columns: repeat(3, 1fr); } }
     @media (min-width: 1200px) { .sm-grid { grid-template-columns: repeat(4, 1fr); } }
 
-    /* 卡片：标题 + 固定高迷你图；hover 边框变主色（仿美债） */
+    /* 卡片：白底 + 1px 细线，无投影，hover 仅边框高亮 */
     .sm-card {
       display: block;
-      background: #fff;
-      border: 1px solid #E5E5E5;
+      background: var(--bg);
+      border: 1px solid var(--line);
       border-radius: 10px;
       overflow: hidden;
       text-decoration: none;
-      transition: border-color .18s, box-shadow .18s;
+      transition: border-color .15s;
     }
-    .sm-card:hover { border-color: var(--red); box-shadow: 0 4px 16px rgba(0,0,0,.07); }
+    .sm-card:hover { border-color: var(--red); }
 
     .sm-card-head {
       padding: 10px 12px 9px;
@@ -160,8 +156,8 @@
 
 </main>
 
-<script defer src="js/common.js?v=20270101034011"></script>
-<script defer src="js/summary-mini.js?v=20270101034011"></script>
-<script defer src="js/summary.js?v=20270101034011"></script>
+<script defer src="js/common.js?v=20270101153738"></script>
+<script defer src="js/summary-mini.js?v=20270101153738"></script>
+<script defer src="js/summary.js?v=20270101153738"></script>
 </body>
 </html>
