@@ -172,7 +172,7 @@ const FILES = {
   naaim:          'data/naaim_exposure.json?v=55d5fb275a',
   misery:         'data/us_misery_index.json?v=e6b393d891',
   // Chronicle
-  chronicleYears: 'data/chronicle/years.json?v=37fa00aa3d',
+  chronicleYears: 'data/chronicle/years.json?v=8196d20deb',
 };
 
 // ─────────────────────────────────────────────────────────────
